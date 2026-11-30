@@ -1,10 +1,12 @@
-name: Importer les 127 deputes
+name: Collecte quotidienne des annonces
 
 on:
-  workflow_dispatch: # Permet de le lancer manuellement d'un clic
+  schedule:
+    - cron: '0 * * * *' # Tourne automatiquement toutes les heures
+  workflow_dispatch:   # Permet aussi de le lancer manuellement
 
 jobs:
-  import:
+  collecte:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -13,9 +15,9 @@ jobs:
         with:
           python-version: '3.11'
       - name: Installer les librairies
-        run: pip install pandas supabase
-      - name: Executer le script
+        run: pip install feedparser supabase
+      - name: Lancer la collecte
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
-        run: python import_deputes.py
+        run: python collecte_nouvelles.py
