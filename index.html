@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veille Québec — L'activité quotidienne des 127 députés</title>
+  <script src="https://tailwindcss.com"></script>
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+  <!-- En-tête -->
+  <header class="bg-blue-900 text-white shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-6">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <h1 class="text-2xl font-bold tracking-tight">⚜️ Veille Parlementaire Québec</h1>
+          <p class="text-blue-200 text-sm mt-1">Suivi quotidien des annonces, travaux et activités des 127 députés</p>
+        </div>
+        <div class="text-xs bg-blue-800 px-3 py-2 rounded-lg border border-blue-700">
+          Mise à jour automatique toutes les heures
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Filtres -->
+  <main class="max-w-5xl mx-auto px-4 py-8">
+    <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 mb-6 flex flex-col md:flex-row gap-4">
+      <input type="text" id="searchInput" placeholder="Rechercher un député, une circonscription ou un sujet..." 
+             class="flex-1 px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+      <select id="partiFilter" class="px-4 py-2 border border-slate-300 rounded-lg bg-white">
+        <option value="">Tous les partis</option>
+        <option value="Coalition avenir Québec">CAQ</option>
+        <option value="Parti québécois">Parti québécois</option>
+        <option value="Parti libéral du Québec">Parti libéral</option>
+        <option value="Québec solidaire">Québec solidaire</option>
+        <option value="Parti conservateur du Québec">Parti conservateur</option>
+        <option value="Indépendant">Indépendant</option>
+      </select>
+    </div>
+
+    <!-- Fil d'actualité -->
+    <div id="feed" class="space-y-4">
+      <p class="text-center text-slate-500 py-10">Chargement des activités en cours...</p>
+    </div>
+  </main>
+
+  <script>
+    const SUPABASE_URL = 'https://supabase.co';
+    const SUPABASE_ANON_KEY = 'VOTRE_CLE_PUBLISHABLE';
+    const db = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+    let toutesActivites = [];
+
+    async function chargerDonnees() {
+      const { data, error } = await db
+        .from('activites')
+        .select('*, deputes(nom_complet, circonscription, parti, role)')
+        .order('date_publication', { ascending: false })
+        .limit(100);
+
+      if (error) {
+        document.getElementById('feed').innerHTML = `<p class="text-red-600">Erreur : ${error.message}</p>`;
+        return;
+      }
+      toutesActivites = data || [];
+      afficherActivites(toutesActivites);
+    }
+
+    function afficherActivites(liste) {
+      const feed = document.getElementById('feed');
+      if (liste.length === 0) {
+        feed.innerHTML = `<p class="text-center text-slate-500 py-10">Aucune activité trouvée pour cette recherche.</p>`;
+        return;
+      }
+
+      feed.innerHTML = liste.map(item => {
+        const date = new Date(item.date_publication).toLocaleDateString('fr-CA', {
+          day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit'
+        });
+        const dep = item.deputes;
+        return `
+          <article class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 hover:border-blue-300 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 mb-2">
+              <span class="font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-full">${item.type_activite}</span>
+              <span>${date}</span>
+            </div>
+            <h2 class="text-lg font-bold text-slate-900 mb-2">
+              <a href="${item.source_url}" target="_blank" class="hover:text-blue-700 hover:underline">${item.titre}</a>
+            </h2>
+            <p class="text-slate-600 text-sm mb-3">${item.resume_ia || ''}</p>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-100 text-xs">
+              ${dep ? `
+                <div class="font-medium text-slate-800">
+                  👤 <strong>${dep.nom_complet}</strong> • ${dep.circonscription} <span class="text-slate-500">(${dep.parti || ''})</span>
+                </div>
+              ` : `<div class="text-slate-500">🏛️ Gouvernement / Assemblée nationale ${item.lieu ? '• ' + item.lieu : ''}</div>`}
+              <a href="${item.source_url}" target="_blank" class="text-blue-600 font-semibold hover:underline">Lire la source →</a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function filtrer() {
+      const texte = document.getElementById('searchInput').value.toLowerCase();
+      const parti = document.getElementById('partiFilter').value.toLowerCase();
+      const filtres = toutesActivites.filter(item => {
+        const matchTexte = (item.titre + ' ' + (item.resume_ia || '') + ' ' + (item.deputes?.nom_complet || '') + ' ' + (item.lieu || '')).toLowerCase().includes(texte);
+        const matchParti = !parti || (item.deputes?.parti || '').toLowerCase().includes(parti);
+        return matchTexte && matchParti;
+      });
+      afficherActivites(filtres);
+    }
+
+    document.getElementById('searchInput').addEventListener('input', filtrer);
+    document.getElementById('partiFilter').addEventListener('change', filtrer);
+
+    chargerDonnees();
+  </script>
+</body>
+</html>
