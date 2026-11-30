@@ -1,0 +1,21 @@
+name: Importer les 127 deputes
+
+on:
+  workflow_dispatch: # Permet de le lancer manuellement d'un clic
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer les librairies
+        run: pip install pandas supabase
+      - name: Executer le script
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python import_deputes.py
