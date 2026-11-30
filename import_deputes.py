@@ -6,27 +6,21 @@ url = os.environ.get("SUPABASE_URL")
 key = os.environ.get("SUPABASE_KEY")
 supabase = create_client(url, key)
 
-# Lecture avec utf-8-sig pour supprimer le caractère invisible en début de fichier
 try:
     df = pd.read_csv("deputees_deputes_en_fonction.csv", sep=None, engine="python", encoding="utf-8-sig")
 except UnicodeDecodeError:
     df = pd.read_csv("deputees_deputes_en_fonction.csv", sep=None, engine="python", encoding="latin-1")
 
-# Nettoyage des espaces ou caractères spéciaux dans les noms de colonnes
 df.columns = [c.strip().replace('\ufeff', '') for c in df.columns]
-print("Colonnes détectées :", list(df.columns))
+print("Colonnes :", list(df.columns))
 
 deputes_dict = {}
 
 for _, row in df.iterrows():
-    # On prend la première colonne (Id) quelle que soit sa casse
-    dep_id = row.iloc[0]
-    if pd.isna(dep_id):
+    val_id = row[df.columns[0]]
+    if pd.isna(val_id):
         continue
-    try:
-        dep_id = int(float(dep_id))
-    except ValueError:
-        continue
+    dep_id = int(float(val_id))
     
     nom_complet = f"{str(row.get('Prenom', '')).strip()} {str(row.get('Nom', '')).strip()}"
     circonscription = str(row.get("Circonscription", "")).strip()
@@ -34,11 +28,11 @@ for _, row in df.iterrows():
     parti = ""
     fonction = ""
     for col in df.columns:
-        col_low = col.lower()
-        if "allegeance" in col_low or "allégeance" in col_low or "parti" in col_low:
+        c = col.lower()
+        if "allegeance" in c or "allégeance" in c or "parti" in c:
             if pd.notna(row[col]):
                 parti = str(row[col]).strip()
-        if "fonction" in col_low or "titre" in col_low:
+        if "fonction" in c or "titre" in c:
             if pd.notna(row[col]):
                 fonction = str(row[col]).strip()
                 
@@ -50,15 +44,11 @@ for _, row in df.iterrows():
             "parti": parti,
             "role": fonction
         }
-    else:
-        if fonction and fonction not in deputes_dict[dep_id]["role"]:
-            deputes_dict[dep_id]["role"] = f"{deputes_dict[dep_id]['role']} | {fonction}".strip(" | ")
+    elif fonction and fonction not in deputes_dict[dep_id]["role"]:
+        deputes_dict[dep_id]["role"] = f"{deputes_dict[dep_id]['role']} | {fonction}".strip(" | ")
 
-liste_deputes = list(deputes_dict.values())
-print(f"Nombre de députés uniques trouvés : {len(liste_deputes)}")
+liste = list(deputes_dict.values())
+print("Total trouvé :", len(liste))
 
-if len(liste_deputes) > 0:
-    supabase.table("deputes").upsert(liste_deputes).execute()
-    print("Importation réussie dans Supabase !")
-else:
-    raise ValueError("Aucun député trouvé dans le CSV !")
+supabase.table("deputes").upsert(liste).execute()
+print("SUCCÈS !")
