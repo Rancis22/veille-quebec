@@ -2,9 +2,7 @@ import os
 import re
 import json
 import httpx
-import feedparser
 from datetime import datetime
-from time import mktime
 from supabase import create_client
 
 url = os.environ.get("SUPABASE_URL")
@@ -16,13 +14,13 @@ res = supabase.table("deputes").select("id, nom_complet, circonscription, parti,
 deputes = res.data or []
 print(f"Députés chargés : {len(deputes)}")
 
-# 2. Flux RSS officiels et médias québécois (testés avec httpx)
+# 2. Flux RSS québécois lus via le relais public gratuit rss2json
 sources_rss = [
-    {"url": "https://radio-canada.ca", "type": "Actualité Politique (Radio-Canada)"},
+    {"url": "https://radio-canada.ca", "type": "Politique Québec (Radio-Canada)"},
     {"url": "https://radio-canada.ca", "type": "Région Québec (Radio-Canada)"},
     {"url": "https://radio-canada.ca", "type": "Saguenay–Lac-Saint-Jean (Radio-Canada)"},
-    {"url": "https://radio-canada.ca", "type": "Grands titres Québec (Radio-Canada)"},
-    {"url": "https://newswire.ca", "type": "Communiqué Officiel (CNW)"}
+    {"url": "https://ledevoir.com", "type": "Politique (Le Devoir)"},
+    {"url": "https://lapresse.ca", "type": "Politique (La Presse)"}
 ]
 
 def nettoyer_html(texte):
@@ -31,21 +29,20 @@ def nettoyer_html(texte):
 for source in sources_rss:
     try:
         resp = httpx.get(
-            source["url"],
-            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"},
-            follow_redirects=True,
+            "https://rss2json.com",
+            params={"rss_url": source["url"]},
             timeout=15.0
         )
-        resp.raise_for_status()
-        feed = feedparser.parse(resp.content)
-        print(f"Flux '{source['type']}' : {len(feed.entries)} articles trouvés")
+        data = resp.json()
+        items = data.get("items", [])
+        print(f"Flux '{source['type']}' : {len(items)} articles trouvés")
     except Exception as e:
-        print(f"Erreur téléchargement '{source['type']}' : {e}")
+        print(f"Erreur sur '{source['type']}' : {e}")
         continue
 
-    for entry in feed.entries[:30]:
+    for entry in items[:25]:
         titre = nettoyer_html(entry.get("title", ""))
-        resume = nettoyer_html(entry.get("summary", entry.get("description", "")))
+        resume = nettoyer_html(entry.get("description", ""))
         lien = entry.get("link", "").strip()
         if not titre or not lien:
             continue
@@ -66,15 +63,10 @@ for source in sources_rss:
             elif circo in texte_complet and len(circo) > 4:
                 lieu_trouve = dep["circonscription"]
 
-        # Pour CNW (pancanadien), garder uniquement ce qui touche le Québec ou un député
-        if "CNW" in source["type"]:
-            mots_qc = ["québec", "ministre", "gouvernement", "assemblée nationale", "caq", "pq", "plq", "qs"]
-            if not depute_trouve_id and not any(m in texte_complet for m in mots_qc):
-                continue
-
-        if hasattr(entry, "published_parsed") and entry.published_parsed:
-            dt = datetime.fromtimestamp(mktime(entry.published_parsed)).isoformat()
-        else:
+        pub_date = entry.get("pubDate", "")
+        try:
+            dt = datetime.strptime(pub_date, "%Y-%m-%d %H:%M:%S").isoformat()
+        except Exception:
             dt = datetime.utcnow().isoformat()
 
         activite = {
