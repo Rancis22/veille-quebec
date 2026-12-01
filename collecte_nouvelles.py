@@ -27,7 +27,7 @@ def nettoyer_html(texte):
 def tronquer_propre(texte, max_len=350):
     if len(texte) <= max_len:
         return texte
-    return texte[:max_len].rsplit(" ", 1) + "..."
+    return texte[:max_len].rsplit(" ", 1)[0] + "..."
 
 def associer_depute(texte_complet):
     depute_id = None
@@ -43,35 +43,47 @@ def associer_depute(texte_complet):
             lieu = dep["circonscription"]
     return depute_id, lieu
 
-# 2. Sources ciblées sur l'activité parlementaire et les députés
+# 2A. Sources officielles (Gouvernement & Assemblée nationale)
 url_qc = "https://quebec.ca" + "/fil-de-presse.rss"
-url_assnat_actu = "https://assnat.qc.ca" + "/fr/rss/actualites.rss"
-url_assnat_pl = "https://assnat.qc.ca" + "/fr/rss/projets-loi.rss"
+url_assnat = "https://assnat.qc.ca" + "/fr/actualites-salle-presse/nouvelles/index.html?format=rss"
 
-flux_deputes = [
+flux_sources = [
     {
         "url": url_qc,
         "type": "Communiqué & Point de presse",
-        "exiger_depute": True  # Ne garde que si un député est nommé
+        "exiger_depute": True,
+        "depute_force": None
     },
     {
-        "url": url_assnat_actu,
-        "type": "Assemblée nationale • Actualités",
-        "exiger_depute": False
-    },
-    {
-        "url": url_assnat_pl,
-        "type": "Assemblée nationale • Projets de loi",
-        "exiger_depute": False
+        "url": url_assnat,
+        "type": "Assemblée nationale",
+        "exiger_depute": False,
+        "depute_force": None
     }
 ]
+
+# 2B. Exemple pour ajouter les flux RSS sociaux (X via xcancel/Nitter, Bluesky, FetchRSS)
+# Remplace les exemples ci-dessous par les vrais comptes des députés
+flux_sociaux = [
+    # {"nom_depute": "Paul St-Pierre Plamondon", "url": "https://xcancel.com", "reseau": "X (Twitter)"},
+    # {"nom_depute": "Gabriel Nadeau-Dubois", "url": "https://bsky.app", "reseau": "Bluesky"},
+]
+
+for item in flux_sociaux:
+    dep_trouve = next((d["id"] for d in deputes if item["nom_depute"].lower() in d["nom_complet"].lower()), None)
+    flux_sources.append({
+        "url": item["url"],
+        "type": f"Réseaux sociaux • {item['reseau']}",
+        "exiger_depute": False,
+        "depute_force": dep_trouve
+    })
 
 headers_browser = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"
 }
 
-for source in flux_deputes:
+for source in flux_sources:
     try:
         resp = httpx.get(source["url"], headers=headers_browser, follow_redirects=True, timeout=15.0)
         print(f"Flux '{source['type']}' -> Statut HTTP {resp.status_code}")
@@ -81,9 +93,10 @@ for source in flux_deputes:
             for entry in feed.entries[:30]:
                 titre = nettoyer_html(entry.get("title", ""))
                 
+                # Correction du [0] sur entry.content
                 contenu_brut = ""
                 if "content" in entry and len(entry.content) > 0:
-                    contenu_brut = entry.content.get("value", "")
+                    contenu_brut = entry.content[0].get("value", "")
                 else:
                     contenu_brut = entry.get("summary", entry.get("description", ""))
                 
@@ -93,9 +106,13 @@ for source in flux_deputes:
                     continue
 
                 texte_complet = f"{titre} {resume}".lower()
-                dep_id, lieu = associer_depute(texte_complet)
+                
+                if source["depute_force"]:
+                    dep_id = source["depute_force"]
+                    lieu = next((d["circonscription"] for d in deputes if d["id"] == dep_id), None)
+                else:
+                    dep_id, lieu = associer_depute(texte_complet)
 
-                # Filtre : ignore les communiqués génériques sans député mentionné
                 if source["exiger_depute"] and dep_id is None:
                     continue
 
