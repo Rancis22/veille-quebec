@@ -2,6 +2,7 @@ import os
 import re
 import json
 import urllib.parse
+import urllib.request
 import feedparser
 from datetime import datetime
 from time import mktime
@@ -28,10 +29,18 @@ def nettoyer_html(texte):
     return re.sub(r'<[^<]+?>', '', texte or '').strip()
 
 for req in requetes:
-    query_encoded = urllib.parse.quote(req["q"])
-    rss_url = f"https://google.com{query_encoded}&hl=fr-CA&gl=CA"
-    feed = feedparser.parse(rss_url)
-    print(f"Flux '{req['type']}' : {len(feed.entries)} articles trouvés")
+    query_encoded = urllib.parse.quote_plus(req["q"])
+    rss_url = f"https://google.com{query_encoded}&hl=fr-CA&gl=CA&ceid=CA:fr"
+    
+    try:
+        req_http = urllib.request.Request(rss_url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req_http, timeout=15) as resp:
+            xml_data = resp.read()
+        feed = feedparser.parse(xml_data)
+        print(f"Flux '{req['type']}' : {len(feed.entries)} articles trouvés")
+    except Exception as e:
+        print(f"Erreur téléchargement '{req['type']}' : {e}")
+        continue
 
     for entry in feed.entries[:25]:
         titre = nettoyer_html(entry.get("title", ""))
