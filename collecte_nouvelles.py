@@ -20,7 +20,6 @@ print(f"Députés chargés : {len(deputes)}")
 def nettoyer_html(texte):
     if not texte:
         return ""
-    # Supprime les balises HTML, décode les entités (&nbsp;, &#039;, etc.) et nettoie les espaces
     sans_html = re.sub(r'<[^<]+?>', ' ', texte)
     decode = html.unescape(sans_html)
     return " ".join(decode.split()).strip()
@@ -28,8 +27,7 @@ def nettoyer_html(texte):
 def tronquer_propre(texte, max_len=350):
     if len(texte) <= max_len:
         return texte
-    # Coupe au dernier espace complet avant max_len
-    return texte[:max_len].rsplit(" ", 1)[0] + "..."
+    return texte[:max_len].rsplit(" ", 1) + "..."
 
 def associer_depute(texte_complet):
     depute_id = None
@@ -47,14 +45,23 @@ def associer_depute(texte_complet):
 
 # 2A. Source 1 : Flux RSS officiels
 flux_officiels = [
-    {"url": "https://www.quebec.ca/fil-de-presse.rss", "type": "Communiqué Gouvernement du Québec"},
-    {"url": "https://www.ville.quebec.qc.ca/Rss/rss.aspx?f=gen", "type": "Communiqué Ville de Québec"},
-    {"url": "https://canada.ca", "type": "Gouvernement du Canada (Québec)"}
+    {
+        "url": "https://quebec.ca",
+        "type": "Communiqué Gouvernement du Québec"
+    },
+    {
+        "url": "https://quebec.qc.ca",
+        "type": "Communiqué Ville de Québec"
+    },
+    {
+        "url": "https://canada.ca",
+        "type": "Communiqué Gouvernement du Canada (Québec)"
+    }
 ]
 
 headers_browser = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-    "Accept": "application/rss+xml, application/xml, text/xml, */*"
+    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"
 }
 
 for source in flux_officiels:
@@ -67,10 +74,9 @@ for source in flux_officiels:
             for entry in feed.entries[:30]:
                 titre = nettoyer_html(entry.get("title", ""))
                 
-                # Récupère le texte complet dans content:encoded si disponible, sinon summary
                 contenu_brut = ""
                 if "content" in entry and len(entry.content) > 0:
-                    contenu_brut = entry.content[0].value
+                    contenu_brut = entry.content.value
                 else:
                     contenu_brut = entry.get("summary", entry.get("description", ""))
                 
