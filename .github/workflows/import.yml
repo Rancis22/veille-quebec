@@ -2,8 +2,11 @@ name: Collecte quotidienne des annonces
 
 on:
   schedule:
-    - cron: '0 * * * *' # Tourne automatiquement toutes les heures
-  workflow_dispatch:   # Permet aussi de le lancer manuellement
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   collecte:
@@ -21,3 +24,9 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: python collecte_nouvelles.py
+      - name: Sauvegarder donnees.json
+        run: |
+          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add donnees.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Mise à jour des données" && git push)
