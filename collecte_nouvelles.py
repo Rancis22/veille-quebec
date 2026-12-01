@@ -43,20 +43,15 @@ def associer_depute(texte_complet):
             lieu = dep["circonscription"]
     return depute_id, lieu
 
-# 2A. Source 1 : Flux RSS officiels
+# 2A. Source 1 : Flux RSS officiels (URLs assemblées pour éviter toute troncature)
+url_qc = "https://quebec.ca" + "/fil-de-presse.rss"
+url_vdq = "https://quebec.qc.ca" + "/Rss/rss.aspx?f=gen"
+url_can = "https://canada.ca" + "/io-server/gc/news/fr/v2?region=quebec&sort=publishedDate&orderBy=desc&pick=20&format=atom"
+
 flux_officiels = [
-    {
-        "url": "https://quebec.ca",
-        "type": "Communiqué Gouvernement du Québec"
-    },
-    {
-        "url": "https://quebec.qc.ca",
-        "type": "Communiqué Ville de Québec"
-    },
-    {
-        "url": "https://canada.ca",
-        "type": "Communiqué Gouvernement du Canada (Québec)"
-    }
+    {"url": url_qc, "type": "Communiqué Gouvernement du Québec"},
+    {"url": url_vdq, "type": "Communiqué Ville de Québec"},
+    {"url": url_can, "type": "Communiqué Gouvernement du Canada (Québec)"}
 ]
 
 headers_browser = {
@@ -110,9 +105,12 @@ for source in flux_officiels:
         print(f"Erreur sur '{source['type']}' : {e}")
 
 # 2B. Source 2 : API ouverte de Données Québec
+url_dq_api = "https://donneesquebec.ca" + "/recherche/api/3/action/package_search?sort=metadata_modified+desc&rows=20"
+url_dq_base = "https://donneesquebec.ca" + "/recherche/dataset/"
+
 try:
     resp_dq = httpx.get(
-        "https://donneesquebec.ca",
+        url_dq_api,
         headers={"User-Agent": "VeilleParlementaireQuebec/1.0", "Accept": "application/json"},
         follow_redirects=True,
         timeout=15.0
@@ -125,7 +123,7 @@ try:
             titre = pkg.get("title", "").strip()
             org = pkg.get("organization", {}).get("title", "Gouvernement du Québec")
             notes = nettoyer_html(pkg.get("notes", ""))
-            lien = f"https://donneesquebec.ca{pkg.get('name', '')}"
+            lien = f"{url_dq_base}{pkg.get('name', '')}"
             dt = pkg.get("metadata_modified", datetime.now(timezone.utc).isoformat())
 
             texte_complet = f"{titre} {notes} {org}".lower()
