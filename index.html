@@ -4,32 +4,50 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Veille Québec — L'activité quotidienne des 127 députés</title>
-  <link href="https://jsdelivr.net" rel="stylesheet">
-  <script src="https://unpkg.com"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #f1f5f9; color: #0f172a; line-height: 1.5; }
+    header { background: #1e3a8a; color: white; padding: 24px 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+    .container { max-width: 960px; margin: 0 auto; }
+    .header-flex { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    h1 { font-size: 1.6rem; font-weight: 700; }
+    .subtitle { color: #bfdbfe; font-size: 0.9rem; margin-top: 4px; }
+    .badge-update { background: #1e40af; border: 1px solid #3b82f6; padding: 6px 12px; border-radius: 8px; font-size: 0.8rem; }
+    main { padding: 28px 16px; }
+    .filters { background: white; padding: 16px; border-radius: 12px; border: 1px solid #e2e8f0; display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    input, select { padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; background: white; }
+    input { flex: 1; min-width: 220px; }
+    .card { background: white; padding: 20px; border-radius: 12px; border: 1px solid #e2e8f0; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); transition: border-color 0.2s; }
+    .card:hover { border-color: #3b82f6; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: #64748b; margin-bottom: 8px; gap: 8px; flex-wrap: wrap; }
+    .tag { background: #eff6ff; color: #1d4ed8; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+    .card h2 { font-size: 1.15rem; margin-bottom: 8px; }
+    .card h2 a { color: #0f172a; text-decoration: none; }
+    .card h2 a:hover { color: #1d4ed8; text-decoration: underline; }
+    .resume { color: #475569; font-size: 0.92rem; margin-bottom: 14px; }
+    .card-footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #f1f5f9; padding-top: 12px; font-size: 0.85rem; flex-wrap: wrap; gap: 8px; }
+    .source-link { color: #2563eb; font-weight: 600; text-decoration: none; }
+    .source-link:hover { text-decoration: underline; }
+    .msg { text-align: center; padding: 40px; color: #64748b; background: white; border-radius: 12px; border: 1px solid #e2e8f0; }
+    .error { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
+  </style>
 </head>
-<body class="bg-gray-100 text-gray-900 font-sans">
+<body>
 
-  <!-- En-tête -->
-  <header class="bg-blue-900 text-white shadow-lg">
-    <div class="max-w-5xl mx-auto px-4 py-6">
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-        <div>
-          <h1 class="text-2xl font-bold">⚜️ Veille Parlementaire Québec</h1>
-          <p class="text-blue-200 text-sm mt-1">Suivi quotidien des annonces, travaux et activités des 127 députés</p>
-        </div>
-        <div class="text-xs bg-blue-800 px-3 py-2 rounded-lg border border-blue-700">
-          Mise à jour automatique toutes les heures
-        </div>
+  <header>
+    <div class="container header-flex">
+      <div>
+        <h1>⚜️ Veille Parlementaire Québec</h1>
+        <p class="subtitle">Suivi quotidien des annonces, travaux et activités des 127 députés</p>
       </div>
+      <div class="badge-update">Mise à jour automatique toutes les heures</div>
     </div>
   </header>
 
-  <!-- Filtres -->
-  <main class="max-w-5xl mx-auto px-4 py-8">
-    <div class="bg-white p-4 rounded-xl shadow border border-gray-200 mb-6 flex flex-col md:flex-row gap-4">
-      <input type="text" id="searchInput" placeholder="Rechercher un député, une circonscription ou un sujet..." 
-             class="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
-      <select id="partiFilter" class="px-4 py-2 border border-gray-300 rounded-lg bg-white">
+  <main class="container">
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Rechercher un député, une circonscription ou un sujet...">
+      <select id="partiFilter">
         <option value="">Tous les partis</option>
         <option value="Coalition avenir Québec">CAQ</option>
         <option value="Parti québécois">Parti québécois</option>
@@ -40,43 +58,47 @@
       </select>
     </div>
 
-    <!-- Fil d'actualité -->
-    <div id="feed" class="space-y-4">
-      <p class="text-center text-gray-500 py-10">Chargement des activités en cours...</p>
+    <div id="feed">
+      <div class="msg">Chargement des activités en cours...</div>
     </div>
   </main>
 
   <script>
     const SUPABASE_URL = 'https://supabase.co';
-    const SUPABASE_ANON_KEY = 'sb_publishable_YBc1RNL6gsMvFZwNbeaSMA_Zpt8KYsQ';
+    const SUPABASE_KEY = 'sb_publishable_YBc1RNL6gsMvFZwNbeaSMA_Zpt8KYsQ';
 
     let toutesActivites = [];
 
     async function chargerDonnees() {
       const feed = document.getElementById('feed');
       try {
-        const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-        const { data, error } = await db
-          .from('activites')
-          .select('*, deputes(nom_complet, circonscription, parti, role)')
-          .order('date_publication', { ascending: false })
-          .limit(100);
+        const response = await fetch(
+          `${SUPABASE_URL}/rest/v1/activites?select=*,deputes(nom_complet,circonscription,parti,role)&order=date_publication.desc&limit=100`,
+          {
+            headers: {
+              'apikey': SUPABASE_KEY,
+              'Authorization': `Bearer ${SUPABASE_KEY}`
+            }
+          }
+        );
 
-        if (error) {
-          feed.innerHTML = `<div class="bg-red-50 text-red-700 p-4 rounded-lg border border-red-200">Erreur Supabase : ${error.message}</div>`;
+        if (!response.ok) {
+          const errText = await response.text();
+          feed.innerHTML = `<div class="msg error">Erreur Supabase (${response.status}) : ${errText}</div>`;
           return;
         }
-        toutesActivites = data || [];
+
+        toutesActivites = await response.json();
         afficherActivites(toutesActivites);
       } catch (err) {
-        feed.innerHTML = `<div class="bg-red-50 text-red-700 p-4 rounded-lg border border-red-200">Erreur de connexion : ${err.message}</div>`;
+        feed.innerHTML = `<div class="msg error">Erreur de connexion : ${err.message}</div>`;
       }
     }
 
     function afficherActivites(liste) {
       const feed = document.getElementById('feed');
-      if (liste.length === 0) {
-        feed.innerHTML = `<div class="bg-white p-8 rounded-xl text-center text-gray-500 border border-gray-200">Aucune activité enregistrée pour le moment.</div>`;
+      if (!liste || liste.length === 0) {
+        feed.innerHTML = `<div class="msg">Aucune activité trouvée pour le moment.</div>`;
         return;
       }
 
@@ -86,22 +108,18 @@
         });
         const dep = item.deputes;
         return `
-          <article class="bg-white p-5 rounded-xl shadow-sm border border-gray-200 hover:border-blue-400 transition">
-            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-gray-500 mb-2">
-              <span class="font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-full">${item.type_activite}</span>
+          <article class="card">
+            <div class="card-top">
+              <span class="tag">${item.type_activite}</span>
               <span>${date}</span>
             </div>
-            <h2 class="text-lg font-bold text-gray-900 mb-2">
-              <a href="${item.source_url}" target="_blank" class="hover:text-blue-700 hover:underline">${item.titre}</a>
-            </h2>
-            <p class="text-gray-600 text-sm mb-3">${item.resume_ia || ''}</p>
-            <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-gray-100 text-xs">
+            <h2><a href="${item.source_url}" target="_blank">${item.titre}</a></h2>
+            <p class="resume">${item.resume_ia || ''}</p>
+            <div class="card-footer">
               ${dep ? `
-                <div class="font-medium text-gray-800">
-                  👤 <strong>${dep.nom_complet}</strong> • ${dep.circonscription} <span class="text-gray-500">(${dep.parti || ''})</span>
-                </div>
-              ` : `<div class="text-gray-500">🏛️ Gouvernement / Assemblée nationale ${item.lieu ? '• ' + item.lieu : ''}</div>`}
-              <a href="${item.source_url}" target="_blank" class="text-blue-600 font-semibold hover:underline">Lire la source →</a>
+                <div>👤 <strong>${dep.nom_complet}</strong> • ${dep.circonscription} (${dep.parti || ''})</div>
+              ` : `<div>🏛️ Gouvernement / Assemblée nationale ${item.lieu ? '• ' + item.lieu : ''}</div>`}
+              <a href="${item.source_url}" target="_blank" class="source-link">Lire la source →</a>
             </div>
           </article>
         `;
