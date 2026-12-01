@@ -1,5 +1,6 @@
 import os
 import re
+import html
 import json
 import httpx
 import feedparser
@@ -17,7 +18,18 @@ deputes = res.data or []
 print(f"Députés chargés : {len(deputes)}")
 
 def nettoyer_html(texte):
-    return re.sub(r'<[^<]+?>', '', texte or '').strip()
+    if not texte:
+        return ""
+    # Supprime les balises HTML, décode les entités (&nbsp;, &#039;, etc.) et nettoie les espaces
+    sans_html = re.sub(r'<[^<]+?>', ' ', texte)
+    decode = html.unescape(sans_html)
+    return " ".join(decode.split()).strip()
+
+def tronquer_propre(texte, max_len=350):
+    if len(texte) <= max_len:
+        return texte
+    # Coupe au dernier espace complet avant max_len
+    return texte[:max_len].rsplit(" ", 1)[0] + "..."
 
 def associer_depute(texte_complet):
     depute_id = None
@@ -33,7 +45,7 @@ def associer_depute(texte_complet):
             lieu = dep["circonscription"]
     return depute_id, lieu
 
-# 2A. Source 1 : Fil de presse RSS officiel du Gouvernement du Québec (communiqués et invitations médias)
+# 2A. Source 1 : Flux RSS officiels
 flux_officiels = [
     {"url": "https://www.quebec.ca/fil-de-presse.rss", "type": "Communiqué Gouvernement du Québec"},
     {"url": "https://www.ville.quebec.qc.ca/Rss/rss.aspx?f=gen", "type": "Communiqué Ville de Québec"},
@@ -54,7 +66,15 @@ for source in flux_officiels:
             print(f"  Entrées RSS trouvées : {len(feed.entries)}")
             for entry in feed.entries[:30]:
                 titre = nettoyer_html(entry.get("title", ""))
-                resume = nettoyer_html(entry.get("summary", entry.get("description", "")))
+                
+                # Récupère le texte complet dans content:encoded si disponible, sinon summary
+                contenu_brut = ""
+                if "content" in entry and len(entry.content) > 0:
+                    contenu_brut = entry.content[0].value
+                else:
+                    contenu_brut = entry.get("summary", entry.get("description", ""))
+                
+                resume = nettoyer_html(contenu_brut)
                 lien = entry.get("link", "").strip()
                 if not titre or not lien:
                     continue
@@ -72,7 +92,7 @@ for source in flux_officiels:
                     "date_publication": dt,
                     "type_activite": source["type"],
                     "titre": titre,
-                    "resume_ia": resume[:350] + "..." if len(resume) > 350 else resume,
+                    "resume_ia": tronquer_propre(resume, 350),
                     "lieu": lieu,
                     "source_url": lien
                 }
@@ -83,7 +103,7 @@ for source in flux_officiels:
     except Exception as e:
         print(f"Erreur sur '{source['type']}' : {e}")
 
-# 2B. Source 2 : API ouverte de Données Québec (sans /3)
+# 2B. Source 2 : API ouverte de Données Québec
 try:
     resp_dq = httpx.get(
         "https://donneesquebec.ca",
@@ -110,7 +130,7 @@ try:
                 "date_publication": dt,
                 "type_activite": f"Données Ouvertes • {org}",
                 "titre": titre,
-                "resume_ia": notes[:350] + "..." if len(notes) > 350 else notes,
+                "resume_ia": tronquer_propre(notes, 350),
                 "lieu": lieu or "Québec",
                 "source_url": lien
             }
