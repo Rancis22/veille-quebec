@@ -69,25 +69,22 @@
     async function chargerDonnees() {
       const feed = document.getElementById('feed');
       try {
-        const response = await fetch('/api/donnees');
-        const data = await response.json();
-
-        if (!response.ok || data.error) {
-          feed.innerHTML = `<div class="msg error">Erreur : ${data.error || response.status}</div>`;
+        const response = await fetch('./donnees.json?v=' + Date.now());
+        if (!response.ok) {
+          feed.innerHTML = `<div class="msg error">Fichier donnees.json introuvable (${response.status}). Lancez le robot dans GitHub Actions !</div>`;
           return;
         }
-
-        toutesActivites = Array.isArray(data) ? data : [];
+        toutesActivites = await response.json();
         afficherActivites(toutesActivites);
       } catch (err) {
-        feed.innerHTML = `<div class="msg error">Erreur de connexion : ${err.message}</div>`;
+        feed.innerHTML = `<div class="msg error">Erreur : ${err.message}</div>`;
       }
     }
 
     function afficherActivites(liste) {
       const feed = document.getElementById('feed');
       if (!liste || liste.length === 0) {
-        feed.innerHTML = `<div class="msg">Aucune activité trouvée pour le moment.</div>`;
+        feed.innerHTML = `<div class="msg">Aucune activité enregistrée pour le moment.</div>`;
         return;
       }
 
