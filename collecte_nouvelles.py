@@ -29,7 +29,7 @@ def nettoyer_html(texte):
 
 for req in requetes:
     query_encoded = urllib.parse.quote(req["q"])
-    rss_url = f"https://google.com{query_encoded}&hl=fr-CA&gl=CA&ceid=CA%3Afr"
+    rss_url = f"https://google.com{query_encoded}&hl=fr-CA&gl=CA"
     feed = feedparser.parse(rss_url)
     print(f"Flux '{req['type']}' : {len(feed.entries)} articles trouvés")
 
