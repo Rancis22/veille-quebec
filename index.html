@@ -64,31 +64,20 @@
   </main>
 
   <script>
-    const SUPABASE_URL = '/supabase';
-    const SUPABASE_KEY = 'sb_publishable_YBc1RNL6gsMvFZwNbeaSMA_Zpt8KYsQ';
-
     let toutesActivites = [];
 
     async function chargerDonnees() {
       const feed = document.getElementById('feed');
       try {
-        const response = await fetch(
-          `${SUPABASE_URL}/rest/v1/activites?select=*,deputes(nom_complet,circonscription,parti,role)&order=date_publication.desc&limit=100`,
-          {
-            headers: {
-              'apikey': SUPABASE_KEY,
-              'Authorization': `Bearer ${SUPABASE_KEY}`
-            }
-          }
-        );
+        const response = await fetch('/api/donnees');
+        const data = await response.json();
 
-        if (!response.ok) {
-          const errText = await response.text();
-          feed.innerHTML = `<div class="msg error">Erreur Supabase (${response.status}) : ${errText}</div>`;
+        if (!response.ok || data.error) {
+          feed.innerHTML = `<div class="msg error">Erreur : ${data.error || response.status}</div>`;
           return;
         }
 
-        toutesActivites = await response.json();
+        toutesActivites = Array.isArray(data) ? data : [];
         afficherActivites(toutesActivites);
       } catch (err) {
         feed.innerHTML = `<div class="msg error">Erreur de connexion : ${err.message}</div>`;
