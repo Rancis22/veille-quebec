@@ -16,42 +16,43 @@ res = supabase.table("deputes").select("id, nom_complet, circonscription, parti,
 deputes = res.data or []
 print(f"Députés chargés : {len(deputes)}")
 
-# 2. Flux RSS Google Actualités Québec (via httpx, déjà inclus avec supabase)
-requetes = [
-    {"q": "gouvernement du Québec annonce ministre", "type": "Annonce Gouvernement"},
-    {"q": "Assemblée nationale Québec projet de loi", "type": "Assemblée nationale"},
-    {"q": "député circonscription Québec visite inauguration", "type": "Terrain & Circonscriptions"},
-    {"q": "Politique Québec CAQ PQ PLQ QS PCQ", "type": "Actualité Politique"}
+# 2. Flux RSS officiels et médias québécois (testés avec httpx)
+sources_rss = [
+    {"url": "https://radio-canada.ca", "type": "Actualité Politique (Radio-Canada)"},
+    {"url": "https://radio-canada.ca", "type": "Région Québec (Radio-Canada)"},
+    {"url": "https://radio-canada.ca", "type": "Saguenay–Lac-Saint-Jean (Radio-Canada)"},
+    {"url": "https://radio-canada.ca", "type": "Grands titres Québec (Radio-Canada)"},
+    {"url": "https://newswire.ca", "type": "Communiqué Officiel (CNW)"}
 ]
 
 def nettoyer_html(texte):
     return re.sub(r'<[^<]+?>', '', texte or '').strip()
 
-for req in requetes:
+for source in sources_rss:
     try:
         resp = httpx.get(
-            "https://google.com",
-            params={"q": req["q"], "hl": "fr-CA", "gl": "CA", "ceid": "CA:fr"},
-            headers={"User-Agent": "Mozilla/5.0"},
+            source["url"],
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"},
             follow_redirects=True,
             timeout=15.0
         )
         resp.raise_for_status()
         feed = feedparser.parse(resp.content)
-        print(f"Flux '{req['type']}' : {len(feed.entries)} articles trouvés")
+        print(f"Flux '{source['type']}' : {len(feed.entries)} articles trouvés")
     except Exception as e:
-        print(f"Erreur téléchargement '{req['type']}' : {e}")
+        print(f"Erreur téléchargement '{source['type']}' : {e}")
         continue
 
-    for entry in feed.entries[:25]:
+    for entry in feed.entries[:30]:
         titre = nettoyer_html(entry.get("title", ""))
-        resume = nettoyer_html(entry.get("summary", ""))
+        resume = nettoyer_html(entry.get("summary", entry.get("description", "")))
         lien = entry.get("link", "").strip()
         if not titre or not lien:
             continue
 
         texte_complet = f"{titre} {resume}".lower()
 
+        # Associer automatiquement un des 127 députés ou une circonscription
         depute_trouve_id = None
         lieu_trouve = None
 
@@ -65,6 +66,12 @@ for req in requetes:
             elif circo in texte_complet and len(circo) > 4:
                 lieu_trouve = dep["circonscription"]
 
+        # Pour CNW (pancanadien), garder uniquement ce qui touche le Québec ou un député
+        if "CNW" in source["type"]:
+            mots_qc = ["québec", "ministre", "gouvernement", "assemblée nationale", "caq", "pq", "plq", "qs"]
+            if not depute_trouve_id and not any(m in texte_complet for m in mots_qc):
+                continue
+
         if hasattr(entry, "published_parsed") and entry.published_parsed:
             dt = datetime.fromtimestamp(mktime(entry.published_parsed)).isoformat()
         else:
@@ -73,7 +80,7 @@ for req in requetes:
         activite = {
             "depute_id": depute_trouve_id,
             "date_publication": dt,
-            "type_activite": req["type"],
+            "type_activite": source["type"],
             "titre": titre,
             "resume_ia": resume[:350] + "..." if len(resume) > 350 else resume,
             "lieu": lieu_trouve,
