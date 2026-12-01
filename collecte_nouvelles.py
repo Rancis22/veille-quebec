@@ -16,7 +16,7 @@ res = supabase.table("deputes").select("id, nom_complet, circonscription, parti,
 deputes = res.data or []
 print(f"Députés chargés : {len(deputes)}")
 
-# 2. Flux RSS Google Actualités Québec (regroupe annonces gouvernementales, Parlement et presse régionale)
+# 2. Flux RSS Google Actualités Québec
 requetes = [
     {"q": "gouvernement du Québec annonce ministre", "type": "Annonce Gouvernement"},
     {"q": "Assemblée nationale Québec projet de loi", "type": "Assemblée nationale"},
@@ -29,7 +29,7 @@ def nettoyer_html(texte):
 
 for req in requetes:
     query_encoded = urllib.parse.quote(req["q"])
-    rss_url = f"https://google.com{query_encoded}&hl=fr-CA&gl=CA&ceid=CA:fr"
+    rss_url = f"https://google.com{query_encoded}&hl=fr-CA&gl=CA&ceid=CA%3Afr"
     feed = feedparser.parse(rss_url)
     print(f"Flux '{req['type']}' : {len(feed.entries)} articles trouvés")
 
@@ -42,7 +42,6 @@ for req in requetes:
 
         texte_complet = f"{titre} {resume}".lower()
 
-        # Associer automatiquement un des 127 députés ou une circonscription
         depute_trouve_id = None
         lieu_trouve = None
 
