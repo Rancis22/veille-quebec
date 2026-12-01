@@ -1,4 +1,5 @@
 import os
+import json
 import feedparser
 from datetime import datetime
 from time import mktime
@@ -8,17 +9,15 @@ url = os.environ.get("SUPABASE_URL")
 key = os.environ.get("SUPABASE_KEY")
 supabase = create_client(url, key)
 
-# 1. Charger la liste des 127 députés depuis Supabase
-res = supabase.table("deputes").select("id, nom_complet, circonscription").execute()
-deputes = res.data
+# 1. Charger la liste des 127 députés
+res = supabase.table("deputes").select("id, nom_complet, circonscription, parti, role").execute()
+deputes = res.data or []
 
-# 2. Flux RSS officiels (Gouvernement du Québec et Assemblée nationale)
+# 2. Flux RSS officiels
 flux_rss = [
     {"url": "https://newswire.ca", "type": "Annonce / Communiqué"},
     {"url": "https://assnat.qc.ca", "type": "Assemblée nationale"}
 ]
-
-nouvelles_ajoutees = 0
 
 for source in flux_rss:
     feed = feedparser.parse(source["url"])
@@ -28,7 +27,6 @@ for source in flux_rss:
         lien = entry.get("link", "").strip()
         texte_complet = f"{titre} {resume}".lower()
 
-        # Vérifier si l'article concerne le gouvernement du Québec ou un député
         depute_trouve_id = None
         lieu_trouve = None
 
@@ -42,10 +40,8 @@ for source in flux_rss:
             elif circo in texte_complet and len(circo) > 4:
                 lieu_trouve = dep["circonscription"]
 
-        # Filtrer pour garder ce qui touche au Québec ou à un député identifié
         mots_cles_qc = ["québec", "ministre", "gouvernement", "assemblée nationale", "projet de loi"]
         if depute_trouve_id or any(mot in texte_complet for mot in mots_cles_qc):
-            # Date de publication
             if hasattr(entry, "published_parsed") and entry.published_parsed:
                 dt = datetime.fromtimestamp(mktime(entry.published_parsed)).isoformat()
             else:
@@ -62,10 +58,14 @@ for source in flux_rss:
             }
 
             try:
-                # ignore_duplicates=True évite les doublons grâce à source_url unique
                 supabase.table("activites").upsert(activite, on_conflict="source_url", ignore_duplicates=True).execute()
-                nouvelles_ajoutees += 1
             except Exception as e:
                 print(f"Erreur sur {lien}: {e}")
 
-print(f"Collecte terminée. {nouvelles_ajoutees} entrées traitées.")
+# 3. Exporter les 100 dernières activités dans un fichier local donnees.json pour le site web
+res_act = supabase.table("activites").select("*, deputes(nom_complet, circonscription, parti, role)").order("date_publication", desc=True).limit(100).execute()
+
+with open("donnees.json", "w", encoding="utf-8") as f:
+    json.dump(res_act.data or [], f, ensure_ascii=False, indent=2)
+
+print("Fichier donnees.json mis à jour avec succès !")
