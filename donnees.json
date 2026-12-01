@@ -3,9 +3,9 @@
     "id": 1,
     "depute_id": 15383,
     "date_publication": "2026-11-30T16:30:00+00:00",
-    "type_activite": "Communiqué Gouvernement du Québec",
+    "type_activite": "Communiqué & Point de presse",
     "titre": "AVIS AUX MÉDIAS - Point de presse du Parti libéral du Québec",
-    "resume_ia": "QUÉBEC , le 30 nov. 2026 /CNW/ -- Veuillez prendre note que Charles Milliard, chef de l'opposition officielle, tiendra une mêlée de presse le mardi 1er décembre 2026, à 10 h en compagnie d'André Fortin, leader parlementaire, et Frédéric Beauchemin, porte-parole de l'opposition officielle en matière",
+    "resume_ia": "QUÉBEC , le 30 nov. 2026 /CNW/ -- Veuillez prendre note que Charles Milliard, chef de l'opposition officielle, tiendra une mêlée de presse le mardi 1er décembre 2026, à 10 h en compagnie d'André Fortin, leader parlementaire, et Frédéric Beauchemin, porte-parole de l'opposition officielle en matière de finances et de revenu. DATE : 1er décembre...",
     "lieu": "Pontiac",
     "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-point-de-presse-du-parti-liberal-du-quebec-73266",
     "created_at": "2026-12-01T02:01:36.752929+00:00",
@@ -17,12 +17,29 @@
     }
   },
   {
+    "id": 68,
+    "depute_id": 19289,
+    "date_publication": "2026-11-30T14:58:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Serment au peuple québécois : le gouvernement salue une première historique pour les députés de l'Assemblée nationale",
+    "resume_ia": "Décision de la Cour d'appel concernant le serment permettant aux députés de siéger à l'Assemblée nationale QUÉBEC , le 30 nov. 2026 /CNW/ -- Le gouvernement du Québec se réjouit de la décision rendue aujourd'hui par la Cour d'appel du Québec concernant le sursis précédemment imposé par la Cour supérieure. Pour la première fois de son histoire,...",
+    "lieu": "Camille-Laurin",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/serment-au-peuple-quebecois-le-gouvernement-salue-une-premiere-historique-pour-les-deputes-de-lassemblee-nationale-73262",
+    "created_at": "2026-12-01T02:32:09.105438+00:00",
+    "deputes": {
+      "role": "Chef du troisième groupe d’opposition | Député de Camille-Laurin | Membre de la Commission des transports et de l’environnement | Ministre responsable de la Lutte contre l’itinérance | Porte-parole du troisième  groupe d’opposition en matière d’éthique | Porte-parole du troisième  groupe d’opposition pour la Métropole | Porte-parole du troisième groupe d’opposition en matière d’administration gouvernementale et pour le Conseil du trésor | Porte-parole du troisième groupe d’opposition en matière d’économie et d’innovation | Porte-parole du troisième groupe d’opposition en matière d’économie, d’innovation et d’énergie | Porte-parole du troisième groupe d’opposition en matière d’immigration et d’intégration | Porte-parole du troisième groupe d’opposition en matière d’indépendance du Québec | Porte-parole du troisième groupe d’opposition en matière de condition féminine | Porte-parole du troisième groupe d’opposition en matière de finances | Porte-parole du troisième groupe d’opposition en matière de justice | Porte-parole du troisième groupe d’opposition en matière de lutte contre le racisme | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes et de la francophonie canadienne | Porte-parole du troisième groupe d’opposition pour les Relations avec les Premières Nations et les Inuit | Premier ministre | Président du Comité des priorités",
+      "parti": "Parti québécois",
+      "nom_complet": "Paul St-Pierre Plamondon",
+      "circonscription": "Camille-Laurin"
+    }
+  },
+  {
     "id": 7,
     "depute_id": 17947,
     "date_publication": "2026-11-30T10:57:00+00:00",
-    "type_activite": "Communiqué Gouvernement du Québec",
+    "type_activite": "Communiqué & Point de presse",
     "titre": "Renforcer le civisme et agir sur la violence à l'école : un chantier prioritaire pour le gouvernement",
-    "resume_ia": "QUÉBEC , le 30 nov. 2026 /CNW/ -- Afin de donner suite aux engagements pris auprès des Québécois pour prévenir et réduire la violence en milieu scolaire et renforcer le civisme dans les écoles, le ministre de l'Éducation nationale, Joël Arseneau, a annoncé aujourd'hui le lancement du premier chantie",
+    "resume_ia": "QUÉBEC , le 30 nov. 2026 /CNW/ -- Afin de donner suite aux engagements pris auprès des Québécois pour prévenir et réduire la violence en milieu scolaire et renforcer le civisme dans les écoles, le ministre de l'Éducation nationale, Joël Arseneau, a annoncé aujourd'hui le lancement du premier chantier prioritaire de son mandat au moyen d'une série...",
     "lieu": "Îles-de-la-Madeleine",
     "source_url": "https://www.quebec.ca/nouvelles/actualites/details/renforcer-le-civisme-et-agir-sur-la-violence-a-lecole-un-chantier-prioritaire-pour-le-gouvernement-73256",
     "created_at": "2026-12-01T02:01:37.26014+00:00",
@@ -31,6 +48,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Joël Arseneau",
       "circonscription": "Îles-de-la-Madeleine"
+    }
+  },
+  {
+    "id": 70,
+    "depute_id": 20441,
+    "date_publication": "2026-11-30T10:51:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Mission économique à Paris - Le Québec et la France souhaitent renforcer davantage leurs liens économiques et de coopération",
+    "resume_ia": "PARIS , le 30 nov. 2026 /CNW/ -- En marge de la première édition du Forum d'affaires France-Québec, le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, ainsi que le ministre français de l'Économie, des Finances et de la Souveraineté...",
+    "lieu": "Pointe-aux-Trembles",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/mission-economique-a-paris-le-quebec-et-la-france-souhaitent-renforcer-davantage-leurs-liens-economiques-et-de-cooperation-73255",
+    "created_at": "2026-12-01T02:32:09.716978+00:00",
+    "deputes": {
+      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Stéphane Paquet",
+      "circonscription": "Pointe-aux-Trembles"
     }
   }
 ]
