@@ -2,7 +2,9 @@ import os
 import re
 import json
 import httpx
+import feedparser
 from datetime import datetime, timezone
+from time import mktime
 from supabase import create_client
 
 url = os.environ.get("SUPABASE_URL")
@@ -31,18 +33,68 @@ def associer_depute(texte_complet):
             lieu = dep["circonscription"]
     return depute_id, lieu
 
-# 2A. Source 1 : API officielle de Données Québec (Publications et jeux de données des ministères)
+# 2A. Source 1 : Fil de presse RSS officiel du Gouvernement du Québec (communiqués et invitations médias)
+flux_officiels = [
+    {"url": "https://www.quebec.ca/fil-de-presse.rss", "type": "Communiqué Gouvernement du Québec"},
+    {"url": "https://www.ville.quebec.qc.ca/Rss/rss.aspx?f=gen", "type": "Communiqué Ville de Québec"},
+    {"url": "https://canada.ca", "type": "Gouvernement du Canada (Québec)"}
+]
+
+headers_browser = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+    "Accept": "application/rss+xml, application/xml, text/xml, */*"
+}
+
+for source in flux_officiels:
+    try:
+        resp = httpx.get(source["url"], headers=headers_browser, follow_redirects=True, timeout=15.0)
+        print(f"Flux '{source['type']}' -> Statut HTTP {resp.status_code} ({len(resp.content)} octets)")
+        if resp.status_code == 200 and len(resp.content) > 100:
+            feed = feedparser.parse(resp.content)
+            print(f"  Entrées RSS trouvées : {len(feed.entries)}")
+            for entry in feed.entries[:30]:
+                titre = nettoyer_html(entry.get("title", ""))
+                resume = nettoyer_html(entry.get("summary", entry.get("description", "")))
+                lien = entry.get("link", "").strip()
+                if not titre or not lien:
+                    continue
+
+                texte_complet = f"{titre} {resume}".lower()
+                dep_id, lieu = associer_depute(texte_complet)
+
+                if hasattr(entry, "published_parsed") and entry.published_parsed:
+                    dt = datetime.fromtimestamp(mktime(entry.published_parsed), tz=timezone.utc).isoformat()
+                else:
+                    dt = datetime.now(timezone.utc).isoformat()
+
+                activite = {
+                    "depute_id": dep_id,
+                    "date_publication": dt,
+                    "type_activite": source["type"],
+                    "titre": titre,
+                    "resume_ia": resume[:350] + "..." if len(resume) > 350 else resume,
+                    "lieu": lieu,
+                    "source_url": lien
+                }
+                try:
+                    supabase.table("activites").upsert(activite, on_conflict="source_url", ignore_duplicates=True).execute()
+                except Exception as e:
+                    print(f"  Erreur Supabase : {e}")
+    except Exception as e:
+        print(f"Erreur sur '{source['type']}' : {e}")
+
+# 2B. Source 2 : API ouverte de Données Québec (sans /3)
 try:
     resp_dq = httpx.get(
         "https://donneesquebec.ca",
-        headers={"User-Agent": "VeilleParlementaireQuebec/1.0"},
+        headers={"User-Agent": "VeilleParlementaireQuebec/1.0", "Accept": "application/json"},
         follow_redirects=True,
         timeout=15.0
     )
-    print(f"Source 'Données Québec' -> Statut HTTP {resp_dq.status_code}")
-    if resp_dq.status_code == 200:
+    print(f"API Données Québec -> Statut HTTP {resp_dq.status_code} | Type: {resp_dq.headers.get('content-type')}")
+    if resp_dq.status_code == 200 and "json" in resp_dq.headers.get("content-type", ""):
         results = resp_dq.json().get("result", {}).get("results", [])
-        print(f"  Publications trouvées : {len(results)}")
+        print(f"  Publications Données Québec : {len(results)}")
         for pkg in results:
             titre = pkg.get("title", "").strip()
             org = pkg.get("organization", {}).get("title", "Gouvernement du Québec")
@@ -56,7 +108,7 @@ try:
             activite = {
                 "depute_id": dep_id,
                 "date_publication": dt,
-                "type_activite": f"Gouvernement • {org}",
+                "type_activite": f"Données Ouvertes • {org}",
                 "titre": titre,
                 "resume_ia": notes[:350] + "..." if len(notes) > 350 else notes,
                 "lieu": lieu or "Québec",
@@ -68,48 +120,6 @@ try:
                 print(f"  Erreur Supabase DQ : {e}")
 except Exception as e:
     print(f"Erreur Données Québec : {e}")
-
-# 2B. Source 2 : API ouverte de Radio-Canada (Fil d'actualités Politique et Régions)
-try:
-    resp_rc = httpx.get(
-        "https://radio-canada.ca",
-        headers={"User-Agent": "VeilleParlementaireQuebec/1.0"},
-        follow_redirects=True,
-        timeout=15.0
-    )
-    print(f"Source 'Radio-Canada API' -> Statut HTTP {resp_rc.status_code}")
-    if resp_rc.status_code == 200:
-        data_rc = resp_rc.json()
-        items = data_rc.get("items", []) if isinstance(data_rc, dict) else []
-        print(f"  Articles Radio-Canada : {len(items)}")
-        for item in items:
-            titre = nettoyer_html(item.get("title", ""))
-            resume = nettoyer_html(item.get("summary", ""))
-            lien = item.get("url", "")
-            if lien and not lien.startswith("http"):
-                lien = "https://radio-canada.ca" + lien
-            if not titre or not lien:
-                continue
-
-            texte_complet = f"{titre} {resume}".lower()
-            dep_id, lieu = associer_depute(texte_complet)
-            dt = item.get("publishedAt", datetime.now(timezone.utc).isoformat())
-
-            activite = {
-                "depute_id": dep_id,
-                "date_publication": dt,
-                "type_activite": "Actualité Politique (Radio-Canada)",
-                "titre": titre,
-                "resume_ia": resume[:350] + "..." if len(resume) > 350 else resume,
-                "lieu": lieu,
-                "source_url": lien
-            }
-            try:
-                supabase.table("activites").upsert(activite, on_conflict="source_url", ignore_duplicates=True).execute()
-            except Exception as e:
-                print(f"  Erreur Supabase RC : {e}")
-except Exception as e:
-    print(f"Erreur Radio-Canada API : {e}")
 
 # 3. Exporter les 100 dernières activités dans donnees.json
 res_act = supabase.table("activites").select("*, deputes(nom_complet, circonscription, parti, role)").order("date_publication", desc=True).limit(100).execute()
