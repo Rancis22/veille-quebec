@@ -27,7 +27,8 @@ def nettoyer_html(texte):
 def tronquer_propre(texte, max_len=350):
     if len(texte) <= max_len:
         return texte
-    return texte[:max_len].rsplit(" ", 1) + "..."
+    # Correction : [0] récupère le premier élément de la liste retournée par rsplit
+    return texte[:max_len].rsplit(" ", 1)[0] + "..."
 
 def associer_depute(texte_complet):
     depute_id = None
@@ -43,15 +44,15 @@ def associer_depute(texte_complet):
             lieu = dep["circonscription"]
     return depute_id, lieu
 
-# 2A. Source 1 : Flux RSS officiels (URLs assemblées pour éviter toute troncature)
+# 2A. Source 1 : Flux RSS officiels
 url_qc = "https://quebec.ca" + "/fil-de-presse.rss"
 url_vdq = "https://quebec.qc.ca" + "/Rss/rss.aspx?f=gen"
-url_can = "https://canada.ca" + "/io-server/gc/news/fr/v2?region=quebec&sort=publishedDate&orderBy=desc&pick=20&format=atom"
+url_can = "https://canada.ca" + "/fr/nouvelles.atom.xml"
 
 flux_officiels = [
     {"url": url_qc, "type": "Communiqué Gouvernement du Québec"},
     {"url": url_vdq, "type": "Communiqué Ville de Québec"},
-    {"url": url_can, "type": "Communiqué Gouvernement du Canada (Québec)"}
+    {"url": url_can, "type": "Communiqué Gouvernement du Canada"}
 ]
 
 headers_browser = {
@@ -69,9 +70,10 @@ for source in flux_officiels:
             for entry in feed.entries[:30]:
                 titre = nettoyer_html(entry.get("title", ""))
                 
+                # Correction : [0] pour accéder au dictionnaire dans entry.content
                 contenu_brut = ""
                 if "content" in entry and len(entry.content) > 0:
-                    contenu_brut = entry.content.value
+                    contenu_brut = entry.content[0].get("value", "")
                 else:
                     contenu_brut = entry.get("summary", entry.get("description", ""))
                 
@@ -85,6 +87,8 @@ for source in flux_officiels:
 
                 if hasattr(entry, "published_parsed") and entry.published_parsed:
                     dt = datetime.fromtimestamp(mktime(entry.published_parsed), tz=timezone.utc).isoformat()
+                elif hasattr(entry, "updated_parsed") and entry.updated_parsed:
+                    dt = datetime.fromtimestamp(mktime(entry.updated_parsed), tz=timezone.utc).isoformat()
                 else:
                     dt = datetime.now(timezone.utc).isoformat()
 
