@@ -1,7 +1,7 @@
 import os
 import re
 import json
-import requests
+import httpx
 import feedparser
 from datetime import datetime
 from time import mktime
@@ -16,7 +16,7 @@ res = supabase.table("deputes").select("id, nom_complet, circonscription, parti,
 deputes = res.data or []
 print(f"Députés chargés : {len(deputes)}")
 
-# 2. Flux RSS Google Actualités Québec (via requests pour éviter le bug urllib)
+# 2. Flux RSS Google Actualités Québec (via httpx, déjà inclus avec supabase)
 requetes = [
     {"q": "gouvernement du Québec annonce ministre", "type": "Annonce Gouvernement"},
     {"q": "Assemblée nationale Québec projet de loi", "type": "Assemblée nationale"},
@@ -29,11 +29,12 @@ def nettoyer_html(texte):
 
 for req in requetes:
     try:
-        resp = requests.get(
+        resp = httpx.get(
             "https://google.com",
             params={"q": req["q"], "hl": "fr-CA", "gl": "CA", "ceid": "CA:fr"},
             headers={"User-Agent": "Mozilla/5.0"},
-            timeout=15
+            follow_redirects=True,
+            timeout=15.0
         )
         resp.raise_for_status()
         feed = feedparser.parse(resp.content)
