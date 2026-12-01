@@ -1,8 +1,7 @@
 import os
 import re
 import json
-import urllib.parse
-import urllib.request
+import requests
 import feedparser
 from datetime import datetime
 from time import mktime
@@ -17,7 +16,7 @@ res = supabase.table("deputes").select("id, nom_complet, circonscription, parti,
 deputes = res.data or []
 print(f"Députés chargés : {len(deputes)}")
 
-# 2. Flux RSS Google Actualités Québec
+# 2. Flux RSS Google Actualités Québec (via requests pour éviter le bug urllib)
 requetes = [
     {"q": "gouvernement du Québec annonce ministre", "type": "Annonce Gouvernement"},
     {"q": "Assemblée nationale Québec projet de loi", "type": "Assemblée nationale"},
@@ -29,14 +28,15 @@ def nettoyer_html(texte):
     return re.sub(r'<[^<]+?>', '', texte or '').strip()
 
 for req in requetes:
-    query_encoded = urllib.parse.quote_plus(req["q"])
-    rss_url = f"https://google.com{query_encoded}&hl=fr-CA&gl=CA&ceid=CA:fr"
-    
     try:
-        req_http = urllib.request.Request(rss_url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req_http, timeout=15) as resp:
-            xml_data = resp.read()
-        feed = feedparser.parse(xml_data)
+        resp = requests.get(
+            "https://google.com",
+            params={"q": req["q"], "hl": "fr-CA", "gl": "CA", "ceid": "CA:fr"},
+            headers={"User-Agent": "Mozilla/5.0"},
+            timeout=15
+        )
+        resp.raise_for_status()
+        feed = feedparser.parse(resp.content)
         print(f"Flux '{req['type']}' : {len(feed.entries)} articles trouvés")
     except Exception as e:
         print(f"Erreur téléchargement '{req['type']}' : {e}")
