@@ -1,5 +1,73 @@
 [
   {
+    "id": 77,
+    "depute_id": 15383,
+    "date_publication": "2026-12-03T07:16:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Avis aux médias - Point de presse du Parti libéral du Québec",
+    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont priés de noter que le leader parlementaire de l'opposition officielle, M. André Fortin, ainsi que son collègue porte-parole en matière de transports et de mobilité durable, M. Félix Rhéaume, feront un point de presse aujourd'hui à 8 h 40. DATE : 3 décembre 2026...",
+    "lieu": "Pontiac",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-point-de-presse-du-parti-liberal-du-quebec-73313",
+    "created_at": "2026-12-03T15:26:44.713365+00:00",
+    "deputes": {
+      "role": "Adjoint parlementaire du ministre des Finances | Chef de l’opposition officielle | Député de Pontiac | Leader parlementaire de l’opposition officielle | Membre de la Commission de l’agriculture, des pêcheries, de l’énergie et des ressources naturelles | Membre de la Commission de l’Assemblée nationale | Membre de la Commission de l’économie et du travail | Membre de la Commission de la culture et de l’éducation | Membre de la Commission de la santé et des services sociaux | Membre de la Commission des finances publiques | Membre de la Commission des relations avec les citoyens | Membre de la Commission des transports et de l’environnement | Membre de la Délégation de l’Assemblée nationale pour les relations avec les États-Unis (DANREU) | Membre de la Section du Québec de l’Association parlementaire Nouveau-Brunswick–Québec (APNBQ) | Membre de la Section du Québec de l’Association parlementaire Ontario-Québec (APOQ) | Membre de la Sous-commission de la réforme parlementaire | Membre du Bureau de l’Assemblée nationale | Membre du comité consultatif de la diplomatie parlementaire | Membre du Comité ministériel de l’économie, de la création d’emplois et du développement durable | Membre suppléant du Bureau de l’Assemblée nationale | Ministre des Transports, de la Mobilité durable et de l’Électrification des transports | Porte-parole de l’opposition officielle en matière d’agriculture, de pêcheries et d’alimentation | Porte-parole de l’opposition officielle en matière d’économie | Porte-parole de l’opposition officielle en matière d’énergie | Porte-parole de l’opposition officielle en matière d’enseignement supérieur | Porte-parole de l’opposition officielle en matière d’innovation | Porte-parole de l’opposition officielle en matière de développement économique régional | Porte-parole de l’opposition officielle en matière de finances publiques | Porte-parole de l’opposition officielle en matière de forêts | Porte-parole de l’opposition officielle en matière de lutte au gaspillage | Porte-parole de l’opposition officielle en matière de ressources naturelles | Porte-parole de l’opposition officielle en matière de santé | Porte-parole de l’opposition officielle en matière de santé et de santé publique | Porte-parole de l’opposition officielle en matière de santé et services sociaux | Porte-parole de l’opposition officielle en matière de transports | Porte-parole de l’opposition officielle en matière de vitalité des régions | Porte-parole de l’opposition officielle responsable de la région de l’Abitibi-Témiscamingue | Porte-parole de l’opposition officielle responsable de la région de l’Outaouais | Président de la Commission de l’administration publique | Président de la Commission de la culture et de l’éducation | Président de séance | Représentant de l’Assemblée nationale à la Commission des relations internationales du Council of State Governments (CGS) | Représentant de l’Assemblée nationale à la Commission des transports du Council of State Governments East (CSG East) | Représentant de l’Assemblée nationale au Comité exécutif du Caucus Legislatif des Grand Lacs (CSG) | Représentant de l’Assemblée nationale au Comité exécutif du Council of State Governments East (CSG East) | Vice-président de la Commission des finances publiques | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec le Nouveau-Brunswick | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec les États-Unis | Whip en chef de l’opposition officielle",
+      "parti": "Parti libéral du Québec",
+      "nom_complet": "André Fortin",
+      "circonscription": "Pontiac"
+    }
+  },
+  {
+    "id": 78,
+    "depute_id": 12189,
+    "date_publication": "2026-12-03T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- Invitation aux médias - Conférence de presse - Dépôt du projet de loi concernant le salaire des élus et de certains hauts dirigeants de l'État/",
+    "resume_ia": "QUÉBEC , le 2 déc. 2026 /CNW/ -- Le ministre responsable de l'Administration gouvernementale et président du Conseil du trésor et ministre responsable de l'Action communautaire, Alain Therrien, invite les médias à une conférence de presse concernant le dépôt du projet de loi à propos du salaire des élus et de certains hauts dirigeants de l'État. À...",
+    "lieu": "Sanguinet",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-conference-de-presse-depot-du-projet-de-loi-concernant-le-salaire-des-elus-et-de-certains-hauts-dirigeants-de-letat-73311",
+    "created_at": "2026-12-03T15:26:44.92151+00:00",
+    "deputes": {
+      "role": "Adjoint parlementaire au ministre des Finances et de l’Économie | Adjoint parlementaire au ministre des Relations internationales, de la Francophonie et du Commerce extérieur (volet commerce extérieur) | Député de Sanguinet | Leader parlementaire adjoint du gouvernement | Membre de la Commission de l’agriculture, des pêcheries, de l’énergie et des ressources naturelles | Membre de la Commission de l’économie et du travail | Membre de la Commission des finances publiques | Membre de la Commission des institutions | Membre de la Commission des transports et de l’environnement | Membre de la Délégation de l’Assemblée nationale pour les relations avec les États-Unis (DANREU) | Membre du Comité ministériel des services aux citoyens | Ministre responsable de l’Action communautaire | Ministre responsable de l’Administration gouvernementale et président du Conseil du trésor | Porte-parole de l’opposition officielle en matière d’économie | Porte-parole de l’opposition officielle en matière d’économie et d’exportations | Porte-parole de l’opposition officielle en matière d’électrification des transports | Porte-parole de l’opposition officielle en matière d’énergie et de ressources naturelles | Porte-parole de l’opposition officielle en matière de priorité PME (entrepreneuriat et allègement réglementaire) | Porte-parole de l’opposition officielle en matière de ressources informationnelles | Porte-parole de l’opposition officielle en matière de transports | Porte-parole de l’opposition officielle en matière de travail et de régimes de retraite | Porte-parole de l’opposition officielle pour la Caisse de dépôt et placement du Québec | Porte-parole de l’opposition officielle pour le Conseil du trésor | Porte-parole de l’opposition officielle pour le Conseil du trésor et en matière de régimes de retraite | Porte-parole de l’opposition officielle pour les dossiers touchant le Réseau électrique métropolitain et l’industrie du taxi | Porte-parole de l’opposition officielle pour Revenu Québec | Porte-parole de l’opposition officielle responsable de la région de Laval | Président du Conseil du trésor | Représentant de l’Assemblée nationale du Québec à la Commission des relations internationales du Council of State Governments (CSG) | Représentant de l’Assemblée nationale du Québec à la Commission des ressources naturelles et des infrastructures de la National Conference of State Legislatures (NCSL) | Représentant de l’Assemblée nationale du Québec à la Commission des transports de l’Eastern Regional Conference du Council of State Governments (CSG/ERC) | Représentant de l’Assemblée nationale du Québec au Caucus législatif des Grands Lacs | Représentant de l’Assemblée nationale du Québec au Comité exécutif de l’Eastern Regional Conference du Council of State Governments (CSG/ERC) | Représentant de l’Assemblée nationale du Québec au Comité exécutif de la National Conference of State Legislatures (NCSL) | Représentant de l’Assemblée nationale du Québec au Groupe de travail sur la politique de la santé du CSG",
+      "parti": "Parti québécois",
+      "nom_complet": "Alain Therrien",
+      "circonscription": "Sanguinet"
+    }
+  },
+  {
+    "id": 79,
+    "depute_id": 12189,
+    "date_publication": "2026-12-02T17:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Invitation aux médias - Conférence de presse - Dépôt du projet de loi concernant le salaire des élus et de certains hauts dirigeants de l'État",
+    "resume_ia": "QUÉBEC , le 2 déc. 2026 /CNW/ -- Le ministre responsable de l'Administration gouvernementale et président du Conseil du trésor et ministre responsable de l'Action communautaire, Alain Therrien, invite les médias à une conférence de presse concernant le dépôt du projet de loi à propos du salaire des élus et de certains hauts dirigeants de l'État. À...",
+    "lieu": "Sanguinet",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/invitation-aux-medias-conference-de-presse-depot-du-projet-de-loi-concernant-le-salaire-des-elus-et-de-certains-hauts-dirigeants-de-letat-73304",
+    "created_at": "2026-12-03T15:26:45.079907+00:00",
+    "deputes": {
+      "role": "Adjoint parlementaire au ministre des Finances et de l’Économie | Adjoint parlementaire au ministre des Relations internationales, de la Francophonie et du Commerce extérieur (volet commerce extérieur) | Député de Sanguinet | Leader parlementaire adjoint du gouvernement | Membre de la Commission de l’agriculture, des pêcheries, de l’énergie et des ressources naturelles | Membre de la Commission de l’économie et du travail | Membre de la Commission des finances publiques | Membre de la Commission des institutions | Membre de la Commission des transports et de l’environnement | Membre de la Délégation de l’Assemblée nationale pour les relations avec les États-Unis (DANREU) | Membre du Comité ministériel des services aux citoyens | Ministre responsable de l’Action communautaire | Ministre responsable de l’Administration gouvernementale et président du Conseil du trésor | Porte-parole de l’opposition officielle en matière d’économie | Porte-parole de l’opposition officielle en matière d’économie et d’exportations | Porte-parole de l’opposition officielle en matière d’électrification des transports | Porte-parole de l’opposition officielle en matière d’énergie et de ressources naturelles | Porte-parole de l’opposition officielle en matière de priorité PME (entrepreneuriat et allègement réglementaire) | Porte-parole de l’opposition officielle en matière de ressources informationnelles | Porte-parole de l’opposition officielle en matière de transports | Porte-parole de l’opposition officielle en matière de travail et de régimes de retraite | Porte-parole de l’opposition officielle pour la Caisse de dépôt et placement du Québec | Porte-parole de l’opposition officielle pour le Conseil du trésor | Porte-parole de l’opposition officielle pour le Conseil du trésor et en matière de régimes de retraite | Porte-parole de l’opposition officielle pour les dossiers touchant le Réseau électrique métropolitain et l’industrie du taxi | Porte-parole de l’opposition officielle pour Revenu Québec | Porte-parole de l’opposition officielle responsable de la région de Laval | Président du Conseil du trésor | Représentant de l’Assemblée nationale du Québec à la Commission des relations internationales du Council of State Governments (CSG) | Représentant de l’Assemblée nationale du Québec à la Commission des ressources naturelles et des infrastructures de la National Conference of State Legislatures (NCSL) | Représentant de l’Assemblée nationale du Québec à la Commission des transports de l’Eastern Regional Conference du Council of State Governments (CSG/ERC) | Représentant de l’Assemblée nationale du Québec au Caucus législatif des Grands Lacs | Représentant de l’Assemblée nationale du Québec au Comité exécutif de l’Eastern Regional Conference du Council of State Governments (CSG/ERC) | Représentant de l’Assemblée nationale du Québec au Comité exécutif de la National Conference of State Legislatures (NCSL) | Représentant de l’Assemblée nationale du Québec au Groupe de travail sur la politique de la santé du CSG",
+      "parti": "Parti québécois",
+      "nom_complet": "Alain Therrien",
+      "circonscription": "Sanguinet"
+    }
+  },
+  {
+    "id": 80,
+    "depute_id": 20343,
+    "date_publication": "2026-12-02T16:30:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Élargissement de la consigne - Ajustements au système de la consigne pour un déploiement efficace et durable",
+    "resume_ia": "QUÉBEC , le 2 déc. 2026 /CNW/ -- Le ministre de l'Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs, M. Jean Pellerin, annonce le report de l'élargissement de la consigne aux contenants de boissons en verre au 15 juillet 2027, ainsi que l'annulation de l'inclusion des...",
+    "lieu": "Trois-Rivières",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/elargissement-de-la-consigne-ajustements-au-systeme-de-la-consigne-pour-un-deploiement-efficace-et-durable-73303",
+    "created_at": "2026-12-03T15:26:45.387195+00:00",
+    "deputes": {
+      "role": "Député de Trois-Rivières | Membre du Comité ministériel de l’économie | Ministre de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs | Ministre responsable de la région de la Mauricie",
+      "parti": "Parti québécois",
+      "nom_complet": "Jean Pellerin",
+      "circonscription": "Trois-Rivières"
+    }
+  },
+  {
     "id": 73,
     "depute_id": 20497,
     "date_publication": "2026-12-01T19:23:00+00:00",
