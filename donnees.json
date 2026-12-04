@@ -1,5 +1,107 @@
 [
   {
+    "id": 81,
+    "depute_id": 5845,
+    "date_publication": "2026-12-03T17:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Avis aux médias - Conférence de presse concernant la prolongation de la Loi limitant le droit d'éviction des locateurs et renforçant la protection des locataires aînés",
+    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont conviés à une conférence de presse au cours de laquelle la ministre de l'Enseignement supérieur, de l'Habitation et de la Condition féminine et ministre responsable de la région de Lanaudière, Elsie Lefebvre, procédera à une conférence de presse concernant la...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-conference-de-presse-concernant-la-prolongation-de-la-loi-limitant-le-droit-deviction-des-locateurs-et-renforcant-la-protection-des-locataires-aines-73341",
+    "created_at": "2026-12-04T08:48:23.513761+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 82,
+    "depute_id": 17953,
+    "date_publication": "2026-12-03T16:50:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Allégation de racisme au SPVM : C'est absolument révoltant, réagit Québec solidaire",
+    "resume_ia": "QUEBEC CITY , le 3 déc. 2026 /CNW/ -- Voici la réaction de Roxane Milot, responsable solidaire en matière de sécurité publique , et d' Andrés Fontecilla, responsable solidaire en matière de lutte au racisme , aux nouvelles révélations de La Presse sur les allégations de racisme et violences policières au SPVM. « Ces images sont profondément...",
+    "lieu": "Laurier-Dorion",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/allegation-de-racisme-au-spvm-cest-absolument-revoltant-reagit-quebec-solidaire-73338",
+    "created_at": "2026-12-04T08:48:23.668226+00:00",
+    "deputes": {
+      "role": "Député de Laurier-Dorion | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’économie et du travail | Membre de la Commission des institutions | Porte-parole du deuxième groupe d’opposition en matière d’immigration, de diversité et d’inclusion | Porte-parole du deuxième groupe d’opposition en matière d’immigration, de francisation et d’intégration | Porte-parole du deuxième groupe d’opposition en matière de francophonie | Porte-parole du deuxième groupe d’opposition en matière de logement et d’habitation | Porte-parole du deuxième groupe d’opposition en matière de lutte contre le racisme | Porte-parole du deuxième groupe d’opposition en matière de lutte contre le racisme systémique | Porte-parole du deuxième groupe d’opposition en matière de relations avec les citoyens | Porte-parole du deuxième groupe d’opposition en matière de relations et de solidarité internationales | Porte-parole du deuxième groupe d’opposition en matière de relations internationales et de francophonie | Porte-parole du deuxième groupe d’opposition en matière de sécurité publique | Porte-parole du deuxième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière de tourisme | Porte-parole du deuxième groupe d’opposition responsable de la région du Centre-du-Québec | Porte-parole du troisième groupe d’opposition en matière d’immigration, de diversité et d’inclusion | Porte-parole du troisième groupe d’opposition en matière de logement et d’habitation | Vice-président de la Commission des relations avec les citoyens | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec Terre-Neuve-et-Labrador | Vice-président de la Section du Québec de la Confédération Parlementaire des Amériques (COPA) et rapporteur à la Commission de l’éducation, de la culture, de la science et de la technologie de la COPA",
+      "parti": "Québec solidaire",
+      "nom_complet": "Andrés Fontecilla",
+      "circonscription": "Laurier-Dorion"
+    }
+  },
+  {
+    "id": 83,
+    "depute_id": 20441,
+    "date_publication": "2026-12-03T16:36:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "INVITATION AUX MÉDIAS - Conférence de presse concernant l'entreprise Paccar",
+    "resume_ia": "SAINTE-THÉRÈSE, QC , le 3 déc. 2026 /CNW/ -- Le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, invite les représentants des médias à une conférence de presse concernant l'entreprise Paccar. Date : Le 4 décembre 2026 Heure : Visite : 14 h...",
+    "lieu": "Pointe-aux-Trembles",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/invitation-aux-medias-conference-de-presse-concernant-lentreprise-paccar-73337",
+    "created_at": "2026-12-04T08:48:23.969704+00:00",
+    "deputes": {
+      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Stéphane Paquet",
+      "circonscription": "Pointe-aux-Trembles"
+    }
+  },
+  {
+    "id": 84,
+    "depute_id": 19261,
+    "date_publication": "2026-12-03T15:58:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "AVIS AUX MÉDIAS - Point de presse du Parti libéral du Québec",
+    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Veuillez prendre note que Charles Milliard, chef de l'opposition officielle, tiendra un point de presse le vendredi 4 décembre 2026, à 8 h 20, en compagnie de Madwa-Nika Cadet, whip en chef et porte-parole de l'opposition officielle en matière de langue française, de francisation et d'intégration. DATE : 4 décembre...",
+    "lieu": "Bourassa-Sauvé",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-point-de-presse-du-parti-liberal-du-quebec-73334",
+    "created_at": "2026-12-04T08:48:24.102549+00:00",
+    "deputes": {
+      "role": "Députée de Bourassa-Sauvé | Membre de la Commission de l’administration publique | Membre de la Commission de l’économie et du travail | Membre de la Commission de la culture et de l’éducation | Membre de la Commission spéciale sur les impacts des écrans et des réseaux sociaux sur la santé et le développement des jeunes | Membre suppléante du Bureau de l’Assemblée nationale | Porte-parole de l’opposition officielle en matière d’économie et d’innovation | Porte-parole de l’opposition officielle en matière d’éducation | Porte-parole de l’opposition officielle en matière d’emploi | Porte-parole de l’opposition officielle en matière de culture et de communications | Porte-parole de l’opposition officielle en matière de développement économique régional | Porte-parole de l’opposition officielle en matière de francophonie | Porte-parole de l’opposition officielle en matière de langue française | Porte-parole de l’opposition officielle en matière de langue française, de francisation et d’intégration | Porte-parole de l’opposition officielle en matière de lutte contre le racisme | Porte-parole de l’opposition officielle en matière de travail | Porte-parole de l’opposition officielle pour la jeunesse | Porte-parole de l’opposition officielle pour la Métropole | Représentante de la Section du Québec au Réseau des jeunes parlementaires de l’Assemblée parlementaire de la Francophonie | Vice-présidente de la Commission des finances publiques | Whip en chef de l’opposition officielle",
+      "parti": "Parti libéral du Québec",
+      "nom_complet": "Madwa-Nika Cadet",
+      "circonscription": "Bourassa-Sauvé"
+    }
+  },
+  {
+    "id": 85,
+    "depute_id": 17951,
+    "date_publication": "2026-12-03T15:45:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Poste de quartier 39 : le PLQ troublé par de nouvelles révélations",
+    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Madwa-Nika Cadet, porte-parole de l'opposition officielle en matière de langue française, de francisation et d'intégration et députée de Bourassa-Sauvé, Gregory Kelley, porte-parole de l'opposition officielle en matière de sécurité publique, et Nada Boumeftah, porte-parole de l'opposition officielle en matière de...",
+    "lieu": "Jacques-Cartier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/poste-de-quartier-39-le-plq-trouble-par-de-nouvelles-revelations-73332",
+    "created_at": "2026-12-04T08:48:24.219464+00:00",
+    "deputes": {
+      "role": "Député de Jacques-Cartier | Membre de la Commission de l’agriculture, des pêcheries, de l’énergie et des ressources naturelles | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de la santé et des services sociaux | Membre de la Commission des relations avec les citoyens | Porte-parole de l’opposition officielle en matière d’affaires autochtones | Porte-parole de l’opposition officielle en matière d’énergie | Porte-parole de l’opposition officielle en matière de cybersécurité et du numérique | Porte-parole de l’opposition officielle en matière de forêts, de faune et de parcs | Porte-parole de l’opposition officielle en matière de relations avec les Québécois d’expression anglaise | Porte-parole de l’opposition officielle en matière de ressources naturelles | Porte-parole de l’opposition officielle en matière de sécurité publique | Porte-parole de l’opposition officielle en matière de solidarité sociale et d’action communautaire | Porte-parole de l’opposition officielle pour la jeunesse | Porte-parole de l’opposition officielle responsable de la région de la Côte-Nord | Président de séance | Vice-président de l’Assemblée nationale pour les relations avec la Louisiane :Comité directeur (DANRL) | Vice-président de la Commission de l’aménagement du territoire | Vice-président de la section québécoise, Région canadienne de l’Association parlementaire du Commonwealth",
+      "parti": "Parti libéral du Québec",
+      "nom_complet": "Gregory Kelley",
+      "circonscription": "Jacques-Cartier"
+    }
+  },
+  {
+    "id": 86,
+    "depute_id": 20599,
+    "date_publication": "2026-12-03T14:24:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Élections provinciales de 2026 : résultat de la contestation de l'élection dans la circonscription de Vachon",
+    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- À la suite de la contestation de l'élection dans la circonscription de Vachon, la Cour du Québec établit qu'Affine Lwalalika, candidate du Parti libéral du Québec, a obtenu le plus grand nombre de votes lors de l'élection du 5 octobre dernier. La Cour confirme ainsi l'issue initiale de l'élection, qui avait été...",
+    "lieu": "Vachon",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/elections-provinciales-de-2026-resultat-de-la-contestation-de-lelection-dans-la-circonscription-de-vachon-73330",
+    "created_at": "2026-12-04T08:48:24.366026+00:00",
+    "deputes": {
+      "role": "Adjoint parlementaire du ministre du Développement économique, de l’Innovation et de l’Énergie | Député de Vachon",
+      "parti": "Parti québécois",
+      "nom_complet": "Stephan Fogaing",
+      "circonscription": "Vachon"
+    }
+  },
+  {
     "id": 77,
     "depute_id": 15383,
     "date_publication": "2026-12-03T07:16:00+00:00",
