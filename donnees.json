@@ -1,5 +1,73 @@
 [
   {
+    "id": 94,
+    "depute_id": 5845,
+    "date_publication": "2026-12-04T16:35:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Un deuxième immeuble de 100 logements abordables pour personnes aînées autonomes sera construit à Montréal grâce à un partenariat novateur",
+    "resume_ia": "MONTRÉAL , le 4 déc. 2026 /CNW/ -- Les gouvernements du Canada et du Québec, de concert avec l'organisme Mission Unitaînés, et la Ville de Montréal, ont souligné le début des travaux d'un projet d'habitation de 100 logements abordables pour personnes aînées autonomes dans l'arrondissement de Rivière-des-Prairies-Pointe-aux-Trembles. Les travaux de...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/un-deuxieme-immeuble-de-100-logements-abordables-pour-personnes-ainees-autonomes-sera-construit-a-montreal-grace-a-un-partenariat-novateur-73366",
+    "created_at": "2026-12-05T00:23:53.628476+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 95,
+    "depute_id": 20419,
+    "date_publication": "2026-12-04T16:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Québec soutient PACCAR du Canada pour assurer la pérennité de l'usine de Sainte-Thérèse",
+    "resume_ia": "Diversification des marchés et vitalité économique régionale SAINTE-THÉRÈSE, QC , le 4 déc. 2026 /CNW/ -- Le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, annonce l'octroi d'une contribution financière non remboursable de 5,5 millions...",
+    "lieu": "Groulx",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/quebec-soutient-paccar-du-canada-pour-assurer-la-perennite-de-lusine-de-sainte-therese-73363",
+    "created_at": "2026-12-05T00:23:53.744378+00:00",
+    "deputes": {
+      "role": "Députée de Groulx | Membre du Comité ministériel des services aux citoyens | Ministre de la Justice | Ministre responsable de l’Accès à l’information et de la Protection des renseignements personnels | Ministre responsable de la Laïcité | Ministre responsable de la Lutte contre la discrimination envers les personnes LGBTQ+ | Ministre responsable de la Lutte contre le racisme | Ministre responsable des Affaires intergouvernementales canadiennes | Ministre responsable des Relations avec les Québécois d’expression anglaise | Présidente du Comité de législation",
+      "parti": "Parti québécois",
+      "nom_complet": "Marie-Claude Sarrazin",
+      "circonscription": "Groulx"
+    }
+  },
+  {
+    "id": 96,
+    "depute_id": 20193,
+    "date_publication": "2026-12-04T14:54:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Avis aux médias - Inauguration de la nouvelle unité de médecine interne et pulmonaire dans la région de la Capitale-Nationale",
+    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont invités à une conférence de presse au cours de laquelle l'adjointe parlementaire de la ministre de la Santé, de la Prévention et des Aînés, adjointe parlementaire de la ministre déléguée à la Santé mentale et aux Services sociaux et députée de Deux-Montagnes,...",
+    "lieu": "Chicoutimi",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-inauguration-de-la-nouvelle-unite-de-medecine-interne-et-pulmonaire-dans-la-region-de-la-capitale-nationale-73361",
+    "created_at": "2026-12-05T00:23:53.83118+00:00",
+    "deputes": {
+      "role": "Députée de Chicoutimi | Membre de la Commission des institutions | Membre du Conseil du trésor | Ministre de la Santé, de la Prévention et des Aînés | Ministre responsable de la région du Saguenay–Lac-Saint-Jean | Porte-parole du troisième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière de ressources naturelles et de forêts | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition pour les aînés | Présidente du Comité ministériel des services aux citoyens",
+      "parti": "Parti québécois",
+      "nom_complet": "Marie-Karlynn Laflamme",
+      "circonscription": "Chicoutimi"
+    }
+  },
+  {
+    "id": 97,
+    "depute_id": 20441,
+    "date_publication": "2026-12-04T14:31:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "INVITATION AUX MÉDIAS - CHANGEMENTS - Conférence de presse concernant l'entreprise Paccar",
+    "resume_ia": "SAINTE-THÉRÈSE, QC , le 4 déc. 2026 /CNW/ -- Le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, invite les représentants des médias à une conférence de presse concernant l'entreprise Paccar. Date : Le 4 décembre 2026 Heure : Visite :...",
+    "lieu": "Pointe-aux-Trembles",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/invitation-aux-medias-changements-conference-de-presse-concernant-lentreprise-paccar-73359",
+    "created_at": "2026-12-05T00:23:53.914235+00:00",
+    "deputes": {
+      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Stéphane Paquet",
+      "circonscription": "Pointe-aux-Trembles"
+    }
+  },
+  {
     "id": 87,
     "depute_id": 17933,
     "date_publication": "2026-12-04T11:54:00+00:00",
@@ -68,23 +136,6 @@
     }
   },
   {
-    "id": 91,
-    "depute_id": 20441,
-    "date_publication": "2026-12-04T07:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- INVITATION AUX MÉDIAS - Conférence de presse concernant l'entreprise Paccar/",
-    "resume_ia": "SAINTE-THÉRÈSE, QC , le 3 déc. 2026 /CNW/ -- Le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, invite les représentants des médias à une conférence de presse concernant l'entreprise Paccar. Date : Le 4 décembre 2026 Heure : Visite : 14 h...",
-    "lieu": "Pointe-aux-Trembles",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-conference-de-presse-concernant-lentreprise-paccar-73346",
-    "created_at": "2026-12-04T17:34:33.316186+00:00",
-    "deputes": {
-      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
-      "parti": "Parti québécois",
-      "nom_complet": "Stéphane Paquet",
-      "circonscription": "Pointe-aux-Trembles"
-    }
-  },
-  {
     "id": 92,
     "depute_id": 5845,
     "date_publication": "2026-12-04T07:00:00+00:00",
@@ -99,6 +150,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Elsie Lefebvre",
       "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 91,
+    "depute_id": 20441,
+    "date_publication": "2026-12-04T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- INVITATION AUX MÉDIAS - Conférence de presse concernant l'entreprise Paccar/",
+    "resume_ia": "SAINTE-THÉRÈSE, QC , le 3 déc. 2026 /CNW/ -- Le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, invite les représentants des médias à une conférence de presse concernant l'entreprise Paccar. Date : Le 4 décembre 2026 Heure : Visite : 14 h...",
+    "lieu": "Pointe-aux-Trembles",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-conference-de-presse-concernant-lentreprise-paccar-73346",
+    "created_at": "2026-12-04T17:34:33.316186+00:00",
+    "deputes": {
+      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Stéphane Paquet",
+      "circonscription": "Pointe-aux-Trembles"
     }
   },
   {
