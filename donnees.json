@@ -1,5 +1,107 @@
 [
   {
+    "id": 125,
+    "depute_id": 1253,
+    "date_publication": "2026-12-07T08:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Le gouvernement du Québec accorde plus de 3 M$ à North Hatley",
+    "resume_ia": "NORTH HATLEY, QC , le 7 déc. 2026 /CNW/ -- Le ministre des Affaires municipales, M. Nicolas Girard, annonce qu'une somme de 3 130 400 $ a été accordée à la Municipalité du village de North Hatley pour la construction du centre communautaire Pleasant View. Le centre communautaire, construit sur deux niveaux, sera situé au 2070, chemin du Lac, et...",
+    "lieu": "Repentigny",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/le-gouvernement-du-quebec-accorde-plus-de-3-m-a-north-hatley-73378",
+    "created_at": "2026-12-07T14:29:41.945388+00:00",
+    "deputes": {
+      "role": "Député de Gouin | Député de Repentigny | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’éducation | Membre de la Commission des affaires sociales | Membre de la Commission des transports et de l’environnement | Membre de la Commission spéciale sur le choix du site du futur Centre hospitalier de l’Université de Montréal | Membre du Bureau de l’Assemblée nationale | Membre du Comité des priorités | Ministre des Affaires municipales | Ministre des Transports et de la Mobilité durable | Ministre responsable de la région de la Capitale-Nationale | Porte-parole de l’opposition officielle en matière d’emploi et de solidarité sociale | Porte-parole de l’opposition officielle en matière d’habitation | Porte-parole de l’opposition officielle en matière de famille | Porte-parole de l’opposition officielle en matière de transports | Porte-parole du deuxième groupe d’opposition en matière d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du deuxième groupe d’opposition en matière de famille et de services de garde | Porte-parole du deuxième groupe d’opposition en matière de logement social | Porte-parole du deuxième groupe d’opposition en matière de lutte à la pauvreté | Porte-parole du deuxième groupe d’opposition en matière de réforme des institutions démocratiques | Porte-parole du deuxième groupe d’opposition sur l’état des urgences | Vice-président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Nicolas Girard",
+      "circonscription": "Repentigny"
+    }
+  },
+  {
+    "id": 126,
+    "depute_id": 20441,
+    "date_publication": "2026-12-07T07:12:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "4 G$ POUR PROPULSER LA PRODUCTIVITÉ DES ENTREPRISES",
+    "resume_ia": "Résilientes, les entreprises profitent du financement et de l'accompagnement technologique d'Investissement Québec pour s'adapter au contexte économique MONTRÉAL , le 7 déc. 2026 /CNW/ -- En deux ans, dans le cadre de son initiative grand V, Investissement Québec a déployé près de 4 milliards de dollars de financement pour soutenir 864 entreprises...",
+    "lieu": "Pointe-aux-Trembles",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/4-g-pour-propulser-la-productivite-des-entreprises-73376",
+    "created_at": "2026-12-07T14:29:42.085254+00:00",
+    "deputes": {
+      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Stéphane Paquet",
+      "circonscription": "Pointe-aux-Trembles"
+    }
+  },
+  {
+    "id": 128,
+    "depute_id": 5845,
+    "date_publication": "2026-12-07T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E --INVITATION AUX MÉDIAS : INAUGURATION DE LOGEMENTS SOCIAUX ET ABORDABLES À QUÉBEC/",
+    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Le gouvernement du Québec et la Ville de Québec invitent les représentantes et représentants des médias à une conférence de presse portant sur l'inauguration de logements sociaux et abordables à Québec. L'activité se déroulera le 7 décembre en présence de la ministre de l'Enseignement supérieur, ministre...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-inauguration-de-logements-sociaux-et-abordables-a-quebec-73374",
+    "created_at": "2026-12-07T14:29:42.241966+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 127,
+    "depute_id": 7289,
+    "date_publication": "2026-12-07T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E --INVITATION AUX MÉDIAS - Le point sur la situation économique et financière du Québec/",
+    "resume_ia": "QUÉBEC , le 2 déc. 2026 /CNW/ -- Le ministre des Finances et ministre responsable des Infrastructures, M. Nicolas Marceau, présentera Le point sur la situation économique et financière du Québec le jeudi 10 décembre. Les représentants des médias sont invités à la conférence de presse précédée d'une période de lecture du document sous embargo. Des...",
+    "lieu": "Marie-Victorin",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-le-point-sur-la-situation-economique-et-financiere-du-quebec-73375",
+    "created_at": "2026-12-07T14:29:42.17817+00:00",
+    "deputes": {
+      "role": "Député de Marie-Victorin | Député de Rousseau | Leader parlementaire de l’opposition officielle | Membre de la Commission de l’Assemblée nationale | Membre de la Commission des finances publiques | Membre de la Commission des institutions | Membre de la Délégation de l’Assemblée nationale pour les relations avec l’Assemblée nationale française (DANRANF) | Membre de la Délégation de l’Assemblée nationale pour les relations avec la Catalogne (DANRC) | Membre de la Sous-commission de la réforme parlementaire | Membre du Comité ministériel de l’économie | Membre du Comité ministériel de la prospérité et du développement régional | Membre du Comité ministériel de la région métropolitaine | Ministre des Finances | Ministre des Finances et de l’Économie | Ministre responsable de la région de Lanaudière | Ministre responsable des Infrastructures | Porte-parole de l’opposition officielle en matière de développement économique | Porte-parole de l’opposition officielle en matière de finances | Porte-parole de l’opposition officielle en matière de finances et revenu | Porte-parole de l’opposition officielle en matière de finances publiques | Porte-parole de l’opposition officielle en matière de relations Québec-Canada | Porte-parole de l’opposition officielle responsable de la région de Lanaudière | Président de séance | Président du Comité ministériel de la prospérité et du développement régional | Vice-président de la Commission des finances publiques | Vice-président de la Commission des institutions | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec les institutions européennes (DANRIE) | Vice-président du Comité des priorités",
+      "parti": "Parti québécois",
+      "nom_complet": "Nicolas Marceau",
+      "circonscription": "Marie-Victorin"
+    }
+  },
+  {
+    "id": 129,
+    "depute_id": 20193,
+    "date_publication": "2026-12-07T06:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- Avis aux médias - Inauguration de la nouvelle unité de médecine interne et pulmonaire dans la région de la Capitale-Nationale/",
+    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont invités à une conférence de presse au cours de laquelle l'adjointe parlementaire de la ministre de la Santé, de la Prévention et des Aînés, adjointe parlementaire de la ministre déléguée à la Santé mentale et aux Services sociaux et députée de Deux-Montagnes,...",
+    "lieu": "Chicoutimi",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-inauguration-de-la-nouvelle-unite-de-medecine-interne-et-pulmonaire-dans-la-region-de-la-capitale-nationale-73373",
+    "created_at": "2026-12-07T14:29:42.330812+00:00",
+    "deputes": {
+      "role": "Députée de Chicoutimi | Membre de la Commission des institutions | Membre du Conseil du trésor | Ministre de la Santé, de la Prévention et des Aînés | Ministre responsable de la région du Saguenay–Lac-Saint-Jean | Porte-parole du troisième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière de ressources naturelles et de forêts | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition pour les aînés | Présidente du Comité ministériel des services aux citoyens",
+      "parti": "Parti québécois",
+      "nom_complet": "Marie-Karlynn Laflamme",
+      "circonscription": "Chicoutimi"
+    }
+  },
+  {
+    "id": 130,
+    "depute_id": 20497,
+    "date_publication": "2026-12-07T06:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- AVIS AUX MÉDIAS - Travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives/",
+    "resume_ia": "QUÉBEC , le 1er déc. 2026 /CNW/ -- Le ministre délégué à l'Efficacité gouvernementale et à l'Allègement réglementaire de l'État, M. Sébastien D'Astous, invite les médias à assister aux travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives. Les travaux...",
+    "lieu": "Abitibi-Ouest",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-travaux-de-la-commission-consultative-visant-a-proposer-des-ameliorations-de-la-performance-de-letat-et-la-simplification-des-regles-administratives-73372",
+    "created_at": "2026-12-07T14:29:42.427817+00:00",
+    "deputes": {
+      "role": "Député d’Abitibi-Ouest | Membre du Comité ministériel de l’économie | Membre du Conseil du trésor | Ministre délégué à l’Efficacité gouvernementale et à l’Allègement réglementaire de l’État | Ministre responsable de la région de l’Abitibi-Témiscamingue | Ministre responsable de la région du Nord-du-Québec",
+      "parti": "Parti québécois",
+      "nom_complet": "Sébastien D'Astous",
+      "circonscription": "Abitibi-Ouest"
+    }
+  },
+  {
     "id": 121,
     "depute_id": 5845,
     "date_publication": "2026-12-06T17:30:00+00:00",
