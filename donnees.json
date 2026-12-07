@@ -1,5 +1,22 @@
 [
   {
+    "id": 121,
+    "depute_id": 5845,
+    "date_publication": "2026-12-06T17:30:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Les Journées d'action contre la violence faite aux femmes se concluent sous le signe de la mobilisation collective",
+    "resume_ia": "QUÉBEC , le 6 décembre 2026 /CNW/ -- À l'occasion de la clôture des Journées d'action contre la violence faite aux femmes (JACVFF), la ministre de l'Enseignement supérieur, de l'Habitation, de la Condition féminine et ministre responsable de la région de Lanaudière, Elsie Lefebvre, met en lumière la mobilisation des organismes, des partenaires et...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/les-journees-daction-contre-la-violence-faite-aux-femmes-se-concluent-sous-le-signe-de-la-mobilisation-collective-73371",
+    "created_at": "2026-12-07T03:54:17.441167+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
     "id": 94,
     "depute_id": 5845,
     "date_publication": "2026-12-04T16:35:00+00:00",
