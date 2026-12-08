@@ -1,5 +1,124 @@
 [
   {
+    "id": 132,
+    "depute_id": 1253,
+    "date_publication": "2026-12-07T19:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Le gouvernement du Québec souligne l'engagement de bénévoles du milieu de la motoneige et du véhicule tout-terrain",
+    "resume_ia": "QUÉBEC , le 7 déc. 2026 /CNW/ -- C'est à l'occasion d'une cérémonie tenue à l'Assemblée nationale que vingt-huit bénévoles, passionnés de véhicules hors route, ont été récompensés pour leur action citoyenne. L'adjointe parlementaire du ministre des Transports et de la Mobilité durable, M me Véronique Venne, au nom du ministre des Transports et de...",
+    "lieu": "Repentigny",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/le-gouvernement-du-quebec-souligne-lengagement-de-benevoles-du-milieu-de-la-motoneige-et-du-vehicule-tout-terrain-73393",
+    "created_at": "2026-12-08T03:54:22.265289+00:00",
+    "deputes": {
+      "role": "Député de Gouin | Député de Repentigny | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’éducation | Membre de la Commission des affaires sociales | Membre de la Commission des transports et de l’environnement | Membre de la Commission spéciale sur le choix du site du futur Centre hospitalier de l’Université de Montréal | Membre du Bureau de l’Assemblée nationale | Membre du Comité des priorités | Ministre des Affaires municipales | Ministre des Transports et de la Mobilité durable | Ministre responsable de la région de la Capitale-Nationale | Porte-parole de l’opposition officielle en matière d’emploi et de solidarité sociale | Porte-parole de l’opposition officielle en matière d’habitation | Porte-parole de l’opposition officielle en matière de famille | Porte-parole de l’opposition officielle en matière de transports | Porte-parole du deuxième groupe d’opposition en matière d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du deuxième groupe d’opposition en matière de famille et de services de garde | Porte-parole du deuxième groupe d’opposition en matière de logement social | Porte-parole du deuxième groupe d’opposition en matière de lutte à la pauvreté | Porte-parole du deuxième groupe d’opposition en matière de réforme des institutions démocratiques | Porte-parole du deuxième groupe d’opposition sur l’état des urgences | Vice-président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Nicolas Girard",
+      "circonscription": "Repentigny"
+    }
+  },
+  {
+    "id": 133,
+    "depute_id": 7289,
+    "date_publication": "2026-12-07T16:52:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Le ministre des Finances annonce l'abolition de la détaxation de produits alimentaires et d'hygiène spécifiques pour financer l'aide alimentaire",
+    "resume_ia": "QUÉBEC , le 7 déc. 2026 /CNW/ -- Le ministre des Finances et ministre responsable des Infrastructures, Nicolas Marceau, annonce l'abolition, à compter du 15 février 2027, de la détaxation de produits alimentaires et d'hygiène spécifiques qui avait été mise en place le 15 juillet dernier. Les revenus additionnels générés par le rétablissement de la...",
+    "lieu": "Marie-Victorin",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/le-ministre-des-finances-annonce-labolition-de-la-detaxation-de-produits-alimentaires-et-dhygiene-specifiques-pour-financer-laide-alimentaire-73390",
+    "created_at": "2026-12-08T03:54:22.395572+00:00",
+    "deputes": {
+      "role": "Député de Marie-Victorin | Député de Rousseau | Leader parlementaire de l’opposition officielle | Membre de la Commission de l’Assemblée nationale | Membre de la Commission des finances publiques | Membre de la Commission des institutions | Membre de la Délégation de l’Assemblée nationale pour les relations avec l’Assemblée nationale française (DANRANF) | Membre de la Délégation de l’Assemblée nationale pour les relations avec la Catalogne (DANRC) | Membre de la Sous-commission de la réforme parlementaire | Membre du Comité ministériel de l’économie | Membre du Comité ministériel de la prospérité et du développement régional | Membre du Comité ministériel de la région métropolitaine | Ministre des Finances | Ministre des Finances et de l’Économie | Ministre responsable de la région de Lanaudière | Ministre responsable des Infrastructures | Porte-parole de l’opposition officielle en matière de développement économique | Porte-parole de l’opposition officielle en matière de finances | Porte-parole de l’opposition officielle en matière de finances et revenu | Porte-parole de l’opposition officielle en matière de finances publiques | Porte-parole de l’opposition officielle en matière de relations Québec-Canada | Porte-parole de l’opposition officielle responsable de la région de Lanaudière | Président de séance | Président du Comité ministériel de la prospérité et du développement régional | Vice-président de la Commission des finances publiques | Vice-président de la Commission des institutions | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec les institutions européennes (DANRIE) | Vice-président du Comité des priorités",
+      "parti": "Parti québécois",
+      "nom_complet": "Nicolas Marceau",
+      "circonscription": "Marie-Victorin"
+    }
+  },
+  {
+    "id": 134,
+    "depute_id": 20323,
+    "date_publication": "2026-12-07T16:44:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "AVIS AUX MÉDIAS - Point de presse du Parti libéral du Québec",
+    "resume_ia": "QUÉBEC , le 7 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont priés de noter que la porte-parole de l'opposition officielle en matière d'immigration, Mme Julie White, ainsi que son collègue porte-parole en matière d'emploi et de solidarité sociale, M. Antoine Dionne Charest, feront un point de presse demain à 10 h. DATE : 8...",
+    "lieu": "Verdun",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-point-de-presse-du-parti-liberal-du-quebec-73389",
+    "created_at": "2026-12-08T03:54:22.460609+00:00",
+    "deputes": {
+      "role": "Député de Verdun | Porte-parole de l’opposition officielle en matière d’emploi et de solidarité sociale | Porte-parole de l’opposition officielle responsable de la région de la Côte-Nord",
+      "parti": "Parti libéral du Québec",
+      "nom_complet": "Antoine Dionne Charest",
+      "circonscription": "Verdun"
+    }
+  },
+  {
+    "id": 135,
+    "depute_id": 5845,
+    "date_publication": "2026-12-07T14:03:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Habitations Saint-François : 84 nouveaux logements sociaux dans Saint-Roch",
+    "resume_ia": "QUÉBEC , le 7 déc. 2026 /CNW/ -- Le gouvernement du Québec, la Ville de Québec et l'organisme La Bouée ont inauguré les Habitations Saint-François, un immeuble de 84 logements sociaux situé dans le quartier Saint-Roch, à Québec. La mixité est au cœur de ce projet d'habitation, dans lequel 46 logements sont destinés à des personnes vivant une...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/habitations-saint-francois-84-nouveaux-logements-sociaux-dans-saint-roch-73386",
+    "created_at": "2026-12-08T03:54:22.576952+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 136,
+    "depute_id": 20343,
+    "date_publication": "2026-12-07T11:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Projet d'usine TESMauricie H2 : le ministre prolonge de deux mois le mandat du BAPE",
+    "resume_ia": "QUÉBEC , le 7 déc. 2026 /CNW/ -- Le ministre de l'Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs et ministre responsable de la région de la Mauricie, M. Jean Pellerin, annonce qu'il accorde une prolongation de deux mois au mandat confié au Bureau d'audiences publiques...",
+    "lieu": "Trois-Rivières",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/projet-dusine-tesmauricie-h2-le-ministre-prolonge-de-deux-mois-le-mandat-du-bape-73385",
+    "created_at": "2026-12-08T03:54:22.647493+00:00",
+    "deputes": {
+      "role": "Député de Trois-Rivières | Membre du Comité ministériel de l’économie | Ministre de l’Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs | Ministre responsable de la région de la Mauricie",
+      "parti": "Parti québécois",
+      "nom_complet": "Jean Pellerin",
+      "circonscription": "Trois-Rivières"
+    }
+  },
+  {
+    "id": 137,
+    "depute_id": 1253,
+    "date_publication": "2026-12-07T10:30:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Des espaces qui répondent mieux aux besoins des patientes et des patients - Inauguration de la nouvelle unité de soins de médecine interne et pulmonaire de l'Institut universitaire de cardiologie et de pneumologie de - Université Laval",
+    "resume_ia": "QUÉBEC , le 7 déc. 2026 /CNW/ -- L'adjointe parlementaire de la ministre de la Santé, de la Prévention et des Aînés, Linda Vaillant, a participé aujourd'hui, au nom de la ministre Marie-Karlynn Laflamme, à l'inauguration de la nouvelle unité de soins de médecine interne et pulmonaire de l'Institut universitaire de cardiologie et de pneumologie de...",
+    "lieu": "Repentigny",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/des-espaces-qui-repondent-mieux-aux-besoins-des-patientes-et-des-patients-inauguration-de-la-nouvelle-unite-de-soins-de-medecine-interne-et-pulmonaire-de-linstitut-universitaire-de-cardiologie-et-de-pneumologie-de-universite-laval-73384",
+    "created_at": "2026-12-08T03:54:22.700359+00:00",
+    "deputes": {
+      "role": "Député de Gouin | Député de Repentigny | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’éducation | Membre de la Commission des affaires sociales | Membre de la Commission des transports et de l’environnement | Membre de la Commission spéciale sur le choix du site du futur Centre hospitalier de l’Université de Montréal | Membre du Bureau de l’Assemblée nationale | Membre du Comité des priorités | Ministre des Affaires municipales | Ministre des Transports et de la Mobilité durable | Ministre responsable de la région de la Capitale-Nationale | Porte-parole de l’opposition officielle en matière d’emploi et de solidarité sociale | Porte-parole de l’opposition officielle en matière d’habitation | Porte-parole de l’opposition officielle en matière de famille | Porte-parole de l’opposition officielle en matière de transports | Porte-parole du deuxième groupe d’opposition en matière d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du deuxième groupe d’opposition en matière de famille et de services de garde | Porte-parole du deuxième groupe d’opposition en matière de logement social | Porte-parole du deuxième groupe d’opposition en matière de lutte à la pauvreté | Porte-parole du deuxième groupe d’opposition en matière de réforme des institutions démocratiques | Porte-parole du deuxième groupe d’opposition sur l’état des urgences | Vice-président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Nicolas Girard",
+      "circonscription": "Repentigny"
+    }
+  },
+  {
+    "id": 138,
+    "depute_id": 17947,
+    "date_publication": "2026-12-07T10:15:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Le gouvernement du Québec accorde 22,5 millions de dollars en aide alimentaire pour venir en aide aux personnes plus vulnérables",
+    "resume_ia": "MONTRÉAL , le 7 décembre 2026 /CNW/ -- Le premier ministre du Québec et responsable de la Lutte contre l'itinérance, Paul St-Pierre Plamondon, a annoncé une aide financière totalisant 22,5 millions de dollars pour soutenir l'aide alimentaire. Il était accompagné du ministre du Travail, de l'Emploi et de la Solidarité sociale, Mathieu Lebrun, et de...",
+    "lieu": "Îles-de-la-Madeleine",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/le-gouvernement-du-quebec-accorde-225-millions-de-dollars-en-aide-alimentaire-pour-venir-en-aide-aux-personnes-plus-vulnerables-73383",
+    "created_at": "2026-12-08T03:54:22.772637+00:00",
+    "deputes": {
+      "role": "Chef du troisième groupe d’opposition | Député des Îles-de-la-Madeleine | Membre de la Commission de la santé et des services sociaux | Membre de la Commission des transports et de l’environnement | Membre du comité consultatif de la diplomatie parlementaire | Membre du Comité de législation | Membre du Comité des priorités | Ministre de l’Éducation nationale | Porte-parole du deuxième groupe d’opposition en matière de langue française | Porte-parole du deuxième groupe d’opposition en matière de pêcheries et de mariculture | Porte-parole du deuxième groupe d’opposition en matière de relations internationales et de francophonie | Porte-parole du deuxième groupe d’opposition en matière de stratégie maritime | Porte-parole du deuxième groupe d’opposition en matière de transports | Porte-parole du troisième  groupe d’opposition en matière d’itinérance | Porte-parole du troisième  groupe d’opposition en matière de soins de fin de vie | Porte-parole du troisième  groupe d’opposition en matière de stratégie maritime | Porte-parole du troisième groupe d’opposition en matière d’affaires municipales | Porte-parole du troisième groupe d’opposition en matière d’environnement et de lutte contre les changements climatiques | Porte-parole du troisième groupe d’opposition en matière d’habitation | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière d’itinérance | Porte-parole du troisième groupe d’opposition en matière de cybersécurité et du numérique | Porte-parole du troisième groupe d’opposition en matière de faune et de parcs | Porte-parole du troisième groupe d’opposition en matière de langue française | Porte-parole du troisième groupe d’opposition en matière de pêcheries | Porte-parole du troisième groupe d’opposition en matière de pêcheries et de mariculture | Porte-parole du troisième groupe d’opposition en matière de relations internationales et de francophonie | Porte-parole du troisième groupe d’opposition en matière de santé | Porte-parole du troisième groupe d’opposition en matière de santé mentale et de solitude | Porte-parole du troisième groupe d’opposition en matière de santé, de services sociaux et de soins à domicile | Porte-parole du troisième groupe d’opposition en matière de sécurité publique | Porte-parole du troisième groupe d’opposition en matière de services sociaux | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition en matière de stratégie maritime | Porte-parole du troisième groupe d’opposition en matière de transports | Porte-parole du troisième groupe d’opposition en matière de transports et de mobilité durable | Porte-parole du troisième groupe d’opposition en matière de travail et d’emploi | Porte-parole du troisième groupe d’opposition pour la famille et en matière de CPE | Porte-parole du troisième groupe d’opposition pour les aînés | Vice-président de l’Assemblée nationale pour les Relations avec le Sénégal : Comité directeur (DANRANS) | Vice-président du Comité ministériel des services aux citoyens | Vice-président et rapporteur de la Commission de la coopération et du développement de l’Assemblée parlementaire de la Francophonie",
+      "parti": "Parti québécois",
+      "nom_complet": "Joël Arseneau",
+      "circonscription": "Îles-de-la-Madeleine"
+    }
+  },
+  {
     "id": 125,
     "depute_id": 1253,
     "date_publication": "2026-12-07T08:00:00+00:00",
@@ -68,23 +187,6 @@
     }
   },
   {
-    "id": 129,
-    "depute_id": 20193,
-    "date_publication": "2026-12-07T06:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- Avis aux médias - Inauguration de la nouvelle unité de médecine interne et pulmonaire dans la région de la Capitale-Nationale/",
-    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont invités à une conférence de presse au cours de laquelle l'adjointe parlementaire de la ministre de la Santé, de la Prévention et des Aînés, adjointe parlementaire de la ministre déléguée à la Santé mentale et aux Services sociaux et députée de Deux-Montagnes,...",
-    "lieu": "Chicoutimi",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-inauguration-de-la-nouvelle-unite-de-medecine-interne-et-pulmonaire-dans-la-region-de-la-capitale-nationale-73373",
-    "created_at": "2026-12-07T14:29:42.330812+00:00",
-    "deputes": {
-      "role": "Députée de Chicoutimi | Membre de la Commission des institutions | Membre du Conseil du trésor | Ministre de la Santé, de la Prévention et des Aînés | Ministre responsable de la région du Saguenay–Lac-Saint-Jean | Porte-parole du troisième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière de ressources naturelles et de forêts | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition pour les aînés | Présidente du Comité ministériel des services aux citoyens",
-      "parti": "Parti québécois",
-      "nom_complet": "Marie-Karlynn Laflamme",
-      "circonscription": "Chicoutimi"
-    }
-  },
-  {
     "id": 130,
     "depute_id": 20497,
     "date_publication": "2026-12-07T06:00:00+00:00",
@@ -99,6 +201,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Sébastien D'Astous",
       "circonscription": "Abitibi-Ouest"
+    }
+  },
+  {
+    "id": 129,
+    "depute_id": 20193,
+    "date_publication": "2026-12-07T06:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- Avis aux médias - Inauguration de la nouvelle unité de médecine interne et pulmonaire dans la région de la Capitale-Nationale/",
+    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont invités à une conférence de presse au cours de laquelle l'adjointe parlementaire de la ministre de la Santé, de la Prévention et des Aînés, adjointe parlementaire de la ministre déléguée à la Santé mentale et aux Services sociaux et députée de Deux-Montagnes,...",
+    "lieu": "Chicoutimi",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-inauguration-de-la-nouvelle-unite-de-medecine-interne-et-pulmonaire-dans-la-region-de-la-capitale-nationale-73373",
+    "created_at": "2026-12-07T14:29:42.330812+00:00",
+    "deputes": {
+      "role": "Députée de Chicoutimi | Membre de la Commission des institutions | Membre du Conseil du trésor | Ministre de la Santé, de la Prévention et des Aînés | Ministre responsable de la région du Saguenay–Lac-Saint-Jean | Porte-parole du troisième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière de ressources naturelles et de forêts | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition pour les aînés | Présidente du Comité ministériel des services aux citoyens",
+      "parti": "Parti québécois",
+      "nom_complet": "Marie-Karlynn Laflamme",
+      "circonscription": "Chicoutimi"
     }
   },
   {
@@ -255,23 +374,6 @@
     }
   },
   {
-    "id": 92,
-    "depute_id": 5845,
-    "date_publication": "2026-12-04T07:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- Avis aux médias - Conférence de presse concernant la prolongation de la Loi limitant le droit d'éviction des locateurs et renforçant la protection des locataires aînés/",
-    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont conviés à une conférence de presse au cours de laquelle la ministre de l'Enseignement supérieur, de l'Habitation et de la Condition féminine et ministre responsable de la région de Lanaudière, Elsie Lefebvre, procédera à une conférence de presse concernant la...",
-    "lieu": "Berthier",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-conference-de-presse-concernant-la-prolongation-de-la-loi-limitant-le-droit-deviction-des-locateurs-et-renforcant-la-protection-des-locataires-aines-73344",
-    "created_at": "2026-12-04T17:34:33.373689+00:00",
-    "deputes": {
-      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
-      "parti": "Parti québécois",
-      "nom_complet": "Elsie Lefebvre",
-      "circonscription": "Berthier"
-    }
-  },
-  {
     "id": 91,
     "depute_id": 20441,
     "date_publication": "2026-12-04T07:00:00+00:00",
@@ -286,6 +388,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Stéphane Paquet",
       "circonscription": "Pointe-aux-Trembles"
+    }
+  },
+  {
+    "id": 92,
+    "depute_id": 5845,
+    "date_publication": "2026-12-04T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- Avis aux médias - Conférence de presse concernant la prolongation de la Loi limitant le droit d'éviction des locateurs et renforçant la protection des locataires aînés/",
+    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont conviés à une conférence de presse au cours de laquelle la ministre de l'Enseignement supérieur, de l'Habitation et de la Condition féminine et ministre responsable de la région de Lanaudière, Elsie Lefebvre, procédera à une conférence de presse concernant la...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-conference-de-presse-concernant-la-prolongation-de-la-loi-limitant-le-droit-deviction-des-locateurs-et-renforcant-la-protection-des-locataires-aines-73344",
+    "created_at": "2026-12-04T17:34:33.373689+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
     }
   },
   {
