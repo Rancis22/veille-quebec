@@ -1,11 +1,45 @@
 [
   {
+    "id": 164,
+    "depute_id": 12189,
+    "date_publication": "2026-12-10T18:46:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Négociations pour le renouvellement des conventions collectives dans le secteur des services préhospitaliers d'urgence - Québec annonce une entente de principe avec la Fédération de la santé et des services sociaux",
+    "resume_ia": "QUÉBEC , le 10 déc. 2026 /CNW/ -- Dans le cadre des négociations pour le renouvellement des conventions collectives dans le secteur des services préhospitaliers d'urgence, la ministre de la Santé, de la Prévention et des Aînés, M me Marie-Karlynn Laflamme, et le président du Conseil du trésor, M. Alain Therrien, annoncent une entente de principe...",
+    "lieu": "Sanguinet",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/negociations-pour-le-renouvellement-des-conventions-collectives-dans-le-secteur-des-services-prehospitaliers-durgence-quebec-annonce-une-entente-de-principe-avec-la-federation-de-la-sante-et-des-services-sociaux-73481",
+    "created_at": "2026-12-11T10:44:36.84582+00:00",
+    "deputes": {
+      "role": "Adjoint parlementaire au ministre des Finances et de l’Économie | Adjoint parlementaire au ministre des Relations internationales, de la Francophonie et du Commerce extérieur (volet commerce extérieur) | Député de Sanguinet | Leader parlementaire adjoint du gouvernement | Membre de la Commission de l’agriculture, des pêcheries, de l’énergie et des ressources naturelles | Membre de la Commission de l’économie et du travail | Membre de la Commission des finances publiques | Membre de la Commission des institutions | Membre de la Commission des transports et de l’environnement | Membre de la Délégation de l’Assemblée nationale pour les relations avec les États-Unis (DANREU) | Membre du Comité ministériel des services aux citoyens | Ministre responsable de l’Action communautaire | Ministre responsable de l’Administration gouvernementale et président du Conseil du trésor | Porte-parole de l’opposition officielle en matière d’économie | Porte-parole de l’opposition officielle en matière d’économie et d’exportations | Porte-parole de l’opposition officielle en matière d’électrification des transports | Porte-parole de l’opposition officielle en matière d’énergie et de ressources naturelles | Porte-parole de l’opposition officielle en matière de priorité PME (entrepreneuriat et allègement réglementaire) | Porte-parole de l’opposition officielle en matière de ressources informationnelles | Porte-parole de l’opposition officielle en matière de transports | Porte-parole de l’opposition officielle en matière de travail et de régimes de retraite | Porte-parole de l’opposition officielle pour la Caisse de dépôt et placement du Québec | Porte-parole de l’opposition officielle pour le Conseil du trésor | Porte-parole de l’opposition officielle pour le Conseil du trésor et en matière de régimes de retraite | Porte-parole de l’opposition officielle pour les dossiers touchant le Réseau électrique métropolitain et l’industrie du taxi | Porte-parole de l’opposition officielle pour Revenu Québec | Porte-parole de l’opposition officielle responsable de la région de Laval | Président du Conseil du trésor | Représentant de l’Assemblée nationale du Québec à la Commission des relations internationales du Council of State Governments (CSG) | Représentant de l’Assemblée nationale du Québec à la Commission des ressources naturelles et des infrastructures de la National Conference of State Legislatures (NCSL) | Représentant de l’Assemblée nationale du Québec à la Commission des transports de l’Eastern Regional Conference du Council of State Governments (CSG/ERC) | Représentant de l’Assemblée nationale du Québec au Caucus législatif des Grands Lacs | Représentant de l’Assemblée nationale du Québec au Comité exécutif de l’Eastern Regional Conference du Council of State Governments (CSG/ERC) | Représentant de l’Assemblée nationale du Québec au Comité exécutif de la National Conference of State Legislatures (NCSL) | Représentant de l’Assemblée nationale du Québec au Groupe de travail sur la politique de la santé du CSG",
+      "parti": "Parti québécois",
+      "nom_complet": "Alain Therrien",
+      "circonscription": "Sanguinet"
+    }
+  },
+  {
+    "id": 165,
+    "depute_id": 20449,
+    "date_publication": "2026-12-10T16:09:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "AVIS AUX MÉDIAS - Point de presse du Parti libéral du Québec",
+    "resume_ia": "QUÉBEC , le 10 déc. 2026 /CNW/ -- Veuillez prendre note que le chef de l'opposition officielle, Charles Milliard, fera un point de presse le vendredi 11 décembre 2026, à 8h30, en compagnie de l'ensemble de son caucus. DATE : 11 décembre 2026 HEURE : 8 h 30 LIEU : Pied de l'escalier central - Hall principal Hôtel du Parlement Consulter le contenu...",
+    "lieu": "Orford",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-point-de-presse-du-parti-liberal-du-quebec-73480",
+    "created_at": "2026-12-11T10:44:37.248617+00:00",
+    "deputes": {
+      "role": "Chef de l’opposition officielle | Député d’Orford | Porte-parole de l’opposition officielle en matière de relations politiques et économiques canadiennes",
+      "parti": "Parti libéral du Québec",
+      "nom_complet": "Charles Milliard",
+      "circonscription": "Orford"
+    }
+  },
+  {
     "id": 156,
     "depute_id": 19289,
     "date_publication": "2026-12-10T15:18:00+00:00",
     "type_activite": "Communiqué & Point de presse",
-    "titre": "Le Parti québécois renie son cadre financier",
-    "resume_ia": "QUÉBEC , le 10 déc. 2026 /CNW/ -- Le chef de l'opposition officielle, M. Charles Milliard, et le porte-parole de l'opposition officielle en matière de finances et de revenu, M. Frédéric Beauchemin, dénoncent que , à peine deux mois après son élection, et s'inquiètent des impacts importants annoncés sur le retour à l'équilibre budgétaire et sur la...",
+    "titre": "/C O R R E C T I O N -- Cabinet du chef de l'opposition officielle/",
+    "resume_ia": "Dans le communiqué de presse Le Parti québécois renie son cadre financier, diffusé le 10-Dec-2026 par Cabinet du chef de l'opposition officielle via PR Newswire, la société nous informe que des modifications ont été apportées. La copie complète et corrigée suit, avec des détails supplémentaires à la fin : Le Parti québécois renie son cadre...",
     "lieu": "Camille-Laurin",
     "source_url": "https://www.quebec.ca/nouvelles/actualites/details/le-parti-quebecois-renie-son-cadre-financier-73475",
     "created_at": "2026-12-10T20:29:15.46499+00:00",
@@ -493,23 +527,6 @@
     }
   },
   {
-    "id": 128,
-    "depute_id": 5845,
-    "date_publication": "2026-12-07T07:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E --INVITATION AUX MÉDIAS : INAUGURATION DE LOGEMENTS SOCIAUX ET ABORDABLES À QUÉBEC/",
-    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Le gouvernement du Québec et la Ville de Québec invitent les représentantes et représentants des médias à une conférence de presse portant sur l'inauguration de logements sociaux et abordables à Québec. L'activité se déroulera le 7 décembre en présence de la ministre de l'Enseignement supérieur, ministre...",
-    "lieu": "Berthier",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-inauguration-de-logements-sociaux-et-abordables-a-quebec-73374",
-    "created_at": "2026-12-07T14:29:42.241966+00:00",
-    "deputes": {
-      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
-      "parti": "Parti québécois",
-      "nom_complet": "Elsie Lefebvre",
-      "circonscription": "Berthier"
-    }
-  },
-  {
     "id": 127,
     "depute_id": 7289,
     "date_publication": "2026-12-07T07:00:00+00:00",
@@ -527,20 +544,20 @@
     }
   },
   {
-    "id": 130,
-    "depute_id": 20497,
-    "date_publication": "2026-12-07T06:00:00+00:00",
+    "id": 128,
+    "depute_id": 5845,
+    "date_publication": "2026-12-07T07:00:00+00:00",
     "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- AVIS AUX MÉDIAS - Travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives/",
-    "resume_ia": "QUÉBEC , le 1er déc. 2026 /CNW/ -- Le ministre délégué à l'Efficacité gouvernementale et à l'Allègement réglementaire de l'État, M. Sébastien D'Astous, invite les médias à assister aux travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives. Les travaux...",
-    "lieu": "Abitibi-Ouest",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-travaux-de-la-commission-consultative-visant-a-proposer-des-ameliorations-de-la-performance-de-letat-et-la-simplification-des-regles-administratives-73372",
-    "created_at": "2026-12-07T14:29:42.427817+00:00",
+    "titre": "/R E P R I S E --INVITATION AUX MÉDIAS : INAUGURATION DE LOGEMENTS SOCIAUX ET ABORDABLES À QUÉBEC/",
+    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Le gouvernement du Québec et la Ville de Québec invitent les représentantes et représentants des médias à une conférence de presse portant sur l'inauguration de logements sociaux et abordables à Québec. L'activité se déroulera le 7 décembre en présence de la ministre de l'Enseignement supérieur, ministre...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-inauguration-de-logements-sociaux-et-abordables-a-quebec-73374",
+    "created_at": "2026-12-07T14:29:42.241966+00:00",
     "deputes": {
-      "role": "Député d’Abitibi-Ouest | Membre du Comité ministériel de l’économie | Membre du Conseil du trésor | Ministre délégué à l’Efficacité gouvernementale et à l’Allègement réglementaire de l’État | Ministre responsable de la région de l’Abitibi-Témiscamingue | Ministre responsable de la région du Nord-du-Québec",
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
       "parti": "Parti québécois",
-      "nom_complet": "Sébastien D'Astous",
-      "circonscription": "Abitibi-Ouest"
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
     }
   },
   {
@@ -558,6 +575,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Marie-Karlynn Laflamme",
       "circonscription": "Chicoutimi"
+    }
+  },
+  {
+    "id": 130,
+    "depute_id": 20497,
+    "date_publication": "2026-12-07T06:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- AVIS AUX MÉDIAS - Travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives/",
+    "resume_ia": "QUÉBEC , le 1er déc. 2026 /CNW/ -- Le ministre délégué à l'Efficacité gouvernementale et à l'Allègement réglementaire de l'État, M. Sébastien D'Astous, invite les médias à assister aux travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives. Les travaux...",
+    "lieu": "Abitibi-Ouest",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-travaux-de-la-commission-consultative-visant-a-proposer-des-ameliorations-de-la-performance-de-letat-et-la-simplification-des-regles-administratives-73372",
+    "created_at": "2026-12-07T14:29:42.427817+00:00",
+    "deputes": {
+      "role": "Député d’Abitibi-Ouest | Membre du Comité ministériel de l’économie | Membre du Conseil du trésor | Ministre délégué à l’Efficacité gouvernementale et à l’Allègement réglementaire de l’État | Ministre responsable de la région de l’Abitibi-Témiscamingue | Ministre responsable de la région du Nord-du-Québec",
+      "parti": "Parti québécois",
+      "nom_complet": "Sébastien D'Astous",
+      "circonscription": "Abitibi-Ouest"
     }
   },
   {
