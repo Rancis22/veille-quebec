@@ -1,5 +1,56 @@
 [
   {
+    "id": 198,
+    "depute_id": 5845,
+    "date_publication": "2026-12-14T10:01:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Construction modulaire de 24 logements sociaux et abordables pour des familles et des aînés autonomes à Saint-Léonard-d'Aston",
+    "resume_ia": "SAINT-LÉONARD-D'ASTON, QC , le 14 déc. 2026 /CNW/ -- La ministre de l'Enseignement supérieur, ministre responsable de l'Habitation et ministre responsable de la Condition féminine, M me Elsie Lefebvre, le ministre du Logement et de l'Infrastructure et ministre responsable de Développement économique Canada pour le Pacifique, l'honorable Gregor...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/construction-modulaire-de-24-logements-sociaux-et-abordables-pour-des-familles-et-des-aines-autonomes-a-saint-leonard-daston-73507",
+    "created_at": "2026-12-14T15:04:29.913419+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 199,
+    "depute_id": 5845,
+    "date_publication": "2026-12-14T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E --INVITATION AUX MÉDIAS : Annonce de logements sociaux et abordables à Saguenay/",
+    "resume_ia": "SAGUENAY, QC , le 11 déc. 2026 /CNW/ -- Les gouvernements du Québec et du Canada, la Ville de Saguenay, Desjardins et le Groupe CODERR, entreprise d'économie sociale, invitent les représentantes et représentants des médias à une conférence de presse concernant la construction de logements sociaux et abordables à Saguenay. L'activité aura lieu en...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-annonce-de-logements-sociaux-et-abordables-a-saguenay-73503",
+    "created_at": "2026-12-14T15:04:30.120296+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 200,
+    "depute_id": 20497,
+    "date_publication": "2026-12-14T06:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- AVIS AUX MÉDIAS - Efficacité gouvernementale et allègement réglementaire de l'État : troisième semaine de travaux de la Commission consultative/",
+    "resume_ia": "QUÉBEC , le 1er déc. 2026 /CNW/ -- Le ministre délégué à l'Efficacité gouvernementale et à l'Allègement réglementaire de l'État, M. Sébastien D'Astous, invite les médias à assister à la troisième semaine des travaux de la Commission consultative visant à proposer des améliorations à la performance de l'État et à simplifier les règles...",
+    "lieu": "Abitibi-Ouest",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-efficacite-gouvernementale-et-allegement-reglementaire-de-letat-troisieme-semaine-de-travaux-de-la-commission-consultative-73502",
+    "created_at": "2026-12-14T15:04:30.275118+00:00",
+    "deputes": {
+      "role": "Député d’Abitibi-Ouest | Membre du Comité ministériel de l’économie | Membre du Conseil du trésor | Ministre délégué à l’Efficacité gouvernementale et à l’Allègement réglementaire de l’État | Ministre responsable de la région de l’Abitibi-Témiscamingue | Ministre responsable de la région du Nord-du-Québec",
+      "parti": "Parti québécois",
+      "nom_complet": "Sébastien D'Astous",
+      "circonscription": "Abitibi-Ouest"
+    }
+  },
+  {
     "id": 170,
     "depute_id": 17947,
     "date_publication": "2026-12-11T16:51:00+00:00",
@@ -646,23 +697,6 @@
     }
   },
   {
-    "id": 128,
-    "depute_id": 5845,
-    "date_publication": "2026-12-07T07:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E --INVITATION AUX MÉDIAS : INAUGURATION DE LOGEMENTS SOCIAUX ET ABORDABLES À QUÉBEC/",
-    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Le gouvernement du Québec et la Ville de Québec invitent les représentantes et représentants des médias à une conférence de presse portant sur l'inauguration de logements sociaux et abordables à Québec. L'activité se déroulera le 7 décembre en présence de la ministre de l'Enseignement supérieur, ministre...",
-    "lieu": "Berthier",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-inauguration-de-logements-sociaux-et-abordables-a-quebec-73374",
-    "created_at": "2026-12-07T14:29:42.241966+00:00",
-    "deputes": {
-      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
-      "parti": "Parti québécois",
-      "nom_complet": "Elsie Lefebvre",
-      "circonscription": "Berthier"
-    }
-  },
-  {
     "id": 127,
     "depute_id": 7289,
     "date_publication": "2026-12-07T07:00:00+00:00",
@@ -677,6 +711,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Nicolas Marceau",
       "circonscription": "Marie-Victorin"
+    }
+  },
+  {
+    "id": 128,
+    "depute_id": 5845,
+    "date_publication": "2026-12-07T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E --INVITATION AUX MÉDIAS : INAUGURATION DE LOGEMENTS SOCIAUX ET ABORDABLES À QUÉBEC/",
+    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Le gouvernement du Québec et la Ville de Québec invitent les représentantes et représentants des médias à une conférence de presse portant sur l'inauguration de logements sociaux et abordables à Québec. L'activité se déroulera le 7 décembre en présence de la ministre de l'Enseignement supérieur, ministre...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-inauguration-de-logements-sociaux-et-abordables-a-quebec-73374",
+    "created_at": "2026-12-07T14:29:42.241966+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
     }
   },
   {
@@ -867,23 +918,6 @@
     }
   },
   {
-    "id": 91,
-    "depute_id": 20441,
-    "date_publication": "2026-12-04T07:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- INVITATION AUX MÉDIAS - Conférence de presse concernant l'entreprise Paccar/",
-    "resume_ia": "SAINTE-THÉRÈSE, QC , le 3 déc. 2026 /CNW/ -- Le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, invite les représentants des médias à une conférence de presse concernant l'entreprise Paccar. Date : Le 4 décembre 2026 Heure : Visite : 14 h...",
-    "lieu": "Pointe-aux-Trembles",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-conference-de-presse-concernant-lentreprise-paccar-73346",
-    "created_at": "2026-12-04T17:34:33.316186+00:00",
-    "deputes": {
-      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
-      "parti": "Parti québécois",
-      "nom_complet": "Stéphane Paquet",
-      "circonscription": "Pointe-aux-Trembles"
-    }
-  },
-  {
     "id": 92,
     "depute_id": 5845,
     "date_publication": "2026-12-04T07:00:00+00:00",
@@ -898,6 +932,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Elsie Lefebvre",
       "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 91,
+    "depute_id": 20441,
+    "date_publication": "2026-12-04T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- INVITATION AUX MÉDIAS - Conférence de presse concernant l'entreprise Paccar/",
+    "resume_ia": "SAINTE-THÉRÈSE, QC , le 3 déc. 2026 /CNW/ -- Le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, invite les représentants des médias à une conférence de presse concernant l'entreprise Paccar. Date : Le 4 décembre 2026 Heure : Visite : 14 h...",
+    "lieu": "Pointe-aux-Trembles",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-invitation-aux-medias-conference-de-presse-concernant-lentreprise-paccar-73346",
+    "created_at": "2026-12-04T17:34:33.316186+00:00",
+    "deputes": {
+      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Stéphane Paquet",
+      "circonscription": "Pointe-aux-Trembles"
     }
   },
   {
