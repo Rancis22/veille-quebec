@@ -1,5 +1,73 @@
 [
   {
+    "id": 204,
+    "depute_id": 5845,
+    "date_publication": "2026-12-14T16:58:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "UN REGROUPEMENT D'OFFICES D'HABITATION POUR CONSOLIDER L'OFFRE DE SERVICES AUX LOCATAIRES ET AUX DEMANDEURS DE LOGEMENTS SOCIAUX DANS LA RÉGION",
+    "resume_ia": "ALMA, QC , le 14 déc. 2026 /CNW/ -- La ministre de l'Enseignement supérieur, ministre responsable de l'Habitation et ministre responsable de la Condition féminine, M me Elsie Lefebvre, est fière d'annoncer le regroupement de l'Office d'habitation du secteur Sud Lac-Saint-Jean Est et de l'Office d'habitation Jeannois, qui deviendront le 1 er...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/un-regroupement-doffices-dhabitation-pour-consolider-loffre-de-services-aux-locataires-et-aux-demandeurs-de-logements-sociaux-dans-la-region-73524",
+    "created_at": "2026-12-15T12:20:32.866597+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 205,
+    "depute_id": 20441,
+    "date_publication": "2026-12-14T13:19:18+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Soutenir la recherche pour stimuler l’innovation industrielle – Québec appuie le développement du District de la construction innovante dans La Nouvelle-Beauce",
+    "resume_ia": "Sainte-Marie, le 14 décembre 2026 . – Le député de Vachon et adjoint parlementaire du ministre du Développement économique, de l’Innovation et de l’Énergie, M. Stephan Fogaing, annonce, au nom du ministre du Développement économique, de l’Innovation et de l’Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane...",
+    "lieu": "Pointe-aux-Trembles",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/soutenir-la-recherche-pour-stimuler-linnovation-industrielle-quebec-appuie-le-developpement-du-district-de-la-construction-innovante-dans-la-nouvelle-beauce-73517",
+    "created_at": "2026-12-15T12:20:33.142768+00:00",
+    "deputes": {
+      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Stéphane Paquet",
+      "circonscription": "Pointe-aux-Trembles"
+    }
+  },
+  {
+    "id": 206,
+    "depute_id": 1253,
+    "date_publication": "2026-12-14T13:04:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Près de 6 M$ à Campbell's Bay pour une nouvelle caserne",
+    "resume_ia": "CAMPBELL'S BAY, QC , le 14 déc. 2026 /CNW/ -- La députée de Papineau, adjointe parlementaire de la ministre responsable de la région de l'Outaouais et adjointe parlementaire du ministre du Travail, de l'Emploi et de la Solidarité sociale, M me Isabelle Millette, au nom du ministre des Affaires municipales, M. Nicolas Girard, est fière d'annoncer...",
+    "lieu": "Repentigny",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/pres-de-6-m-a-campbells-bay-pour-une-nouvelle-caserne-73516",
+    "created_at": "2026-12-15T12:20:33.284751+00:00",
+    "deputes": {
+      "role": "Député de Gouin | Député de Repentigny | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’éducation | Membre de la Commission des affaires sociales | Membre de la Commission des transports et de l’environnement | Membre de la Commission spéciale sur le choix du site du futur Centre hospitalier de l’Université de Montréal | Membre du Bureau de l’Assemblée nationale | Membre du Comité des priorités | Ministre des Affaires municipales | Ministre des Transports et de la Mobilité durable | Ministre responsable de la région de la Capitale-Nationale | Porte-parole de l’opposition officielle en matière d’emploi et de solidarité sociale | Porte-parole de l’opposition officielle en matière d’habitation | Porte-parole de l’opposition officielle en matière de famille | Porte-parole de l’opposition officielle en matière de transports | Porte-parole du deuxième groupe d’opposition en matière d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du deuxième groupe d’opposition en matière de famille et de services de garde | Porte-parole du deuxième groupe d’opposition en matière de logement social | Porte-parole du deuxième groupe d’opposition en matière de lutte à la pauvreté | Porte-parole du deuxième groupe d’opposition en matière de réforme des institutions démocratiques | Porte-parole du deuxième groupe d’opposition sur l’état des urgences | Vice-président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Nicolas Girard",
+      "circonscription": "Repentigny"
+    }
+  },
+  {
+    "id": 207,
+    "depute_id": 11789,
+    "date_publication": "2026-12-14T12:56:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "États généraux sur l'éducation : le PLQ exige l'inclusion de l'enseignement supérieur",
+    "resume_ia": "QUÉBEC , le 14 déc. 2026 /CNW/ -- L'opposition officielle exige que le gouvernement péquiste inclue les réseaux collégial et universitaire dans le mandat des États généraux sur l'éducation prévus en 2027. Il y a plus de 60 ans, le Québec a fait preuve d'une grande audace en entreprenant une réflexion en profondeur sur l'ensemble de son système...",
+    "lieu": "LaFontaine",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/etats-generaux-sur-leducation-le-plq-exige-linclusion-de-lenseignement-superieur-73515",
+    "created_at": "2026-12-15T12:20:33.407652+00:00",
+    "deputes": {
+      "role": "Adjoint parlementaire du ministre des Transports et ministre responsable de la région de Montréal (volet métropole) | Chef de l’opposition officielle | Député de LaFontaine | Leader parlementaire adjoint du gouvernement | Leader parlementaire de l’opposition officielle | Membre de la Commission de l’agriculture, des pêcheries, de l’énergie et des ressources naturelles | Membre de la Commission de l’Assemblée nationale | Membre de la Commission de l’économie et du travail | Membre de la Commission de la culture et de l’éducation | Membre de la Commission de la santé et des services sociaux | Membre de la Commission des institutions | Membre de la Commission des relations avec les citoyens | Membre de la Délégation de l’Assemblée nationale pour les relations avec l’Assemblée nationale française (DANRANF) | Membre de la Délégation de l’Assemblée nationale pour les relations avec le Maroc (DANRM) | Membre de la Délégation de l’Assemblée nationale pour les relations avec le Sénat français (DANRSF) | Membre de la Délégation de l’Assemblée nationale pour les relations avec les institutions européennes (DANRIE) | Membre de la Section du Québec de l’Association parlementaire du Commonwealth (APC) | Membre de la Sous-commission de la réforme parlementaire | Membre du comité consultatif de la diplomatie parlementaire | Membre suppléant du Bureau de l’Assemblée nationale | Porte-parole de l’opposition officielle en matière d’accès à l’information | Porte-parole de l’opposition officielle en matière d’Accès à l’information et de Protection des renseignements personnels | Porte-parole de l’opposition officielle en matière d’économie | Porte-parole de l’opposition officielle en matière d’éducation | Porte-parole de l’opposition officielle en matière d’énergie et de ressources naturelles | Porte-parole de l’opposition officielle en matière d’éthique | Porte-parole de l’opposition officielle en matière d’infrastructures | Porte-parole de l’opposition officielle en matière d’institutions démocratiques | Porte-parole de l’opposition officielle en matière de famille | Porte-parole de l’opposition officielle en matière de justice | Porte-parole de l’opposition officielle en matière de PME, d’innovation et de science | Porte-parole de l’opposition officielle en matière de relations canadiennes et de francophonie canadienne | Porte-parole de l’opposition officielle en matière de relations canadiennes et de la francophonie canadienne | Porte-parole de l’opposition officielle en matière de santé | Porte-parole de l’opposition officielle en matière de transports et de mobilité durable | Porte-parole de l’opposition officielle pour la Charte de la langue française | Porte-parole de l’opposition officielle pour la Charte de la langue française et en matière de laïcité | Porte-parole de l’opposition officielle pour la famille | Porte-parole de l’opposition officielle pour la Loi électorale | Porte-parole de l’opposition officielle pour la réforme du mode de scrutin | Porte-parole de l’opposition officielle responsable de la région de la Capitale-Nationale | Président de la Commission de l’aménagement du territoire | Président de la Commission de la culture et de l’éducation | Président de la Commission de la santé et des services sociaux | Vice-président de la Délégation de l’Assemblée nationale pour les Relations avec Kyoto | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec l’Assemblée nationale française (DANRANF) | Vice-président de la Section du Québec de l’Association parlementaire du Commonwealth (APC) | Whip en chef de l’opposition officielle",
+      "parti": "Parti libéral du Québec",
+      "nom_complet": "Marc Tanguay",
+      "circonscription": "LaFontaine"
+    }
+  },
+  {
     "id": 198,
     "depute_id": 5845,
     "date_publication": "2026-12-14T10:01:00+00:00",
@@ -731,23 +799,6 @@
     }
   },
   {
-    "id": 130,
-    "depute_id": 20497,
-    "date_publication": "2026-12-07T06:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- AVIS AUX MÉDIAS - Travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives/",
-    "resume_ia": "QUÉBEC , le 1er déc. 2026 /CNW/ -- Le ministre délégué à l'Efficacité gouvernementale et à l'Allègement réglementaire de l'État, M. Sébastien D'Astous, invite les médias à assister aux travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives. Les travaux...",
-    "lieu": "Abitibi-Ouest",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-travaux-de-la-commission-consultative-visant-a-proposer-des-ameliorations-de-la-performance-de-letat-et-la-simplification-des-regles-administratives-73372",
-    "created_at": "2026-12-07T14:29:42.427817+00:00",
-    "deputes": {
-      "role": "Député d’Abitibi-Ouest | Membre du Comité ministériel de l’économie | Membre du Conseil du trésor | Ministre délégué à l’Efficacité gouvernementale et à l’Allègement réglementaire de l’État | Ministre responsable de la région de l’Abitibi-Témiscamingue | Ministre responsable de la région du Nord-du-Québec",
-      "parti": "Parti québécois",
-      "nom_complet": "Sébastien D'Astous",
-      "circonscription": "Abitibi-Ouest"
-    }
-  },
-  {
     "id": 129,
     "depute_id": 20193,
     "date_publication": "2026-12-07T06:00:00+00:00",
@@ -762,6 +813,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Marie-Karlynn Laflamme",
       "circonscription": "Chicoutimi"
+    }
+  },
+  {
+    "id": 130,
+    "depute_id": 20497,
+    "date_publication": "2026-12-07T06:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- AVIS AUX MÉDIAS - Travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives/",
+    "resume_ia": "QUÉBEC , le 1er déc. 2026 /CNW/ -- Le ministre délégué à l'Efficacité gouvernementale et à l'Allègement réglementaire de l'État, M. Sébastien D'Astous, invite les médias à assister aux travaux de la Commission consultative visant à proposer des améliorations de la performance de l'État et la simplification des règles administratives. Les travaux...",
+    "lieu": "Abitibi-Ouest",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-travaux-de-la-commission-consultative-visant-a-proposer-des-ameliorations-de-la-performance-de-letat-et-la-simplification-des-regles-administratives-73372",
+    "created_at": "2026-12-07T14:29:42.427817+00:00",
+    "deputes": {
+      "role": "Député d’Abitibi-Ouest | Membre du Comité ministériel de l’économie | Membre du Conseil du trésor | Ministre délégué à l’Efficacité gouvernementale et à l’Allègement réglementaire de l’État | Ministre responsable de la région de l’Abitibi-Témiscamingue | Ministre responsable de la région du Nord-du-Québec",
+      "parti": "Parti québécois",
+      "nom_complet": "Sébastien D'Astous",
+      "circonscription": "Abitibi-Ouest"
     }
   },
   {
@@ -918,23 +986,6 @@
     }
   },
   {
-    "id": 92,
-    "depute_id": 5845,
-    "date_publication": "2026-12-04T07:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- Avis aux médias - Conférence de presse concernant la prolongation de la Loi limitant le droit d'éviction des locateurs et renforçant la protection des locataires aînés/",
-    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont conviés à une conférence de presse au cours de laquelle la ministre de l'Enseignement supérieur, de l'Habitation et de la Condition féminine et ministre responsable de la région de Lanaudière, Elsie Lefebvre, procédera à une conférence de presse concernant la...",
-    "lieu": "Berthier",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-conference-de-presse-concernant-la-prolongation-de-la-loi-limitant-le-droit-deviction-des-locateurs-et-renforcant-la-protection-des-locataires-aines-73344",
-    "created_at": "2026-12-04T17:34:33.373689+00:00",
-    "deputes": {
-      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
-      "parti": "Parti québécois",
-      "nom_complet": "Elsie Lefebvre",
-      "circonscription": "Berthier"
-    }
-  },
-  {
     "id": 91,
     "depute_id": 20441,
     "date_publication": "2026-12-04T07:00:00+00:00",
@@ -949,6 +1000,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Stéphane Paquet",
       "circonscription": "Pointe-aux-Trembles"
+    }
+  },
+  {
+    "id": 92,
+    "depute_id": 5845,
+    "date_publication": "2026-12-04T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- Avis aux médias - Conférence de presse concernant la prolongation de la Loi limitant le droit d'éviction des locateurs et renforçant la protection des locataires aînés/",
+    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont conviés à une conférence de presse au cours de laquelle la ministre de l'Enseignement supérieur, de l'Habitation et de la Condition féminine et ministre responsable de la région de Lanaudière, Elsie Lefebvre, procédera à une conférence de presse concernant la...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-conference-de-presse-concernant-la-prolongation-de-la-loi-limitant-le-droit-deviction-des-locateurs-et-renforcant-la-protection-des-locataires-aines-73344",
+    "created_at": "2026-12-04T17:34:33.373689+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
     }
   },
   {
