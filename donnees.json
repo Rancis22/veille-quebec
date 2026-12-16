@@ -1,5 +1,39 @@
 [
   {
+    "id": 208,
+    "depute_id": 20333,
+    "date_publication": "2026-12-15T15:06:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "AVIS MÉDIAS - Le PLQ en tournée en itinérance en Outaouais",
+    "resume_ia": "GATINEAU, QC , le 15 déc. 2026 /CNW/ -- Plusieurs élus du Parti libéral du Québec effectueront une tournée en Outaouais le 17 décembre afin de rencontrer les intervenants du milieu qui œuvrent auprès des personnes en situation d'itinérance. Cette tournée s'inscrit dans le cadre des travaux du comité de travail sur l'itinérance, mis sur pied par le...",
+    "lieu": "Vaudreuil",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-medias-le-plq-en-tournee-en-itinerance-en-outaouais-73538",
+    "created_at": "2026-12-16T06:14:04.115564+00:00",
+    "deputes": {
+      "role": "Député de Vaudreuil | Porte-parole de l’opposition officielle en matière de lutte contre l’itinérance",
+      "parti": "Parti libéral du Québec",
+      "nom_complet": "James Hughes",
+      "circonscription": "Vaudreuil"
+    }
+  },
+  {
+    "id": 209,
+    "depute_id": 1253,
+    "date_publication": "2026-12-15T14:41:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Avis aux médias - Invitation à une prise d'images concernant la réouverture du pont du Village à Saint-André-Avellin",
+    "resume_ia": "SAINT-ANDRÉ-AVELLIN, QC , le 15 déc. 2026 /CNW/ -- La députée de Papineau et adjointe parlementaire de la ministre responsable de la région de l'Outaouais, M me Isabelle Millette, au nom du ministre des Transports et de la Mobilité durable, M. Nicolas Girard, invite les représentants des médias à une prise d'images concernant la réouverture du...",
+    "lieu": "Repentigny",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-invitation-a-une-prise-dimages-concernant-la-reouverture-du-pont-du-village-a-saint-andre-avellin-73536",
+    "created_at": "2026-12-16T06:14:04.267702+00:00",
+    "deputes": {
+      "role": "Député de Gouin | Député de Repentigny | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’éducation | Membre de la Commission des affaires sociales | Membre de la Commission des transports et de l’environnement | Membre de la Commission spéciale sur le choix du site du futur Centre hospitalier de l’Université de Montréal | Membre du Bureau de l’Assemblée nationale | Membre du Comité des priorités | Ministre des Affaires municipales | Ministre des Transports et de la Mobilité durable | Ministre responsable de la région de la Capitale-Nationale | Porte-parole de l’opposition officielle en matière d’emploi et de solidarité sociale | Porte-parole de l’opposition officielle en matière d’habitation | Porte-parole de l’opposition officielle en matière de famille | Porte-parole de l’opposition officielle en matière de transports | Porte-parole du deuxième groupe d’opposition en matière d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du deuxième groupe d’opposition en matière de famille et de services de garde | Porte-parole du deuxième groupe d’opposition en matière de logement social | Porte-parole du deuxième groupe d’opposition en matière de lutte à la pauvreté | Porte-parole du deuxième groupe d’opposition en matière de réforme des institutions démocratiques | Porte-parole du deuxième groupe d’opposition sur l’état des urgences | Vice-président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Nicolas Girard",
+      "circonscription": "Repentigny"
+    }
+  },
+  {
     "id": 204,
     "depute_id": 5845,
     "date_publication": "2026-12-14T16:58:00+00:00",
@@ -799,23 +833,6 @@
     }
   },
   {
-    "id": 129,
-    "depute_id": 20193,
-    "date_publication": "2026-12-07T06:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- Avis aux médias - Inauguration de la nouvelle unité de médecine interne et pulmonaire dans la région de la Capitale-Nationale/",
-    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont invités à une conférence de presse au cours de laquelle l'adjointe parlementaire de la ministre de la Santé, de la Prévention et des Aînés, adjointe parlementaire de la ministre déléguée à la Santé mentale et aux Services sociaux et députée de Deux-Montagnes,...",
-    "lieu": "Chicoutimi",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-inauguration-de-la-nouvelle-unite-de-medecine-interne-et-pulmonaire-dans-la-region-de-la-capitale-nationale-73373",
-    "created_at": "2026-12-07T14:29:42.330812+00:00",
-    "deputes": {
-      "role": "Députée de Chicoutimi | Membre de la Commission des institutions | Membre du Conseil du trésor | Ministre de la Santé, de la Prévention et des Aînés | Ministre responsable de la région du Saguenay–Lac-Saint-Jean | Porte-parole du troisième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière de ressources naturelles et de forêts | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition pour les aînés | Présidente du Comité ministériel des services aux citoyens",
-      "parti": "Parti québécois",
-      "nom_complet": "Marie-Karlynn Laflamme",
-      "circonscription": "Chicoutimi"
-    }
-  },
-  {
     "id": 130,
     "depute_id": 20497,
     "date_publication": "2026-12-07T06:00:00+00:00",
@@ -830,6 +847,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Sébastien D'Astous",
       "circonscription": "Abitibi-Ouest"
+    }
+  },
+  {
+    "id": 129,
+    "depute_id": 20193,
+    "date_publication": "2026-12-07T06:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- Avis aux médias - Inauguration de la nouvelle unité de médecine interne et pulmonaire dans la région de la Capitale-Nationale/",
+    "resume_ia": "QUÉBEC , le 4 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont invités à une conférence de presse au cours de laquelle l'adjointe parlementaire de la ministre de la Santé, de la Prévention et des Aînés, adjointe parlementaire de la ministre déléguée à la Santé mentale et aux Services sociaux et députée de Deux-Montagnes,...",
+    "lieu": "Chicoutimi",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-inauguration-de-la-nouvelle-unite-de-medecine-interne-et-pulmonaire-dans-la-region-de-la-capitale-nationale-73373",
+    "created_at": "2026-12-07T14:29:42.330812+00:00",
+    "deputes": {
+      "role": "Députée de Chicoutimi | Membre de la Commission des institutions | Membre du Conseil du trésor | Ministre de la Santé, de la Prévention et des Aînés | Ministre responsable de la région du Saguenay–Lac-Saint-Jean | Porte-parole du troisième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière de ressources naturelles et de forêts | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition pour les aînés | Présidente du Comité ministériel des services aux citoyens",
+      "parti": "Parti québécois",
+      "nom_complet": "Marie-Karlynn Laflamme",
+      "circonscription": "Chicoutimi"
     }
   },
   {
