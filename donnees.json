@@ -1,5 +1,107 @@
 [
   {
+    "id": 237,
+    "depute_id": 5845,
+    "date_publication": "2026-12-17T14:39:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Limiter la hausse des droits de scolarité ne suffit pas pour lutter contre la précarité étudiante",
+    "resume_ia": "QUÉBEC , le 17 déc. 2026 /CNW/ -- Voici la réaction de Gisèle Pouhe Njall, responsable solidaire en matière d'enseignement supérieur , à l'annonce de la ministre de l'Enseignement supérieur, Elsie Lefebvre, qui plafonne la hausse des droits de scolarité à 3% : « La ministre Elsie Lefebvre reconduit une mesure qui existe déjà, alors que la...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/limiter-la-hausse-des-droits-de-scolarite-ne-suffit-pas-pour-lutter-contre-la-precarite-etudiante-73586",
+    "created_at": "2026-12-17T21:38:36.926592+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
+    }
+  },
+  {
+    "id": 238,
+    "depute_id": 20329,
+    "date_publication": "2026-12-17T14:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "168 000 $ en matériel illicite saisi lors d'une opération spéciale de fouilles dans trois établissements de détention",
+    "resume_ia": "QUÉBEC , le 17 déc. 2026 /CNW/ -- Les 15, 16 et 17 décembre, les établissements de détention de Montréal, de Rivière-des-Prairies et de Québec ont respectivement fait l'objet d'une opération spéciale de lutte à la contrebande. Selon le bilan provisoire, cette initiative a mené à la confiscation d'objets prohibés d'une valeur estimée à près de 168...",
+    "lieu": "Verchères",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/168-000-en-materiel-illicite-saisi-lors-dune-operation-speciale-de-fouilles-dans-trois-etablissements-de-detention-73585",
+    "created_at": "2026-12-17T21:38:37.101131+00:00",
+    "deputes": {
+      "role": "Député de Verchères | Membre du Comité ministériel des services aux citoyens | Ministre de la Sécurité intérieure | Ministre responsable de la région de la Montérégie",
+      "parti": "Parti québécois",
+      "nom_complet": "Guy Jr Lapointe",
+      "circonscription": "Verchères"
+    }
+  },
+  {
+    "id": 239,
+    "depute_id": 20395,
+    "date_publication": "2026-12-17T13:32:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Abitibi-Témiscamingue : plus de 2,6 M$ pour soutenir le développement bioalimentaire",
+    "resume_ia": "ROUYN-NORANDA, QC , le 17 déc. 2026 /CNW/ -- Le gouvernement du Québec, en collaboration avec différents acteurs de la région de l'Abitibi-Témiscamingue, est fier d'annoncer qu'une somme de 2 637 000 $ est octroyée pour la mise en œuvre d'une entente sectorielle de développement qui permettra de soutenir des initiatives dans le créneau...",
+    "lieu": "Rousseau",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/abitibi-temiscamingue-plus-de-26-m-pour-soutenir-le-developpement-bioalimentaire-73584",
+    "created_at": "2026-12-17T21:38:37.474223+00:00",
+    "deputes": {
+      "role": "Député de Rousseau | Membre du Comité de législation | Membre du Comité ministériel des services aux citoyens | Ministre du Travail, de l’Emploi et de la Solidarité sociale",
+      "parti": "Parti québécois",
+      "nom_complet": "Mathieu Lebrun",
+      "circonscription": "Rousseau"
+    }
+  },
+  {
+    "id": 240,
+    "depute_id": 19289,
+    "date_publication": "2026-12-17T12:30:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "La Mauricie et le Centre-du-Québec reçoivent près de 1,5 million de dollars en aide d'urgence du gouvernement du Québec afin de lutter contre l'itinérance",
+    "resume_ia": "TROIS-RIVIÈRES, QC , le 17 déc. 2026 /CNW/ -- À la demande du premier ministre du Québec et ministre responsable de la Lutte contre l'itinérance, Paul St-Pierre Plamondon, le gouvernement du Québec a débloqué une aide d'urgence globale de 28 millions de dollars afin de combler les besoins liés à l'itinérance avant l'arrivée de l'hiver. De cette...",
+    "lieu": "Camille-Laurin",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/la-mauricie-et-le-centre-du-quebec-recoivent-pres-de-15-million-de-dollars-en-aide-durgence-du-gouvernement-du-quebec-afin-de-lutter-contre-litinerance-73583",
+    "created_at": "2026-12-17T21:38:37.900978+00:00",
+    "deputes": {
+      "role": "Chef du troisième groupe d’opposition | Député de Camille-Laurin | Membre de la Commission des transports et de l’environnement | Ministre responsable de la Lutte contre l’itinérance | Porte-parole du troisième  groupe d’opposition en matière d’éthique | Porte-parole du troisième  groupe d’opposition pour la Métropole | Porte-parole du troisième groupe d’opposition en matière d’administration gouvernementale et pour le Conseil du trésor | Porte-parole du troisième groupe d’opposition en matière d’économie et d’innovation | Porte-parole du troisième groupe d’opposition en matière d’économie, d’innovation et d’énergie | Porte-parole du troisième groupe d’opposition en matière d’immigration et d’intégration | Porte-parole du troisième groupe d’opposition en matière d’indépendance du Québec | Porte-parole du troisième groupe d’opposition en matière de condition féminine | Porte-parole du troisième groupe d’opposition en matière de finances | Porte-parole du troisième groupe d’opposition en matière de justice | Porte-parole du troisième groupe d’opposition en matière de lutte contre le racisme | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes et de la francophonie canadienne | Porte-parole du troisième groupe d’opposition pour les Relations avec les Premières Nations et les Inuit | Premier ministre | Président du Comité des priorités",
+      "parti": "Parti québécois",
+      "nom_complet": "Paul St-Pierre Plamondon",
+      "circonscription": "Camille-Laurin"
+    }
+  },
+  {
+    "id": 241,
+    "depute_id": 20413,
+    "date_publication": "2026-12-17T12:19:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "C‑39 : Ottawa ne peut pas décider de l'avenir du Québec sur son propre territoire",
+    "resume_ia": "QUÉBEC , le 17 déc. 2026 /CNW/ -- Québec solidaire met en garde Ottawa contre la tentation de ne pas respecter les compétences et les choix du Québec sur l'aménagement de son territoire et sur son avenir énergétique après l'adoption du projet de loi C‑39. Il sera absolument inacceptable que le fédéral utilise cette loi pour imposer au Québec des...",
+    "lieu": "Gouin",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/c-39-ottawa-ne-peut-pas-decider-de-lavenir-du-quebec-sur-son-propre-territoire-73582",
+    "created_at": "2026-12-17T21:38:38.317274+00:00",
+    "deputes": {
+      "role": "Député de Gouin",
+      "parti": "Québec solidaire",
+      "nom_complet": "Alexandre Boulerice",
+      "circonscription": "Gouin"
+    }
+  },
+  {
+    "id": 242,
+    "depute_id": 991,
+    "date_publication": "2026-12-17T11:49:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Infrastructures collectives - Une aide du gouvernement du Québec de plus de 9,3 M$ à Sayabec",
+    "resume_ia": "SAYABEC, QC , le 17 déc. 2026 /CNW/ -- Le ministre de la Culture, du Patrimoine, des Communications et de la Langue française, ministre responsable de la région du Bas-Saint-Laurent et député de Matane-Matapédia-Mitis, M. Pascal Bérubé, est fier d'annoncer, au nom du ministre des Affaires municipales, M. Nicolas Girard, qu'une somme de 9 373 060 $...",
+    "lieu": "Matane-Matapédia-Mitis",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/infrastructures-collectives-une-aide-du-gouvernement-du-quebec-de-plus-de-93-m-a-sayabec-73581",
+    "created_at": "2026-12-17T21:38:38.815846+00:00",
+    "deputes": {
+      "role": "Chef du deuxième groupe d’opposition | Chef du troisième groupe d’opposition | Député de Matane | Député de Matane-Matapédia | Député de Matane-Matapédia-Mitis | Leader parlementaire de l’opposition officielle | Membre de la Commission de l’administration publique | Membre de la Commission de l’agriculture, des pêcheries, de l’énergie et des ressources naturelles | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’Assemblée nationale | Membre de la Commission de l’économie et du travail | Membre de la Commission de la culture et de l’éducation | Membre de la Commission des institutions | Membre de la Commission des relations avec les citoyens | Membre de la Commission spéciale sur les impacts des écrans et des réseaux sociaux sur la santé et le développement des jeunes | Membre de la Confédération parlementaire des Amériques (COPA), Section du Québec | Membre de la Délégation de l’Assemblée nationale pour les relations avec la Préfecture de Kyoto (DANRPK) | Membre de la Délégation de l’Assemblée nationale pour les relations avec le Maroc (DANRM) | Membre de la Délégation de l’Assemblée nationale pour les relations avec les États-Unis (DANREU) | Membre de la Section du Québec de la Confédération parlementaire des Amériques (COPA) | Membre de la Sous-commission de la réforme parlementaire | Membre du Comité des priorités | Membre du Comité ministériel de l’identité, de la culture et des relations avec les Premières Nations et les Inuit | Membre du Comité ministériel de la prospérité et du développement régional | Membre du Comité ministériel de la région de la Gaspésie–Îles-de-la-Madeleine | Membre du Comité ministériel de la région métropolitaine | Ministre de la Culture, du Patrimoine, des Communications et de la Langue française | Ministre délégué au Tourisme | Ministre responsable de la région du Bas-Saint-Laurent | Porte-parole de l’opposition officielle concernant le développement de la Gaspésie | Porte-parole de l’opposition officielle en matière d’énergie et de ressources naturelles | Porte-parole de l’opposition officielle en matière d’éthique et d’intégrité | Porte-parole de l’opposition officielle en matière d’identité nationale (culture, communications, langue, promotion de l’histoire) | Porte-parole de l’opposition officielle en matière de loisir et de sport | Porte-parole de l’opposition officielle en matière de sécurité publique | Porte-parole de l’opposition officielle en matière de tourisme, faune et pêcheries | Porte-parole de l’opposition officielle responsable de la région du Bas-Saint-Laurent | Porte-parole du deuxième groupe d’opposition en matière d’accès à l’information | Porte-parole du deuxième groupe d’opposition en matière d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière d’aide financière aux études | Porte-parole du deuxième groupe d’opposition en matière de laïcité | Porte-parole du deuxième groupe d’opposition en matière de protection du consommateur | Porte-parole du deuxième groupe d’opposition en matière de relations avec les citoyens | Porte-parole du deuxième groupe d’opposition en matière de sports et loisirs | Porte-parole du deuxième groupe d’opposition pour la Métropole | Porte-parole du deuxième groupe d’opposition responsable de la région de la Capitale-Nationale | Porte-parole du troisième  groupe d’opposition en matière de réforme des institutions démocratiques | Porte-parole du troisième groupe d’opposition en matière d’accès à l’information et de protection des renseignements personnels | Porte-parole du troisième groupe d’opposition en matière d’affaires autochtones | Porte-parole du troisième groupe d’opposition en matière d’affaires municipales | Porte-parole du troisième groupe d’opposition en matière d’agriculture et d’alimentation | Porte-parole du troisième groupe d’opposition en matière d’éducation | Porte-parole du troisième groupe d’opposition en matière d’éducation et d’enseignement supérieur | Porte-parole du troisième groupe d’opposition en matière d’immigration | Porte-parole du troisième groupe d’opposition en matière d’immigration, de francisation et d’intégration | Porte-parole du troisième groupe d’opposition en matière d’institutions démocratiques | Porte-parole du troisième groupe d’opposition en matière de culture et de communications | Porte-parole du troisième groupe d’opposition en matière de développement  régional | Porte-parole du troisième groupe d’opposition en matière de développement économique régional | Porte-parole du troisième groupe d’opposition en matière de faune et de parcs | Porte-parole du troisième groupe d’opposition en matière de francisation | Porte-parole du troisième groupe d’opposition en matière de jeunesse | Porte-parole du troisième groupe d’opposition en matière de laïcité | Porte-parole du troisième groupe d’opposition en matière de langue française | Porte-parole du troisième groupe d’opposition en matière de relations avec les Québécois d’expression anglaise | Porte-parole du troisième groupe d’opposition en matière de relations avec les Québécois de langue anglaise | Porte-parole du troisième groupe d’opposition en matière de ressources naturelles et de forêts | Porte-parole du troisième groupe d’opposition en matière de sports, de loisirs et de plein air | Porte-parole du troisième groupe d’opposition en matière de tourisme | Porte-parole du troisième groupe d’opposition pour la communauté LGBTQ+ | Porte-parole du troisième groupe d’opposition pour la Métropole | Porte-parole du troisième groupe d’opposition responsable de la réforme des institutions démocratiques | Porte-parole du troisième groupe d’opposition responsable de la région de la Capitale-Nationale | Président de séance | Vice-président de la Commission des transports et de l’environnement | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec la Catalogne (DANRC) | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec le Sénat français | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec le Shandong (DANRS)",
+      "parti": "Parti québécois",
+      "nom_complet": "Pascal Bérubé",
+      "circonscription": "Matane-Matapédia-Mitis"
+    }
+  },
+  {
     "id": 230,
     "depute_id": 1253,
     "date_publication": "2026-12-17T08:00:00+00:00",
