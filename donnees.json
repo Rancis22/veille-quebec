@@ -1,5 +1,107 @@
 [
   {
+    "id": 261,
+    "depute_id": 1253,
+    "date_publication": "2026-12-18T14:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "La Capitale-Nationale reçoit 2 M$ en aide d'urgence du gouvernement du Québec afin de lutter contre l'itinérance",
+    "resume_ia": "QUÉBEC , le 18 déc. 2026 /CNW/ -- À la demande du premier ministre du Québec et ministre responsable de la Lutte contre l'itinérance, Paul St-Pierre Plamondon, le gouvernement du Québec a débloqué une aide d'urgence globale de 28 millions de dollars afin de combler les besoins liés à l'itinérance avant l'arrivée de l'hiver. De cette somme, 2 104...",
+    "lieu": "Repentigny",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/la-capitale-nationale-recoit-2-m-en-aide-durgence-du-gouvernement-du-quebec-afin-de-lutter-contre-litinerance-73613",
+    "created_at": "2026-12-18T19:22:56.427958+00:00",
+    "deputes": {
+      "role": "Député de Gouin | Député de Repentigny | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’éducation | Membre de la Commission des affaires sociales | Membre de la Commission des transports et de l’environnement | Membre de la Commission spéciale sur le choix du site du futur Centre hospitalier de l’Université de Montréal | Membre du Bureau de l’Assemblée nationale | Membre du Comité des priorités | Ministre des Affaires municipales | Ministre des Transports et de la Mobilité durable | Ministre responsable de la région de la Capitale-Nationale | Porte-parole de l’opposition officielle en matière d’emploi et de solidarité sociale | Porte-parole de l’opposition officielle en matière d’habitation | Porte-parole de l’opposition officielle en matière de famille | Porte-parole de l’opposition officielle en matière de transports | Porte-parole du deuxième groupe d’opposition en matière d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du deuxième groupe d’opposition en matière de famille et de services de garde | Porte-parole du deuxième groupe d’opposition en matière de logement social | Porte-parole du deuxième groupe d’opposition en matière de lutte à la pauvreté | Porte-parole du deuxième groupe d’opposition en matière de réforme des institutions démocratiques | Porte-parole du deuxième groupe d’opposition sur l’état des urgences | Vice-président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Nicolas Girard",
+      "circonscription": "Repentigny"
+    }
+  },
+  {
+    "id": 262,
+    "depute_id": 20193,
+    "date_publication": "2026-12-18T13:30:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Des services ambulanciers mieux adaptés aux réalités de l'Abitibi-Témiscamingue - Le gouvernement du Québec améliore la couverture ambulancière à Barraute",
+    "resume_ia": "QUÉBEC , le 18 déc. 2026 /CNW/ -- La ministre de la Santé, de la Prévention et des Aînés, Marie-Karlynn Laflamme, accompagnée du ministre responsable de la région de l'Abitibi-Témiscamingue et ministre responsable de la région du Nord-du-Québec, Sébastien D'Astous, annonce une amélioration importante de la couverture ambulancière à Barraute. Cette...",
+    "lieu": "Chicoutimi",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/des-services-ambulanciers-mieux-adaptes-aux-realites-de-labitibi-temiscamingue-le-gouvernement-du-quebec-ameliore-la-couverture-ambulanciere-a-barraute-73611",
+    "created_at": "2026-12-18T19:22:56.782583+00:00",
+    "deputes": {
+      "role": "Députée de Chicoutimi | Membre de la Commission des institutions | Membre du Conseil du trésor | Ministre de la Santé, de la Prévention et des Aînés | Ministre responsable de la région du Saguenay–Lac-Saint-Jean | Porte-parole du troisième groupe d’opposition en matière d’enseignement supérieur | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière de ressources naturelles et de forêts | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition pour les aînés | Présidente du Comité ministériel des services aux citoyens",
+      "parti": "Parti québécois",
+      "nom_complet": "Marie-Karlynn Laflamme",
+      "circonscription": "Chicoutimi"
+    }
+  },
+  {
+    "id": 263,
+    "depute_id": 20337,
+    "date_publication": "2026-12-18T13:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Avis aux médias - Conférence de presse concernant l'accès aux services préhospitaliers d'urgence dans la région du Nord-du-Québec",
+    "resume_ia": "QUÉBEC , le 18 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont invités à une conférence de presse au cours de laquelle la ministre de la Santé, de la Prévention et des Aînés, Marie-Karlynn Laflamme, accompagnée de la députée d'Ungava, Sonia Caron, procédera à une annonce concernant l'accès aux services préhospitaliers...",
+    "lieu": "Ungava",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-conference-de-presse-concernant-lacces-aux-services-prehospitaliers-durgence-dans-la-region-du-nord-du-quebec-73610",
+    "created_at": "2026-12-18T19:22:57.107431+00:00",
+    "deputes": {
+      "role": "Adjointe parlementaire du ministre de l’Éducation nationale | Députée d’Ungava",
+      "parti": "Parti québécois",
+      "nom_complet": "Sonia Caron",
+      "circonscription": "Ungava"
+    }
+  },
+  {
+    "id": 264,
+    "depute_id": 17953,
+    "date_publication": "2026-12-18T12:02:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Interceptions sans motif : une victoire contre le profilage racial",
+    "resume_ia": "VILLE DE QUÉBEC , le 18 déc. 2026 /CNW/ -- Québec solidaire salue la décision de la Cour suprême confirmant que les interceptions routières sans motif violent les droits protégés par la Charte des droits et libertés du Canada. Le parti demande au gouvernement du Québec d'assurer le respect du jugement et d'agir contre le profilage racial. « La...",
+    "lieu": "Laurier-Dorion",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/interceptions-sans-motif-une-victoire-contre-le-profilage-racial-73608",
+    "created_at": "2026-12-18T19:22:57.237005+00:00",
+    "deputes": {
+      "role": "Député de Laurier-Dorion | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’économie et du travail | Membre de la Commission des institutions | Porte-parole du deuxième groupe d’opposition en matière d’immigration, de diversité et d’inclusion | Porte-parole du deuxième groupe d’opposition en matière d’immigration, de francisation et d’intégration | Porte-parole du deuxième groupe d’opposition en matière de francophonie | Porte-parole du deuxième groupe d’opposition en matière de logement et d’habitation | Porte-parole du deuxième groupe d’opposition en matière de lutte contre le racisme | Porte-parole du deuxième groupe d’opposition en matière de lutte contre le racisme systémique | Porte-parole du deuxième groupe d’opposition en matière de relations avec les citoyens | Porte-parole du deuxième groupe d’opposition en matière de relations et de solidarité internationales | Porte-parole du deuxième groupe d’opposition en matière de relations internationales et de francophonie | Porte-parole du deuxième groupe d’opposition en matière de sécurité publique | Porte-parole du deuxième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du deuxième groupe d’opposition en matière de tourisme | Porte-parole du deuxième groupe d’opposition responsable de la région du Centre-du-Québec | Porte-parole du troisième groupe d’opposition en matière d’immigration, de diversité et d’inclusion | Porte-parole du troisième groupe d’opposition en matière de logement et d’habitation | Vice-président de la Commission des relations avec les citoyens | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec Terre-Neuve-et-Labrador | Vice-président de la Section du Québec de la Confédération Parlementaire des Amériques (COPA) et rapporteur à la Commission de l’éducation, de la culture, de la science et de la technologie de la COPA",
+      "parti": "Québec solidaire",
+      "nom_complet": "Andrés Fontecilla",
+      "circonscription": "Laurier-Dorion"
+    }
+  },
+  {
+    "id": 265,
+    "depute_id": 20441,
+    "date_publication": "2026-12-18T12:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Moins de structures, plus de retombées pour nos innovateurs - Québec optimise l'écosystème de recherche et d'innovation",
+    "resume_ia": "MONTRÉAL , le 18 déc. 2026 /CNW/ -- Le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, confirme que le financement du Conseil de l'innovation du Québec (CIQ) n'est pas reconduit. Le gouvernement reconnaît tout le travail accompli par le...",
+    "lieu": "Pointe-aux-Trembles",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/moins-de-structures-plus-de-retombees-pour-nos-innovateurs-quebec-optimise-lecosysteme-de-recherche-et-dinnovation-73609",
+    "created_at": "2026-12-18T19:22:57.575025+00:00",
+    "deputes": {
+      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
+      "parti": "Parti québécois",
+      "nom_complet": "Stéphane Paquet",
+      "circonscription": "Pointe-aux-Trembles"
+    }
+  },
+  {
+    "id": 266,
+    "depute_id": 20329,
+    "date_publication": "2026-12-18T11:44:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "Invitation aux médias - Interceptions routières : Réaction du gouvernement du Québec à la décision de la Cour suprême du Canada",
+    "resume_ia": "QUÉBEC , le 18 déc. 2026 /CNW/ -- Le ministre de la Sécurité intérieure et ministre responsable de la Montérégie, M. Guy Jr Lapointe, convie les représentants des médias à assister à une mêlée de presse concernant le jugement rendu par la Cour suprême du Canada. Les journalistes qui souhaitent y participer doivent confirmer leur présence en...",
+    "lieu": "Verchères",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/invitation-aux-medias-interceptions-routieres-reaction-du-gouvernement-du-quebec-a-la-decision-de-la-cour-supreme-du-canada-73607",
+    "created_at": "2026-12-18T19:22:57.745493+00:00",
+    "deputes": {
+      "role": "Député de Verchères | Membre du Comité ministériel des services aux citoyens | Ministre de la Sécurité intérieure | Ministre responsable de la région de la Montérégie",
+      "parti": "Parti québécois",
+      "nom_complet": "Guy Jr Lapointe",
+      "circonscription": "Verchères"
+    }
+  },
+  {
     "id": 255,
     "depute_id": 19289,
     "date_publication": "2026-12-18T09:04:00+00:00",
@@ -1377,23 +1479,6 @@
     }
   },
   {
-    "id": 92,
-    "depute_id": 5845,
-    "date_publication": "2026-12-04T07:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "/R E P R I S E -- Avis aux médias - Conférence de presse concernant la prolongation de la Loi limitant le droit d'éviction des locateurs et renforçant la protection des locataires aînés/",
-    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont conviés à une conférence de presse au cours de laquelle la ministre de l'Enseignement supérieur, de l'Habitation et de la Condition féminine et ministre responsable de la région de Lanaudière, Elsie Lefebvre, procédera à une conférence de presse concernant la...",
-    "lieu": "Berthier",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-conference-de-presse-concernant-la-prolongation-de-la-loi-limitant-le-droit-deviction-des-locateurs-et-renforcant-la-protection-des-locataires-aines-73344",
-    "created_at": "2026-12-04T17:34:33.373689+00:00",
-    "deputes": {
-      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
-      "parti": "Parti québécois",
-      "nom_complet": "Elsie Lefebvre",
-      "circonscription": "Berthier"
-    }
-  },
-  {
     "id": 91,
     "depute_id": 20441,
     "date_publication": "2026-12-04T07:00:00+00:00",
@@ -1408,6 +1493,23 @@
       "parti": "Parti québécois",
       "nom_complet": "Stéphane Paquet",
       "circonscription": "Pointe-aux-Trembles"
+    }
+  },
+  {
+    "id": 92,
+    "depute_id": 5845,
+    "date_publication": "2026-12-04T07:00:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "/R E P R I S E -- Avis aux médias - Conférence de presse concernant la prolongation de la Loi limitant le droit d'éviction des locateurs et renforçant la protection des locataires aînés/",
+    "resume_ia": "QUÉBEC , le 3 déc. 2026 /CNW/ -- Les représentantes et représentants des médias sont conviés à une conférence de presse au cours de laquelle la ministre de l'Enseignement supérieur, de l'Habitation et de la Condition féminine et ministre responsable de la région de Lanaudière, Elsie Lefebvre, procédera à une conférence de presse concernant la...",
+    "lieu": "Berthier",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/r-e-p-r-i-s-e-avis-aux-medias-conference-de-presse-concernant-la-prolongation-de-la-loi-limitant-le-droit-deviction-des-locateurs-et-renforcant-la-protection-des-locataires-aines-73344",
+    "created_at": "2026-12-04T17:34:33.373689+00:00",
+    "deputes": {
+      "role": "Députée de Berthier | Députée de Laurier-Dorion | Membre du Comité ministériel de l’économie | Ministre de l’Enseignement supérieur | Ministre responsable de l’Habitation | Ministre responsable de la Condition féminine | Ministre responsable de la région de Lanaudière",
+      "parti": "Parti québécois",
+      "nom_complet": "Elsie Lefebvre",
+      "circonscription": "Berthier"
     }
   },
   {
@@ -1595,108 +1697,6 @@
       "parti": "Parti québécois",
       "nom_complet": "Sébastien D'Astous",
       "circonscription": "Abitibi-Ouest"
-    }
-  },
-  {
-    "id": 74,
-    "depute_id": 17909,
-    "date_publication": "2026-12-01T15:15:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "44e législature de l'Assemblée nationale du Québec : élection de la présidence et des membres de la vice-présidence",
-    "resume_ia": "QUÉBEC , le 1er déc. 2026 /CNW/ -- La 1 re séance de la 44 e législature de l'Assemblée nationale du Québec s'est ouverte aujourd'hui avec l'élection de la présidence et des membres de la vice-présidence. M. Jean-François Arsenault, député de Granby, a été élu président de l'Assemblée nationale par ses collègues parlementaires. Il succède à M me...",
-    "lieu": "Viau",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/44e-legislature-de-lassemblee-nationale-du-quebec-election-de-la-presidence-et-des-membres-de-la-vice-presidence-73282",
-    "created_at": "2026-12-02T12:05:25.241237+00:00",
-    "deputes": {
-      "role": "Député de Viau | Membre de la Commission de l’aménagement du territoire | Membre de la Commission de l’Assemblée nationale | Membre de la Commission de l’économie et du travail | Membre de la Commission de la culture et de l’éducation | Membre de la Commission de la santé et des services sociaux | Membre de la Commission des transports et de l’environnement | Membre de la Commission spéciale sur l’exploitation sexuelle des mineurs | Membre de la Sous-commission de la réforme parlementaire | Porte-parole de l’opposition officielle en matière d’environnement | Porte-parole de l’opposition officielle en matière de tourisme | Porte-parole de l’opposition officielle en matière de travail | Porte-parole de l’opposition officielle pour la Métropole | Porte-parole de l’opposition officielle pour la protection de la langue française | Porte-parole de l’opposition officielle pour les dossiers jeunesse | Président de séance | Président du caucus de l’opposition officielle | Troisième vice-président de l’Assemblée nationale | Vice-président de la Commission des institutions | Vice-Président de la Délégation de l’Assemblée nationale pour les Relations avec Haïti (DANRH)",
-      "parti": "Parti libéral du Québec",
-      "nom_complet": "Frantz Benjamin",
-      "circonscription": "Viau"
-    }
-  },
-  {
-    "id": 75,
-    "depute_id": 19289,
-    "date_publication": "2026-12-01T14:34:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "Congrès de l'Union des producteurs agricoles 2026 - Québec pérennise la compensation de la tarification carbone et prépare l'avenir de la relève",
-    "resume_ia": "QUÉBEC , le 1er déc. 2026 /CNW/ -- Dans le cadre du 102 e Congrès de l'Union des producteurs agricoles (UPA), le premier ministre du Québec, M. Paul St-Pierre Plamondon, et le ministre de l'Agriculture, des Pêcheries et de l'Alimentation et ministre responsable de la région de l'Estrie, M. Bernard Sévigny, ont annoncé deux initiatives importantes...",
-    "lieu": "Camille-Laurin",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/congres-de-lunion-des-producteurs-agricoles-2026-quebec-perennise-la-compensation-de-la-tarification-carbone-et-prepare-lavenir-de-la-releve-73281",
-    "created_at": "2026-12-02T12:05:25.609212+00:00",
-    "deputes": {
-      "role": "Chef du troisième groupe d’opposition | Député de Camille-Laurin | Membre de la Commission des transports et de l’environnement | Ministre responsable de la Lutte contre l’itinérance | Porte-parole du troisième  groupe d’opposition en matière d’éthique | Porte-parole du troisième  groupe d’opposition pour la Métropole | Porte-parole du troisième groupe d’opposition en matière d’administration gouvernementale et pour le Conseil du trésor | Porte-parole du troisième groupe d’opposition en matière d’économie et d’innovation | Porte-parole du troisième groupe d’opposition en matière d’économie, d’innovation et d’énergie | Porte-parole du troisième groupe d’opposition en matière d’immigration et d’intégration | Porte-parole du troisième groupe d’opposition en matière d’indépendance du Québec | Porte-parole du troisième groupe d’opposition en matière de condition féminine | Porte-parole du troisième groupe d’opposition en matière de finances | Porte-parole du troisième groupe d’opposition en matière de justice | Porte-parole du troisième groupe d’opposition en matière de lutte contre le racisme | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes et de la francophonie canadienne | Porte-parole du troisième groupe d’opposition pour les Relations avec les Premières Nations et les Inuit | Premier ministre | Président du Comité des priorités",
-      "parti": "Parti québécois",
-      "nom_complet": "Paul St-Pierre Plamondon",
-      "circonscription": "Camille-Laurin"
-    }
-  },
-  {
-    "id": 76,
-    "depute_id": 17923,
-    "date_publication": "2026-12-01T13:00:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "Le PLQ demande au gouvernement péquiste de faire de l'agrandissement de l'aile D une priorité",
-    "resume_ia": "TROIS-RIVIÈRES, QC , le 1er déc. 2026 /CNW/ -- De passage à Trois-Rivières afin de rencontrer la Fondation Santé Trois-Rivières, M. Monsef Derraji, porte-parole de l'opposition officielle en matière de santé, demande au gouvernement d'inscrire le projet de réaménagement et d'agrandissement de l'Aile D du CHAUR au Plan québécois des infrastructures...",
-    "lieu": "Nelligan",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/le-plq-demande-au-gouvernement-pequiste-de-faire-de-lagrandissement-de-laile-d-une-priorite-73279",
-    "created_at": "2026-12-02T12:05:26.051353+00:00",
-    "deputes": {
-      "role": "Député de Nelligan | Leader parlementaire adjoint de l’opposition officielle | Leader parlementaire de l’opposition officielle | Membre de la Commission de l’administration publique | Membre de la Commission de l’Assemblée nationale | Membre de la Commission de l’économie et du travail | Membre de la Commission de la culture et de l’éducation | Membre de la Commission de la santé et des services sociaux | Membre de la Commission des finances publiques | Membre de la Commission des transports et de l’environnement | Membre de la Sous-commission de la réforme parlementaire | Membre du Bureau de l’Assemblée nationale | Porte-parole de l’opposition officielle en matière d’économie | Porte-parole de l’opposition officielle en matière d’énergie | Porte-parole de l’opposition officielle en matière d’enseignement supérieur | Porte-parole de l’opposition officielle en matière d’éthique | Porte-parole de l’opposition officielle en matière d’immigration | Porte-parole de l’opposition officielle en matière d’immigration, de francisation et d’intégration | Porte-parole de l’opposition officielle en matière d’infrastructures | Porte-parole de l’opposition officielle en matière d’institutions démocratiques | Porte-parole de l’opposition officielle en matière de finances | Porte-parole de l’opposition officielle en matière de PME et d’innovation | Porte-parole de l’opposition officielle en matière de recherche | Porte-parole de l’opposition officielle en matière de santé | Porte-parole de l’opposition officielle en matière de services sociaux | Porte-parole de l’opposition officielle en matière de transports et de mobilité durable | Porte-parole de l’opposition officielle en matière de travail et d’emploi | Porte-parole de l’opposition officielle pour la Loi électorale | Président de la Commission de l’administration publique | Vice-président de la Délégation de l’Assemblée nationale pour les Relations avec le Maroc :Comité directeur (DANRM)",
-      "parti": "Parti libéral du Québec",
-      "nom_complet": "Monsef Derraji",
-      "circonscription": "Nelligan"
-    }
-  },
-  {
-    "id": 1,
-    "depute_id": 15383,
-    "date_publication": "2026-11-30T16:30:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "AVIS AUX MÉDIAS - Point de presse du Parti libéral du Québec",
-    "resume_ia": "QUÉBEC , le 30 nov. 2026 /CNW/ -- Veuillez prendre note que Charles Milliard, chef de l'opposition officielle, tiendra une mêlée de presse le mardi 1er décembre 2026, à 10 h en compagnie d'André Fortin, leader parlementaire, et Frédéric Beauchemin, porte-parole de l'opposition officielle en matière de finances et de revenu. DATE : 1er décembre...",
-    "lieu": "Pontiac",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/avis-aux-medias-point-de-presse-du-parti-liberal-du-quebec-73266",
-    "created_at": "2026-12-01T02:01:36.752929+00:00",
-    "deputes": {
-      "role": "Adjoint parlementaire du ministre des Finances | Chef de l’opposition officielle | Député de Pontiac | Leader parlementaire de l’opposition officielle | Membre de la Commission de l’agriculture, des pêcheries, de l’énergie et des ressources naturelles | Membre de la Commission de l’Assemblée nationale | Membre de la Commission de l’économie et du travail | Membre de la Commission de la culture et de l’éducation | Membre de la Commission de la santé et des services sociaux | Membre de la Commission des finances publiques | Membre de la Commission des relations avec les citoyens | Membre de la Commission des transports et de l’environnement | Membre de la Délégation de l’Assemblée nationale pour les relations avec les États-Unis (DANREU) | Membre de la Section du Québec de l’Association parlementaire Nouveau-Brunswick–Québec (APNBQ) | Membre de la Section du Québec de l’Association parlementaire Ontario-Québec (APOQ) | Membre de la Sous-commission de la réforme parlementaire | Membre du Bureau de l’Assemblée nationale | Membre du comité consultatif de la diplomatie parlementaire | Membre du Comité ministériel de l’économie, de la création d’emplois et du développement durable | Membre suppléant du Bureau de l’Assemblée nationale | Ministre des Transports, de la Mobilité durable et de l’Électrification des transports | Porte-parole de l’opposition officielle en matière d’agriculture, de pêcheries et d’alimentation | Porte-parole de l’opposition officielle en matière d’économie | Porte-parole de l’opposition officielle en matière d’énergie | Porte-parole de l’opposition officielle en matière d’enseignement supérieur | Porte-parole de l’opposition officielle en matière d’innovation | Porte-parole de l’opposition officielle en matière de développement économique régional | Porte-parole de l’opposition officielle en matière de finances publiques | Porte-parole de l’opposition officielle en matière de forêts | Porte-parole de l’opposition officielle en matière de lutte au gaspillage | Porte-parole de l’opposition officielle en matière de ressources naturelles | Porte-parole de l’opposition officielle en matière de santé | Porte-parole de l’opposition officielle en matière de santé et de santé publique | Porte-parole de l’opposition officielle en matière de santé et services sociaux | Porte-parole de l’opposition officielle en matière de transports | Porte-parole de l’opposition officielle en matière de vitalité des régions | Porte-parole de l’opposition officielle responsable de la région de l’Abitibi-Témiscamingue | Porte-parole de l’opposition officielle responsable de la région de l’Outaouais | Président de la Commission de l’administration publique | Président de la Commission de la culture et de l’éducation | Président de séance | Représentant de l’Assemblée nationale à la Commission des relations internationales du Council of State Governments (CGS) | Représentant de l’Assemblée nationale à la Commission des transports du Council of State Governments East (CSG East) | Représentant de l’Assemblée nationale au Comité exécutif du Caucus Legislatif des Grand Lacs (CSG) | Représentant de l’Assemblée nationale au Comité exécutif du Council of State Governments East (CSG East) | Vice-président de la Commission des finances publiques | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec le Nouveau-Brunswick | Vice-président de la Délégation de l’Assemblée nationale pour les relations avec les États-Unis | Whip en chef de l’opposition officielle",
-      "parti": "Parti libéral du Québec",
-      "nom_complet": "André Fortin",
-      "circonscription": "Pontiac"
-    }
-  },
-  {
-    "id": 68,
-    "depute_id": 19289,
-    "date_publication": "2026-11-30T14:58:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "Serment au peuple québécois : le gouvernement salue une première historique pour les députés de l'Assemblée nationale",
-    "resume_ia": "Décision de la Cour d'appel concernant le serment permettant aux députés de siéger à l'Assemblée nationale QUÉBEC , le 30 nov. 2026 /CNW/ -- Le gouvernement du Québec se réjouit de la décision rendue aujourd'hui par la Cour d'appel du Québec concernant le sursis précédemment imposé par la Cour supérieure. Pour la première fois de son histoire,...",
-    "lieu": "Camille-Laurin",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/serment-au-peuple-quebecois-le-gouvernement-salue-une-premiere-historique-pour-les-deputes-de-lassemblee-nationale-73262",
-    "created_at": "2026-12-01T02:32:09.105438+00:00",
-    "deputes": {
-      "role": "Chef du troisième groupe d’opposition | Député de Camille-Laurin | Membre de la Commission des transports et de l’environnement | Ministre responsable de la Lutte contre l’itinérance | Porte-parole du troisième  groupe d’opposition en matière d’éthique | Porte-parole du troisième  groupe d’opposition pour la Métropole | Porte-parole du troisième groupe d’opposition en matière d’administration gouvernementale et pour le Conseil du trésor | Porte-parole du troisième groupe d’opposition en matière d’économie et d’innovation | Porte-parole du troisième groupe d’opposition en matière d’économie, d’innovation et d’énergie | Porte-parole du troisième groupe d’opposition en matière d’immigration et d’intégration | Porte-parole du troisième groupe d’opposition en matière d’indépendance du Québec | Porte-parole du troisième groupe d’opposition en matière de condition féminine | Porte-parole du troisième groupe d’opposition en matière de finances | Porte-parole du troisième groupe d’opposition en matière de justice | Porte-parole du troisième groupe d’opposition en matière de lutte contre le racisme | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes et de la francophonie canadienne | Porte-parole du troisième groupe d’opposition pour les Relations avec les Premières Nations et les Inuit | Premier ministre | Président du Comité des priorités",
-      "parti": "Parti québécois",
-      "nom_complet": "Paul St-Pierre Plamondon",
-      "circonscription": "Camille-Laurin"
-    }
-  },
-  {
-    "id": 7,
-    "depute_id": 17947,
-    "date_publication": "2026-11-30T10:57:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "Renforcer le civisme et agir sur la violence à l'école : un chantier prioritaire pour le gouvernement",
-    "resume_ia": "QUÉBEC , le 30 nov. 2026 /CNW/ -- Afin de donner suite aux engagements pris auprès des Québécois pour prévenir et réduire la violence en milieu scolaire et renforcer le civisme dans les écoles, le ministre de l'Éducation nationale, Joël Arseneau, a annoncé aujourd'hui le lancement du premier chantier prioritaire de son mandat au moyen d'une série...",
-    "lieu": "Îles-de-la-Madeleine",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/renforcer-le-civisme-et-agir-sur-la-violence-a-lecole-un-chantier-prioritaire-pour-le-gouvernement-73256",
-    "created_at": "2026-12-01T02:01:37.26014+00:00",
-    "deputes": {
-      "role": "Chef du troisième groupe d’opposition | Député des Îles-de-la-Madeleine | Membre de la Commission de la santé et des services sociaux | Membre de la Commission des transports et de l’environnement | Membre du comité consultatif de la diplomatie parlementaire | Membre du Comité de législation | Membre du Comité des priorités | Ministre de l’Éducation nationale | Porte-parole du deuxième groupe d’opposition en matière de langue française | Porte-parole du deuxième groupe d’opposition en matière de pêcheries et de mariculture | Porte-parole du deuxième groupe d’opposition en matière de relations internationales et de francophonie | Porte-parole du deuxième groupe d’opposition en matière de stratégie maritime | Porte-parole du deuxième groupe d’opposition en matière de transports | Porte-parole du troisième  groupe d’opposition en matière d’itinérance | Porte-parole du troisième  groupe d’opposition en matière de soins de fin de vie | Porte-parole du troisième  groupe d’opposition en matière de stratégie maritime | Porte-parole du troisième groupe d’opposition en matière d’affaires municipales | Porte-parole du troisième groupe d’opposition en matière d’environnement et de lutte contre les changements climatiques | Porte-parole du troisième groupe d’opposition en matière d’habitation | Porte-parole du troisième groupe d’opposition en matière d’infrastructures | Porte-parole du troisième groupe d’opposition en matière d’itinérance | Porte-parole du troisième groupe d’opposition en matière de cybersécurité et du numérique | Porte-parole du troisième groupe d’opposition en matière de faune et de parcs | Porte-parole du troisième groupe d’opposition en matière de langue française | Porte-parole du troisième groupe d’opposition en matière de pêcheries | Porte-parole du troisième groupe d’opposition en matière de pêcheries et de mariculture | Porte-parole du troisième groupe d’opposition en matière de relations internationales et de francophonie | Porte-parole du troisième groupe d’opposition en matière de santé | Porte-parole du troisième groupe d’opposition en matière de santé mentale et de solitude | Porte-parole du troisième groupe d’opposition en matière de santé, de services sociaux et de soins à domicile | Porte-parole du troisième groupe d’opposition en matière de sécurité publique | Porte-parole du troisième groupe d’opposition en matière de services sociaux | Porte-parole du troisième groupe d’opposition en matière de solidarité sociale et d’action communautaire | Porte-parole du troisième groupe d’opposition en matière de stratégie maritime | Porte-parole du troisième groupe d’opposition en matière de transports | Porte-parole du troisième groupe d’opposition en matière de transports et de mobilité durable | Porte-parole du troisième groupe d’opposition en matière de travail et d’emploi | Porte-parole du troisième groupe d’opposition pour la famille et en matière de CPE | Porte-parole du troisième groupe d’opposition pour les aînés | Vice-président de l’Assemblée nationale pour les Relations avec le Sénégal : Comité directeur (DANRANS) | Vice-président du Comité ministériel des services aux citoyens | Vice-président et rapporteur de la Commission de la coopération et du développement de l’Assemblée parlementaire de la Francophonie",
-      "parti": "Parti québécois",
-      "nom_complet": "Joël Arseneau",
-      "circonscription": "Îles-de-la-Madeleine"
     }
   }
 ]
