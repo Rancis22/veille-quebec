@@ -1,5 +1,22 @@
 [
   {
+    "id": 255,
+    "depute_id": 19289,
+    "date_publication": "2026-12-18T09:04:00+00:00",
+    "type_activite": "Communiqué & Point de presse",
+    "titre": "La région du Saguenay-Lac-Saint-Jean reçoit plus de 430 000 $ en aide d'urgence du gouvernement du Québec afin de lutter contre l'itinérance",
+    "resume_ia": "QUÉBEC , le 18 déc. 2026 /CNW/ -- À la demande du premier ministre du Québec et responsable de la Lutte contre l'itinérance, Paul St-Pierre Plamondon, le gouvernement du Québec a débloqué une aide d'urgence globale de 28 millions de dollars afin de combler les besoins liés à l'itinérance avant l'arrivée de l'hiver. De cette somme, 431 217 $ ont...",
+    "lieu": "Camille-Laurin",
+    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/la-region-du-saguenay-lac-saint-jean-recoit-plus-de-430-000-en-aide-durgence-du-gouvernement-du-quebec-afin-de-lutter-contre-litinerance-73599",
+    "created_at": "2026-12-18T14:32:03.129324+00:00",
+    "deputes": {
+      "role": "Chef du troisième groupe d’opposition | Député de Camille-Laurin | Membre de la Commission des transports et de l’environnement | Ministre responsable de la Lutte contre l’itinérance | Porte-parole du troisième  groupe d’opposition en matière d’éthique | Porte-parole du troisième  groupe d’opposition pour la Métropole | Porte-parole du troisième groupe d’opposition en matière d’administration gouvernementale et pour le Conseil du trésor | Porte-parole du troisième groupe d’opposition en matière d’économie et d’innovation | Porte-parole du troisième groupe d’opposition en matière d’économie, d’innovation et d’énergie | Porte-parole du troisième groupe d’opposition en matière d’immigration et d’intégration | Porte-parole du troisième groupe d’opposition en matière d’indépendance du Québec | Porte-parole du troisième groupe d’opposition en matière de condition féminine | Porte-parole du troisième groupe d’opposition en matière de finances | Porte-parole du troisième groupe d’opposition en matière de justice | Porte-parole du troisième groupe d’opposition en matière de lutte contre le racisme | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes | Porte-parole du troisième groupe d’opposition en matière de relations canadiennes et de la francophonie canadienne | Porte-parole du troisième groupe d’opposition pour les Relations avec les Premières Nations et les Inuit | Premier ministre | Président du Comité des priorités",
+      "parti": "Parti québécois",
+      "nom_complet": "Paul St-Pierre Plamondon",
+      "circonscription": "Camille-Laurin"
+    }
+  },
+  {
     "id": 237,
     "depute_id": 5845,
     "date_publication": "2026-12-17T14:39:00+00:00",
@@ -1680,23 +1697,6 @@
       "parti": "Parti québécois",
       "nom_complet": "Joël Arseneau",
       "circonscription": "Îles-de-la-Madeleine"
-    }
-  },
-  {
-    "id": 70,
-    "depute_id": 20441,
-    "date_publication": "2026-11-30T10:51:00+00:00",
-    "type_activite": "Communiqué & Point de presse",
-    "titre": "Mission économique à Paris - Le Québec et la France souhaitent renforcer davantage leurs liens économiques et de coopération",
-    "resume_ia": "PARIS , le 30 nov. 2026 /CNW/ -- En marge de la première édition du Forum d'affaires France-Québec, le ministre du Développement économique, de l'Innovation et de l'Énergie et ministre responsable de la Métropole et de la région de Montréal, M. Stéphane Paquet, ainsi que le ministre français de l'Économie, des Finances et de la Souveraineté...",
-    "lieu": "Pointe-aux-Trembles",
-    "source_url": "https://www.quebec.ca/nouvelles/actualites/details/mission-economique-a-paris-le-quebec-et-la-france-souhaitent-renforcer-davantage-leurs-liens-economiques-et-de-cooperation-73255",
-    "created_at": "2026-12-01T02:32:09.716978+00:00",
-    "deputes": {
-      "role": "Député de Pointe-aux-Trembles | Ministre du Développement économique, de l’Innovation et de l’Énergie | Ministre responsable de la Métropole et de la région de Montréal | Président du Comité ministériel de l’économie",
-      "parti": "Parti québécois",
-      "nom_complet": "Stéphane Paquet",
-      "circonscription": "Pointe-aux-Trembles"
     }
   }
 ]
